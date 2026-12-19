@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SA Opportunity Hub | Bursaries, Learnerships, Jobs & Guides</title>
+  <meta name="description" content="Verified South African bursaries, learnerships, graduate jobs, grants, and application guides—updated daily." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-[#0B1F3A] text-white shadow">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3">
+        <!-- Geometric Compass-Arrow Logo -->
+        <svg class="w-9 h-9 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" stroke="#D97706" stroke-width="2.5" fill="#0F294D"/>
+          <path d="M32 10L44 46L32 39L20 46L32 10Z" fill="#047857"/>
+          <path d="M32 10L44 46L32 39V10Z" fill="#D97706"/>
+        </svg>
+        <div>
+          <span class="font-bold text-lg tracking-tight block leading-none">SA Opportunity Hub</span>
+          <span class="text-[11px] text-amber-300 tracking-wide">South Africa's Career & Funding Directory</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a href="#listings" class="hover:text-amber-300 transition">Opportunities</a>
+        <a href="#about" class="hover:text-amber-300 transition">About</a>
+        <a href="#contact" class="hover:text-amber-300 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="bg-gradient-to-br from-[#0B1F3A] via-[#0E2A4F] to-[#047857] text-white py-14 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
+        Find Verified Bursaries, Jobs & Career Guides in South Africa
+      </h1>
+      <p class="text-slate-200 text-base md:text-lg max-w-2xl mx-auto mb-8">
+        Clear eligibility breakdowns, required document checklists, and official application links—never any application fees.
+      </p>
+      <div class="max-w-2xl mx-auto flex flex-col sm:flex-row gap-3">
+        <input id="searchInput" type="search" placeholder="Search bursaries, learnerships, guides..."
+          class="flex-1 px-4 py-3 rounded-lg text-slate-900 bg-white shadow focus:outline-none focus:ring-2 focus:ring-amber-400" />
+        <select id="provinceFilter" class="px-4 py-3 rounded-lg text-slate-900 bg-white shadow focus:outline-none focus:ring-2 focus:ring-amber-400">
+          <option value="">All Provinces</option>
+          <option value="National">National</option>
+          <option value="Limpopo">Limpopo</option>
+          <option value="Gauteng">Gauteng</option>
+          <option value="Western Cape">Western Cape</option>
+          <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+          <option value="Eastern Cape">Eastern Cape</option>
+          <option value="Free State">Free State</option>
+          <option value="Mpumalanga">Mpumalanga</option>
+          <option value="North West">North West</option>
+          <option value="Northern Cape">Northern Cape</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="listings" class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <!-- Category Pills -->
+    <div id="categoryPills" class="flex flex-wrap gap-2 mb-6">
+      <button data-cat="All" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-[#0B1F3A] text-white">All</button>
+      <button data-cat="Bursary" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Bursaries</button>
+      <button data-cat="Learnership" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Learnerships</button>
+      <button data-cat="Job" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Jobs</button>
+      <button data-cat="Grant" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Grants</button>
+      <button data-cat="Guide" class="cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Guides</button>
+    </div>
+
+    <div id="statusBar" class="text-sm text-slate-500 mb-4">Loading latest opportunities...</div>
+
+    <!-- Cards Grid -->
+    <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <!-- About & Anti-Scam Trust Section (AdSense-ready) -->
+    <section id="about" class="mt-16 bg-white rounded-xl border border-slate-200 p-6 md:p-8 shadow-sm">
+      <h2 class="text-2xl font-bold text-[#0B1F3A] mb-3">About SA Opportunity Hub</h2>
+      <p class="text-slate-600 leading-relaxed mb-4">
+        SA Opportunity Hub is an independent South African informational platform dedicated to helping students, graduates, and job seekers discover verified bursaries, learnerships, grants, and practical application guides. Every listing is reviewed before publication and links directly to the official provider's portal.
+      </p>
+      <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded text-sm text-amber-900">
+        <strong>Anti-Scam Notice:</strong> SA Opportunity Hub never charges application fees and never asks for bank details or passwords. Always verify opportunities on the official institution's website before submitting personal documents.
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="mt-8 bg-white rounded-xl border border-slate-200 p-6 md:p-8 shadow-sm">
+      <h2 class="text-2xl font-bold text-[#0B1F3A] mb-2">Contact Us</h2>
+      <p class="text-slate-600 text-sm mb-4">
+        Have a verified South African opportunity to share or noticed an expired closing date? Reach out and our editorial team will review it.
+      </p>
+      <p class="text-sm text-slate-700">Email: <a href="mailto:info@saopportunity.co.za" class="text-[#047857] font-medium hover:underline">info@saopportunity.co.za</a></p>
+    </section>
+  </main>
+
+  <!-- Detail Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto p-6 shadow-xl relative">
+      <button id="closeModal" aria-label="Close" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+      <span id="modalBadge" class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 mb-3"></span>
+      <h3 id="modalTitle" class="text-2xl font-bold text-[#0B1F3A] mb-2"></h3>
+      <p id="modalMeta" class="text-sm text-slate-500 mb-4"></p>
+      <p id="modalSummary" class="text-slate-700 leading-relaxed mb-5"></p>
+      <div id="modalEligibilityWrap" class="mb-4">
+        <h4 class="font-semibold text-[#0B1F3A] mb-2">Eligibility</h4>
+        <ul id="modalEligibility" class="list-disc pl-5 text-sm text-slate-700 space-y-1"></ul>
+      </div>
+      <div id="modalDocsWrap" class="mb-6">
+        <h4 class="font-semibold text-[#0B1F3A] mb-2">Documents Required</h4>
+        <ul id="modalDocs" class="list-disc pl-5 text-sm text-slate-700 space-y-1"></ul>
+      </div>
+      <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer"
+         class="inline-block w-full text-center bg-[#047857] hover:bg-emerald-800 text-white font-semibold py-3 rounded-lg transition">
+        Go to Official Application Page →
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1F3A] text-slate-300 text-sm py-8 px-4 mt-12">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="year"></span> SA Opportunity Hub. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5">
+        <a href="#about" class="hover:text-white">About Us</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+        <a href="#privacy" onclick="alert('Privacy Policy: We use standard analytics and third-party advertising cookies (such as Google AdSense) to keep this directory free. We do not sell your personal information.'); return false;" class="hover:text-white">Privacy Policy</a>
+        <a href="#terms" onclick="alert('Terms of Use: Content is provided for informational purposes only. Always confirm closing dates and requirements on the official provider website.'); return false;" class="hover:text-white">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    let allItems = [];
+    let activeCategory = "All";
+
+    const grid = document.getElementById("cardsGrid");
+    const statusBar = document.getElementById("statusBar");
+    const searchInput = document.getElementById("searchInput");
+    const provinceFilter = document.getElementById("provinceFilter");
+
+    async function loadOpportunities() {
+      try {
+        const res = await fetch("./data/opportunities.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Failed to load opportunities.json");
+        allItems = await res.json();
+        render();
+      } catch (err) {
+        statusBar.textContent = "No live opportunities loaded yet. Make sure data/opportunities.json exists.";
+        console.error(err);
+      }
+    }
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const prov = provinceFilter.value;
+
+      const filtered = allItems.filter(item => {
+        const matchesCat = activeCategory === "All" || (item.category || "").toLowerCase() === activeCategory.toLowerCase();
+        const matchesProv = !prov || (item.province || "").toLowerCase() === prov.toLowerCase() || (item.province || "").toLowerCase() === "national";
+        const matchesQuery = !q ||
+          (item.title || "").toLowerCase().includes(q) ||
+          (item.summary || "").toLowerCase().includes(q) ||
+          (item.category || "").toLowerCase().includes(q);
+        return matchesCat && matchesProv && matchesQuery;
+      });
+
+      statusBar.textContent = `Showing ${filtered.length} verified ${filtered.length === 1 ? "listing" : "listings"}`;
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full bg-white border border-slate-200 rounded-xl p-8 text-center text-slate-500">No opportunities match your search right now. Try another filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((item, idx) => `
+        <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-[#047857] border border-emerald-200">${item.category}</span>
+            <span class="text-xs text-slate-500">${item.province || "National"}</span>
+          </div>
+          <h3 class="font-bold text-lg text-[#0B1F3A] mb-2 leading-snug">${item.title}</h3>
+          <p class="text-sm text-slate-600 flex-1 mb-4">${item.summary}</p>
+          <div class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs">
+            <span class="text-slate-500">${item.deadline ? "Closes: " + item.deadline : "Evergreen Guide"}</span>
+            <button data-idx="${idx}" class="view-btn font-semibold text-[#047857] hover:underline">View Details →</button>
+          </div>
+        </article>
+      `).join("");
+
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        btn.addEventListener("click", () => openModal(filtered[btn.dataset.idx]));
+      });
+    }
+
+    function openModal(item) {
+      document.getElementById("modalBadge").textContent = item.category;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalMeta").textContent = `${item.province || "National"} • ${item.deadline ? "Closes " + item.deadline : "Always Open"}`;
+      document.getElementById("modalSummary").textContent = item.summary;
+
+      const elList = document.getElementById("modalEligibility");
+      elList.innerHTML = (item.eligibility || []).map(x => `<li>${x}</li>`).join("");
+      document.getElementById("modalEligibilityWrap").style.display = (item.eligibility || []).length ? "block" : "none";
+
+      const docList = document.getElementById("modalDocs");
+      docList.innerHTML = (item.documents || []).map(x => `<li>${x}</li>`).join("");
+      document.getElementById("modalDocsWrap").style.display = (item.documents || []).length ? "block" : "none";
+
+      document.getElementById("modalLink").href = item.source_url || "#";
+      document.getElementById("detailModal").classList.remove("hidden");
+    }
+
+    document.getElementById("closeModal").addEventListener("click", () => {
+      document.getElementById("detailModal").classList.add("hidden");
+    });
+    document.getElementById("detailModal").addEventListener("click", (e) => {
+      if (e.target.id === "detailModal") e.target.classList.add("hidden");
+    });
+
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeCategory = btn.dataset.cat;
+        document.querySelectorAll(".cat-btn").forEach(b => {
+          b.className = "cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100";
+        });
+        btn.className = "cat-btn px-4 py-2 rounded-full text-sm font-semibold bg-[#0B1F3A] text-white";
+        render();
+      });
+    });
+
+    searchInput.addEventListener("input", render);
+    provinceFilter.addEventListener("change", render);
+
+    loadOpportunities();
+  </script>
+</body>
+</html>
+
