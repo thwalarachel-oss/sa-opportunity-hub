@@ -253,75 +253,126 @@
     ]
   },
   {
-    "id": "yes-youth-employment-service",
-    "title": "YES Programme: Paid 12-Month Work Experience for Youth",
+    "id": "mqa-mining-learnerships-bursaries",
+    "title": "MQA Mining, Metallurgy & Engineering Trades Opportunities",
     "category": "Learnership",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.yes4youth.co.za/",
-    "summary": "The Youth Employment Service (YES) connects unemployed South African youth aged 18–35 to 12-month paid quality work experiences across leading companies.",
+    "source_url": "https://www.mqa.org.za/",
+    "summary": "Explore Mining Qualifications Authority (MQA) learnerships, apprenticeships, internships, and bursaries across mining, mineral processing, metallurgy, geology, and mine health and safety.",
     "eligibility": [
-      "South African citizen aged 18–35",
-      "Currently unemployed",
-      "Black youth (African, Coloured, or Indian) per B-BBEE criteria"
-    ],
-    "documents": [
-      "SA ID",
-      "Updated CV",
-      "Active email address and mobile number"
-    ]
-  },
-  {
-    "id": "epwp-public-works-guide",
-    "title": "How to Apply for EPWP Jobs in Your Municipality",
-    "category": "Job",
-    "province": "National",
-    "deadline": "",
-    "source_url": "https://www.epwp.gov.za/",
-    "summary": "Guide to applying for Expanded Public Works Programme (EPWP) short-term jobs in construction, cleaning, social services, and environmental care across local municipalities.",
-    "eligibility": [
-      "Unemployed South Africans including youth, women, and persons with disabilities",
-      "Local ward residents prioritized"
+      "South African citizen",
+      "Grade 12/Matric, TVET N-courses, or relevant tertiary qualification depending on the programme"
     ],
     "documents": [
       "Certified SA ID copy",
-      "Proof of residence / Ward Councillor letter",
-      "Bank account details (once selected)"
+      "Matric certificate or academic record",
+      "Updated CV"
     ]
   },
   {
-    "id": "cipc-register-company-sa",
-    "title": "How to Register a Small Business (Pty Ltd) on CIPC",
-    "category": "Guide",
+    "id": "merseta-artisan-engineering-apprenticeships",
+    "title": "merSETA Artisan, Automotive & Manufacturing Apprenticeships",
+    "category": "Learnership",
     "province": "National",
     "deadline": "",
-    "source_url": "https://eservices.cipc.co.za/",
-    "summary": "Step-by-step guide for young entrepreneurs to register a private company directly with CIPC via BizPortal or eServices without paying expensive middlemen.",
+    "source_url": "https://www.merseta.org.za/",
+    "summary": "Manufacturing, Engineering and Related Services SETA (merSETA) pathways covering metal and engineering, automotive manufacturing, motor retail, plastics, and artisan trade-related training.",
     "eligibility": [
-      "Any South African citizen or foreign national aged 18+ with a valid ID or passport"
+      "Unemployed youth, matriculants, and TVET college students looking for trade-related or manufacturing qualifications"
     ],
     "documents": [
-      "ID copy of directors",
-      "Proposed company names (1–4 options)",
-      "Registration fee (typically R125–R175 via CIPC)"
+      "SA ID copy",
+      "Matric certificate or TVET certificate",
+      "Updated CV"
     ]
   },
   {
-    "id": "cv-template-no-experience-sa",
-    "title": "How to Write a Winning South African CV (No Experience)",
-    "category": "Guide",
+    "id": "ewseta-energy-water-skills",
+    "title": "EWSETA Energy, Renewable Power & Water Sector Programmes",
+    "category": "Learnership",
     "province": "National",
     "deadline": "",
-    "source_url": "https://saopportunity.co.za/",
-    "summary": "Simple 1–2 page CV structure tailored for South African recruiters and ATS systems—focusing on skills, matric subjects, volunteering, and clean formatting instead of photos or clutter.",
+    "source_url": "https://www.ewseta.org.za/",
+    "summary": "Energy and Water SETA (EWSETA) learnerships, bursaries, and workplace experience in electricity generation, renewable energy, water treatment, sanitation, and process control.",
     "eligibility": [
-      "Matriculants, graduates, and first-time job seekers"
+      "South African youth interested in technical energy, renewable power, and water-resource occupations"
     ],
     "documents": [
-      "Personal contact details",
-      "Education & certificates",
-      "Skills list",
-      "2–3 reachable references"
+      "SA ID copy",
+      "Matric with Maths and Science (for technical tracks) or relevant NQF qualification",
+      "CV"
+    ]
+  },
+  {
+    "id": "bankseta-banking-finance-programmes",
+    "title": "BANKSETA Banking, Finance & Insurance Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.bankseta.org.za/",
+    "summary": "Banking Sector Education and Training Authority (BANKSETA) learnerships and skills programmes preparing matriculants and graduates for careers in banking, finance, and financial services.",
+    "eligibility": [
+      "South African citizen",
+      "Matric or relevant tertiary qualification depending on the intake window"
+    ],
+    "documents": [
+      "Certified SA ID",
+      "Matric certificate / academic transcript",
+      "Updated CV"
+    ]
+  },
+  {
+    "id": "agriseta-agriculture-opportunities",
+    "title": "AgriSETA Agriculture, Farming & Agri-Business Pathways",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.agriseta.co.za/",
+    "summary": "AgriSETA learnerships, skills programmes, and workplace training for unemployed learners, graduates, agricultural workers, and emerging small farmers across South Africa.",
+    "eligibility": [
+      "Unemployed youth, graduates, or emerging farmers interested in agriculture and food production"
+    ],
+    "documents": [
+      "SA ID copy",
+      "Matric certificate or school report",
+      "Updated CV"
+    ]
+  },
+  {
+    "id": "hwseta-healthcare-social-dev",
+    "title": "HWSETA Healthcare, Nursing Support & Social Development",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.hwseta.org.za/",
+    "summary": "Health and Welfare SETA (HWSETA) learnerships and skills development covering healthcare support, social development, community care, welfare services, and occupational health and safety.",
+    "eligibility": [
+      "South African citizen",
+      "Grade 12/Matric or relevant qualification depending on the programme"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Matric certificate",
+      "Updated CV"
+    ]
+  },
+  {
+    "id": "wrseta-retail-wholesale-learnerships",
+    "title": "W&RSETA Retail, Wholesale & Supply Chain Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.wrseta.org.za/",
+    "summary": "Wholesale and Retail SETA (W&RSETA) learnerships and workplace placements for matriculants and unemployed youth entering retail operations, merchandising, and supply chain roles.",
+    "eligibility": [
+      "Unemployed South African youth",
+      "Typically Grade 12/Matric"
+    ],
+    "documents": [
+      "SA ID copy",
+      "Matric certificate",
+      "Updated CV"
     ]
   }
 ]
