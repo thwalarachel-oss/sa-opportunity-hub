@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Write a Job-Winning CV in South Africa | SA Opportunity Hub</title>
+  <meta name="description" content="Practical South African CV guide covering the ideal 2-page layout, ATS-friendly keywords, what personal details to leave out, and a pre-send checklist." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.7; color: #1f2937; max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; background: #f9fafb; }
+    .card { background: #ffffff; padding: 2rem; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+    h1, h2 { color: #0B1F3A; }
+    h1 { margin-top: 0; line-height: 1.3; }
+    h2 { margin-top: 1.8rem; font-size: 1.3rem; }
+    a { color: #047857; }
+    .tip { background: #ecfdf5; border-left: 4px solid #047857; padding: 1rem 1.25rem; border-radius: 6px; margin: 1.25rem 0; }
+    .nav, footer { margin: 1.5rem 0; font-size: 0.95rem; }
+    .nav a, footer a { margin-right: 1rem; text-decoration: none; font-weight: 500; }
+    footer { border-top: 1px solid #e5e7eb; padding-top: 1rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <a href="/">← Back to SA Opportunity Hub</a>
+  </div>
+  <article class="card">
+    <h1>How to Write a Job-Winning CV in South Africa</h1>
+    <p><strong>Updated:</strong> December 2026 · <strong>Category:</strong> Evergreen Guide</p>
+    <p>Recruiters in South Africa spend only a few seconds scanning each CV before deciding whether to shortlist it. A clean, <strong>2-page PDF CV</strong> with clear headings, relevant keywords, and zero clutter outperforms long 6-page documents almost every time.</p>
+
+    <h2>1. The Ideal South African CV Structure</h2>
+    <ul>
+      <li><strong>Header:</strong> Full name, city/province (no need for your full street address), active cellphone number, and a professional email address.</li>
+      <li><strong>Short Professional Summary (2–3 lines):</strong> Who you are, your highest qualification, and the role or learnership you are targeting.</li>
+      <li><strong>Skills & Tools:</strong> Match 5–8 keywords from the job advert (e.g. Microsoft Excel, customer service, cash handling, safety compliance, SQL).</li>
+      <li><strong>Education & Qualifications:</strong> Start with your most recent qualification (degree, N-level, or Matric) and include the institution and year.</li>
+      <li><strong>Work Experience / Volunteering:</strong> List duties in short bullet points starting with action verbs (e.g. <em>Assisted</em>, <em>Managed</em>, <em>Prepared</em>).</li>
+      <li><strong>References:</strong> 2 contactable references with their name, role, company, and phone number (or write <em>"Available on request"</em>).</li>
+    </ul>
+
+    <h2>2. What to Leave Out (POPIA & Privacy)</h2>
+    <p>Under modern recruitment practices and South Africa's <strong>POPIA</strong> privacy standards, you do <strong>not</strong> need to include your full ID number, marital status, religion, race, bank details, or a passport photo on a standard CV unless an official government form specifically asks for it.</p>
+
+    <div class="tip">
+      <strong>ATS Tip:</strong> Avoid heavy graphics, tables, or multi-column Canva templates for corporate job portals. Many Applicant Tracking Systems (ATS) cannot read text inside shapes or images—stick to simple black-and-navy formatting saved as a <strong>PDF</strong>.
+    </div>
+
+    <h2>3. Quick Pre-Send Checklist</h2>
+    <ul>
+      <li>Proofread for spelling mistakes and consistent dates.</li>
+      <li>Name your file professionally: <code>FirstName_LastName_CV_2026.pdf</code>.</li>
+      <li>Write a brief, polite 3-sentence email body when applying by email—never send a blank email with only an attachment.</li>
+    </ul>
+  </article>
+  <footer>
+    <a href="/">Home</a>
+    <a href="/about.html">About Us</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/terms.html">Terms of Use</a>
+    <p>© 2026 SA Opportunity Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
