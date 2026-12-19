@@ -33,5 +33,155 @@
       "Academic transcript",
       "Short motivation letter"
     ]
+  },
+  {
+    "id": "nsfas-2027",
+    "title": "NSFAS Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-31",
+    "source_url": "https://www.nsfas.org.za/",
+    "summary": "Government-funded bursary covering tuition, accommodation, transport, and living allowances for qualifying South African students at public universities and TVET colleges.",
+    "eligibility": [
+      "South African citizen",
+      "Combined household income below R350 000 per year (or R600 000 for students with disabilities)",
+      "Accepted at a public institution"
+    ],
+    "documents": [
+      "Certified ID copy",
+      "Parent or guardian ID copies",
+      "Proof of income or SASSA letter",
+      "Signed consent form"
+    ]
+  },
+  {
+    "id": "funza-lushaka-2027",
+    "title": "Funza Lushaka Teaching Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-31",
+    "source_url": "https://www.funzalushaka.doe.gov.za/",
+    "summary": "Full-cost bursary aimed at promoting teaching as a profession in South Africa. Recipients commit to teaching in a public school after graduating.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted into an approved BEd or PGCE programme at a public university",
+      "Strong academic record in priority subjects"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate or latest results",
+      "Proof of university admission"
+    ]
+  },
+  {
+    "id": "eskom-learnerships-2027",
+    "title": "Eskom Artisan & Technical Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "2027-02-28",
+    "source_url": "https://www.eskom.co.za/careers/",
+    "summary": "Structured technical training combining classroom theory with practical workplace experience in electrical, mechanical, and instrumentation trades.",
+    "eligibility": [
+      "South African citizen",
+      "N2 certificate or Grade 12 with Maths & Physical Science",
+      "Medically fit for site work"
+    ],
+    "documents": [
+      "Certified ID",
+      "Grade 12 or N2 certificate",
+      "Updated CV",
+      "Proof of residence"
+    ]
+  },
+  {
+    "id": "nyda-grant-programme",
+    "title": "NYDA Grant Programme for Youth Entrepreneurs",
+    "category": "Grant",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nyda.gov.za/",
+    "summary": "Non-refundable financial grant and business development support helping young South African entrepreneurs start or grow small enterprises.",
+    "eligibility": [
+      "SA citizen aged 18–35",
+      "Viable business idea or existing micro-enterprise",
+      "Willingness to complete NYDA business management training"
+    ],
+    "documents": [
+      "Certified ID",
+      "Business plan or pitch deck",
+      "Proof of residence",
+      "Tax clearance (if registered)"
+    ]
+  },
+  {
+    "id": "sef-small-business",
+    "title": "Small Enterprise Finance Agency (sefa) Funding",
+    "category": "Grant",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sefa.org.za/",
+    "summary": "Direct lending and wholesale funding solutions designed to support South African SMMEs, co-operatives, and early-stage businesses across all provinces.",
+    "eligibility": [
+      "Registered South African business",
+      "At least 51% SA ownership",
+      "Demonstrated ability to repay and clear business case"
+    ],
+    "documents": [
+      "CIPC registration documents",
+      "Business plan",
+      "6 months bank statements",
+      "Certified IDs of directors"
+    ]
+  },
+  {
+    "id": "sayouth-entry-jobs",
+    "title": "SA Youth (SAYouth.mobi) Entry-Level Opportunities",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sayouth.mobi/",
+    "summary": "Zero-rated national network connecting unemployed South African youth directly to entry-level jobs, learnerships, internships, and volunteering roles.",
+    "eligibility": [
+      "South African citizen aged 18–34",
+      "Active SA ID number",
+      "Mobile phone number for alerts"
+    ],
+    "documents": [
+      "SA ID number",
+      "Basic CV (can be created on the platform)",
+      "Matric results or certificates"
+    ]
+  },
+  {
+    "id": "cv-guide-sa",
+    "title": "How to Write a Job-Winning CV in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sa-opportunity-hub.vercel.app/",
+    "summary": "Practical guide covering the ideal 2-page South African CV format, ATS-friendly keywords, what personal details to leave out, and a simple checklist before emailing recruiters.",
+    "eligibility": [
+      "All job seekers, graduates, and matriculants"
+    ],
+    "documents": [
+      "None required—just a blank Word or Google Doc and your work/study dates"
+    ]
+  },
+  {
+    "id": "bursary-motivation-guide",
+    "title": "How to Write a Strong Bursary Motivation Letter",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sa-opportunity-hub.vercel.app/",
+    "summary": "Template and breakdown showing how to introduce yourself, explain your financial need respectfully, highlight achievements, and tie your chosen degree to South Africa's skills needs.",
+    "eligibility": [
+      "Grade 12 learners, university students, and TVET applicants"
+    ],
+    "documents": [
+      "Academic transcript",
+      "Copy of the bursary advertisement",
+      "1-page blank document"
+    ]
   }
 ]
