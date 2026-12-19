@@ -251,5 +251,77 @@
     "documents": [
       "None—just verify every email domain and official portal before sending your ID"
     ]
+  },
+  {
+    "id": "yes-youth-employment-service",
+    "title": "YES Programme: Paid 12-Month Work Experience for Youth",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.yes4youth.co.za/",
+    "summary": "The Youth Employment Service (YES) connects unemployed South African youth aged 18–35 to 12-month paid quality work experiences across leading companies.",
+    "eligibility": [
+      "South African citizen aged 18–35",
+      "Currently unemployed",
+      "Black youth (African, Coloured, or Indian) per B-BBEE criteria"
+    ],
+    "documents": [
+      "SA ID",
+      "Updated CV",
+      "Active email address and mobile number"
+    ]
+  },
+  {
+    "id": "epwp-public-works-guide",
+    "title": "How to Apply for EPWP Jobs in Your Municipality",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.epwp.gov.za/",
+    "summary": "Guide to applying for Expanded Public Works Programme (EPWP) short-term jobs in construction, cleaning, social services, and environmental care across local municipalities.",
+    "eligibility": [
+      "Unemployed South Africans including youth, women, and persons with disabilities",
+      "Local ward residents prioritized"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Proof of residence / Ward Councillor letter",
+      "Bank account details (once selected)"
+    ]
+  },
+  {
+    "id": "cipc-register-company-sa",
+    "title": "How to Register a Small Business (Pty Ltd) on CIPC",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://eservices.cipc.co.za/",
+    "summary": "Step-by-step guide for young entrepreneurs to register a private company directly with CIPC via BizPortal or eServices without paying expensive middlemen.",
+    "eligibility": [
+      "Any South African citizen or foreign national aged 18+ with a valid ID or passport"
+    ],
+    "documents": [
+      "ID copy of directors",
+      "Proposed company names (1–4 options)",
+      "Registration fee (typically R125–R175 via CIPC)"
+    ]
+  },
+  {
+    "id": "cv-template-no-experience-sa",
+    "title": "How to Write a Winning South African CV (No Experience)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://saopportunity.co.za/",
+    "summary": "Simple 1–2 page CV structure tailored for South African recruiters and ATS systems—focusing on skills, matric subjects, volunteering, and clean formatting instead of photos or clutter.",
+    "eligibility": [
+      "Matriculants, graduates, and first-time job seekers"
+    ],
+    "documents": [
+      "Personal contact details",
+      "Education & certificates",
+      "Skills list",
+      "2–3 reachable references"
+    ]
   }
 ]
