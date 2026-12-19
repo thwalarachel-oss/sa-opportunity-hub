@@ -374,5 +374,144 @@
       "Matric certificate",
       "Updated CV"
     ]
+  },
+  {
+    "id": "aspen-bursaries-2027",
+    "title": "Aspen Pharmacare Bursaries 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-31",
+    "source_url": "https://www.graduates24.com/bursaries",
+    "summary": "Aspen Pharmacare is inviting South African students to apply for its 2027 undergraduate bursary programme covering pharmacy, commerce, and related scarce-skills degrees at selected institutions.",
+    "eligibility": [
+      "South African citizen",
+      "Undergraduate student studying an approved degree at a selected South African institution",
+      "Strong academic performance and financial need"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Latest academic record or Matric certificate",
+      "Proof of registration or acceptance",
+      "Proof of household income"
+    ]
+  },
+  {
+    "id": "armscor-external-bursary-2027",
+    "title": "Armscor External Bursary Scheme 2027 (Engineering, IT & Science)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-02-26",
+    "source_url": "https://www.studentroom.co.za/",
+    "summary": "Armscor, in partnership with the South African defence industry, offers full external bursaries for 2027 studies in Engineering, Information Technology, and Science fields.",
+    "eligibility": [
+      "South African citizen",
+      "Accepted or enrolled in Engineering, IT, or Science studies at an accredited South African university",
+      "Strong academic record"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Matric certificate or latest academic transcript",
+      "Proof of university acceptance/registration",
+      "Updated CV"
+    ]
+  },
+  {
+    "id": "national-treasury-internship-2027",
+    "title": "National Treasury 24-Month Graduate Internship Programme 2027",
+    "category": "Internship",
+    "province": "Gauteng",
+    "deadline": "2027-01-15",
+    "source_url": "https://www.studentroom.co.za/",
+    "summary": "The National Treasury in Pretoria invites unemployed South African graduates to apply for its structured 24-month graduate internship programme across finance, economics, policy, and corporate support.",
+    "eligibility": [
+      "Unemployed South African graduate",
+      "Completed relevant undergraduate degree or diploma",
+      "No prior formal internship experience in government"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Degree/diploma certificate and academic transcript",
+      "Updated CV",
+      "Motivation letter"
+    ]
+  },
+  {
+    "id": "eskom-yes-learnership-2027",
+    "title": "Eskom YES Programme 2026/2027 (Grade 12 Youth)",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "2026-12-23",
+    "source_url": "https://www.studentroom.co.za/",
+    "summary": "Eskom invites unemployed South African youth to apply for its 12-month Youth Employment Service (YES) Programme offering paid workplace experience (current openings include KwaZulu-Natal and Free State).",
+    "eligibility": [
+      "Unemployed South African youth aged 18–35",
+      "Minimum Grade 12 (Matric)",
+      "Not previously enrolled on a YES programme"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Matric certificate",
+      "Updated CV",
+      "Proof of residence"
+    ]
+  },
+  {
+    "id": "dsac-heritage-bursary-2027",
+    "title": "DSAC Heritage Bursary 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-31",
+    "source_url": "https://fundiconnect.co.za/bursaries-2027",
+    "summary": "Department of Sport, Arts and Culture (DSAC) bursaries for students pursuing heritage-related studies including history, archaeology, archives, library science, and museum studies.",
+    "eligibility": [
+      "South African citizen aged 40 or younger",
+      "Minimum 65% academic average",
+      "Studying or accepted into an approved heritage-related qualification"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Latest academic transcript or Matric results",
+      "Proof of admission/registration",
+      "Motivation letter"
+    ]
+  },
+  {
+    "id": "stanlib-absip-bursary-2027",
+    "title": "STANLIB-ABSIP Bursary Fund 2027 (Finance & Banking)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-16",
+    "source_url": "https://allbursaries.co.za/",
+    "summary": "Comprehensive fully-funded bursary covering tuition, books, accommodation, laptop, and stipend for qualifying South African students pursuing finance, investment, and banking careers.",
+    "eligibility": [
+      "South African citizen",
+      "Enrolled or accepted in a finance, accounting, economics, or related degree",
+      "Financial need and strong academic merit"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Academic results",
+      "Proof of university registration or acceptance",
+      "Proof of household income"
+    ]
+  },
+  {
+    "id": "outsourcing-call-centre-learnership-2027",
+    "title": "OUTsurance 12-Month Call Centre Learnership 2027",
+    "category": "Learnership",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.graduates24.com/learnerships",
+    "summary": "OUTsurance in Centurion invites unemployed South African youth to join a structured 12-month Call Centre Learnership providing practical workplace experience in insurance and customer service.",
+    "eligibility": [
+      "Unemployed South African youth",
+      "Grade 12 (Matric)",
+      "Strong communication skills and willingness to learn"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Matric certificate",
+      "Updated CV"
+    ]
   }
 ]
