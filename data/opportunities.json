@@ -513,5 +513,75 @@
       "Matric certificate",
       "Updated CV"
     ]
+  },
+  {
+    "id": "nsfas-application-checklist-2027",
+    "title": "How to Apply for NSFAS Without Rejection: Documents, Appeals & Tips",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nsfas.org.za/",
+    "summary": "Complete walkthrough for South African students applying to NSFAS: household income thresholds, consent forms, common portal errors, what to do if funded with conditions, and how to submit a clear appeal with supporting proof.",
+    "eligibility": [
+      "Matriculants, TVET college applicants, and returning university students applying for government funding"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Parent/guardian or spouse ID copies",
+      "Proof of income or SASSA confirmation",
+      "Signed NSFAS consent form"
+    ]
+  },
+  {
+    "id": "seta-learnership-scam-guide-sa",
+    "title": "How to Spot Bursary, Learnership & Job Scams in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/terms.html",
+    "summary": "Practical red-flag checklist for South African youth: why legitimate SETA learnerships and government jobs never charge registration or medical fees, how to verify official domains, and where to report fake WhatsApp recruiters.",
+    "eligibility": [
+      "All South African job seekers, learners, and graduates"
+    ],
+    "documents": [
+      "Screenshot of suspicious advert",
+      "Official organisation website for cross-checking"
+    ]
+  },
+  {
+    "id": "cipc-company-registration-guide-sa",
+    "title": "CIPC Company Registration & Youth Grant Readiness Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nyda.gov.za/",
+    "summary": "Step-by-step overview of registering a Pty Ltd on CIPC, keeping director IDs and contact details accurate, opening a business bank account, and preparing documents before applying for NYDA or sefa funding.",
+    "eligibility": [
+      "South African entrepreneurs aged 18–35+ preparing a micro-enterprise or SMME"
+    ],
+    "documents": [
+      "Valid SA ID or smart card",
+      "Business name options",
+      "Proof of residential/business address",
+      "Basic business plan"
+    ]
+  },
+  {
+    "id": "tvet-nated-wil-guide-sa",
+    "title": "TVET NATED N1–N6 & In-Service Training (WIL) Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.merseta.org.za/",
+    "summary": "Explains how TVET engineering and business students move from N-course exams to Work-Integrated Learning (WIL) placements, trade test readiness, and logbook completion for qualification awards.",
+    "eligibility": [
+      "Current and former South African TVET college students"
+    ],
+    "documents": [
+      "Statement of results (N1–N6)",
+      "Certified ID copy",
+      "Updated CV",
+      "College WIL placement letter"
+    ]
   }
 ]
