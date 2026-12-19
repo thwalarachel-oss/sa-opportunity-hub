@@ -1,0 +1,37 @@
+[
+  {
+    "id": "sasol-eng-2027",
+    "title": "Sasol Engineering Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-31",
+    "source_url": "https://www.sasolbursaries.com/",
+    "summary": "Full-time bursary covering tuition, accommodation, and book allowance for South African students pursuing engineering degrees.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths & Physical Science"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of university application"
+    ]
+  },
+  {
+    "id": "limpopo-youth-guide",
+    "title": "How to Prepare a Winning Bursary Application",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://saopportunity.co.za",
+    "summary": "Step-by-step guide covering certified documents, motivation letters, and common mistakes South African applicants should avoid.",
+    "eligibility": [
+      "All Grade 12 learners and university students"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Short motivation letter"
+    ]
+  }
+]
