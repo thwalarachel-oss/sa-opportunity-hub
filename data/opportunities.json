@@ -183,5 +183,73 @@
       "Copy of the bursary advertisement",
       "1-page blank document"
     ]
+  },
+  {
+    "id": "sayouth-datafree-guide",
+    "title": "How to Register on SA Youth (100% Data-Free)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sayouth.mobi/",
+    "summary": "Step-by-step guide to joining SA Youth for free without using airtime or data (zero-rated across MTN, Vodacom, Cell C, and Telkom). Find jobs, learnerships, and volunteering close to home.",
+    "eligibility": [
+      "South African or Refugee ID aged 15–34",
+      "Active mobile number and postal code"
+    ],
+    "documents": [
+      "SA ID number",
+      "Email address (optional)",
+      "Basic work/school details"
+    ]
+  },
+  {
+    "id": "essa-labour-database",
+    "title": "ESSA: Register on the Free Government Jobseeker Database",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://essa.labour.gov.za/EssaOnline/WebBeans/",
+    "summary": "The Department of Employment and Labour's free public matching system. Essential for being matched to government learnerships, EPWP posts, and internships—and required when claiming UIF.",
+    "eligibility": [
+      "South African citizen or valid ID",
+      "Any qualification or experience level"
+    ],
+    "documents": [
+      "13-digit SA ID number",
+      "Surname",
+      "Email address (or visit a local Labour Centre with your ID and CV)"
+    ]
+  },
+  {
+    "id": "no-experience-jobs-sa",
+    "title": "How to Get a Job in South Africa With No Experience",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sa-opportunity-hub.vercel.app/",
+    "summary": "Practical roadmap for matriculants and unemployed youth with zero formal work history: combining SA Youth, EPWP, learnerships, volunteering, and a clean skills-based CV.",
+    "eligibility": [
+      "Matriculants, youth, and career starters with no formal work experience"
+    ],
+    "documents": [
+      "SA ID",
+      "Updated 1-page or 2-page CV",
+      "Matric results or certificates"
+    ]
+  },
+  {
+    "id": "spot-job-scams-sa",
+    "title": "How to Spot Fake Job & Bursary Scams in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sa-opportunity-hub.vercel.app/",
+    "summary": "Checklist protecting job seekers from recruitment fraud. Under South African law, no legitimate employer or agency may charge you an application, placement, or interview fee.",
+    "eligibility": [
+      "All South African job seekers and bursary applicants"
+    ],
+    "documents": [
+      "None—just verify every email domain and official portal before sending your ID"
+    ]
   }
 ]
