@@ -3,157 +3,169 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SA Opportunity Hub 2.0 — South Africa's Digital Opportunities Portal</title>
-  <meta name="description" content="Explore verified bursaries, jobs, funding, learnerships, tenders, and business guides across South Africa." />
+  <title>SA Opportunity Hub — Discover Bursaries, Jobs, Funding &amp; Tenders in One Place</title>
+  <meta name="description" content="Real Opportunities. Practical Guidance. A Better Future. Explore verified South African bursaries, jobs, learnerships, funding, tenders, and practical guides at saopportunity.co.za." />
+  <link rel="canonical" href="https://www.saopportunity.co.za/" />
   <meta name="theme-color" content="#040814" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SA Opportunity Hub — South Africa's Digital Opportunities Portal" />
+  <meta property="og:description" content="Discover verified bursaries, jobs, learnerships, funding opportunities, tenders and practical guides across South Africa." />
+  <meta property="og:url" content="https://www.saopportunity.co.za/" />
+  <meta property="og:image" content="https://www.saopportunity.co.za/logo.png" />
+
+  <!-- Inter Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
-      }
+  <!-- Structured Data (WebSite + SearchAction) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "SA Opportunity Hub",
+    "url": "https://www.saopportunity.co.za/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.saopportunity.co.za/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
     }
+  }
+  </script>
+
+  <!-- Three.js Import Map (for your GPGPU Particle Swarm) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
   </script>
 
   <style>
     :root {
-      --navy-950: #040814;
-      --navy-900: #0b192c;
+      --obsidian: #040814;
+      --deep-navy: #0B192C;
       --navy-800: #132843;
-      --gold-500: #d4af37;
-      --gold-400: #f5c518;
-      --bg-light: #f4f6f9;
-      --surface: #ffffff;
-      --text-main: #0f172a;
+      --gold: #D4AF37;
+      --gold-bright: #E8C547;
+      --slate-bg: #F4F6F9;
+      --white: #FFFFFF;
+      --mint: #DCFCE7;
+      --mint-text: #166534;
+      --text-main: #0F172A;
       --text-muted: #475569;
-      --border: #e2e8f0;
-      --success: #16a34a;
-      --warning: #d97706;
-      --danger: #dc2626;
+      --border: #E2E8F0;
       --radius: 14px;
       --shadow: 0 10px 30px rgba(4, 8, 20, 0.08);
-      --sidebar-w: 260px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg-light); color: var(--text-main); line-height: 1.5; overflow-x: hidden; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--obsidian);
+      color: var(--text-main);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
     a { color: inherit; text-decoration: none; }
     button, input, select, textarea { font-family: inherit; }
 
-    /* Layout */
-    .app-shell { display: flex; min-height: 100vh; }
-
-    /* Sidebar */
-    .sidebar {
-      width: var(--sidebar-w);
-      background: var(--navy-950);
-      color: #e2e8f0;
+    /* Fixed Particle Swarm Background */
+    #swarm-bg {
       position: fixed;
-      inset: 0 auto 0 0;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      background: var(--obsidian);
+    }
+    #swarm-bg canvas { display: block; width: 100% !important; height: 100% !important; }
+
+    /* Main Content Layer above Swarm */
+    .page-layer {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
-      z-index: 40;
-      border-right: 1px solid rgba(212, 175, 55, 0.18);
-      transition: transform 0.25s ease;
+    }
+
+    /* Sticky Top Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(4, 8, 20, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
     .brand {
-      padding: 20px;
       display: flex;
       align-items: center;
       gap: 12px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
-      color: var(--navy-950);
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 16px;
+      color: var(--white);
       flex-shrink: 0;
     }
-    .brand-text strong { display: block; font-size: 14px; color: #fff; letter-spacing: 0.2px; }
-    .brand-text span { font-size: 11px; color: var(--gold-400); font-weight: 600; }
-
-    .nav-scroll { flex: 1; overflow-y: auto; padding: 14px 12px; }
-    .nav-group-label {
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #94a3b8;
-      padding: 12px 12px 6px;
-      font-weight: 700;
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--white);
+      padding: 2px;
+      object-fit: contain;
+      border: 1px solid rgba(212, 175, 55, 0.45);
     }
-    .nav-btn {
-      width: 100%;
+    .brand-text strong { display: block; font-size: 15px; font-weight: 800; letter-spacing: -0.2px; }
+    .brand-text span { display: block; font-size: 10px; font-weight: 700; color: var(--gold); letter-spacing: 1px; text-transform: uppercase; }
+
+    .nav-links {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 12px;
-      margin-bottom: 2px;
-      border: 0;
-      border-radius: 10px;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-link {
       background: transparent;
-      color: #cbd5e1;
-      font-size: 13.5px;
-      font-weight: 500;
+      border: 0;
+      color: #CBD5E1;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 8px;
       cursor: pointer;
       transition: all 0.18s ease;
-      text-align: left;
     }
-    .nav-btn:hover { background: rgba(255, 255, 255, 0.07); color: #fff; }
-    .nav-btn.active { background: rgba(212, 175, 55, 0.16); color: var(--gold-400); font-weight: 600; }
-    .nav-badge {
-      background: var(--gold-500);
-      color: var(--navy-950);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 99px;
+    .nav-link:hover, .nav-link.active {
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.14);
     }
-
-    /* Main Content */
-    .main-wrap {
-      flex: 1;
-      margin-left: var(--sidebar-w);
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* Topbar */
-    .topbar {
-      height: 64px;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 24px;
-      position: sticky;
-      top: 0;
-      z-index: 30;
-    }
-    .topbar-left { display: flex; align-items: center; gap: 12px; }
-    .menu-toggle {
+    .mobile-toggle {
       display: none;
-      background: var(--bg-light);
-      border: 1px solid var(--border);
+      background: var(--deep-navy);
+      color: var(--white);
+      border: 1px solid rgba(212, 175, 55, 0.35);
       border-radius: 8px;
-      padding: 7px 10px;
-      cursor: pointer;
+      padding: 8px 12px;
       font-size: 16px;
+      cursor: pointer;
     }
-    .topbar-title { font-size: 16px; font-weight: 700; color: var(--navy-900); }
-    .topbar-actions { display: flex; align-items: center; gap: 10px; }
 
     /* Buttons */
     .btn {
@@ -161,152 +173,157 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 9px 16px;
+      padding: 10px 18px;
       border-radius: 10px;
-      border: 1px solid transparent;
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 700;
+      border: 1px solid transparent;
       cursor: pointer;
       transition: all 0.18s ease;
     }
-    .btn-primary { background: var(--navy-900); color: #fff; }
-    .btn-primary:hover { background: var(--navy-800); }
-    .btn-gold { background: linear-gradient(135deg, var(--gold-400), var(--gold-500)); color: var(--navy-950); }
-    .btn-gold:hover { filter: brightness(1.06); }
-    .btn-outline { background: #fff; border-color: var(--border); color: var(--navy-900); }
-    .btn-outline:hover { border-color: var(--navy-900); }
-    .btn-sm { padding: 6px 12px; font-size: 12.5px; border-radius: 8px; }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; }
+    .btn-gold { background: var(--gold); color: var(--obsidian); }
+    .btn-gold:hover { background: var(--gold-bright); transform: translateY(-1px); }
+    .btn-navy { background: var(--deep-navy); color: var(--white); }
+    .btn-navy:hover { background: var(--navy-800); }
+    .btn-outline-light { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.25); color: var(--white); }
+    .btn-outline-light:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-outline { background: var(--white); border-color: var(--border); color: var(--deep-navy); }
+    .btn-outline:hover { border-color: var(--deep-navy); }
+    .btn-sm { padding: 7px 13px; font-size: 12.5px; }
 
-    /* Hero with Particle Swarm */
+    /* Hero Section (transparent to show Particle Swarm behind it) */
     .hero {
+      padding: 78px 20px 84px;
+      text-align: center;
+      color: var(--white);
       position: relative;
-      background: var(--navy-950);
-      color: #fff;
-      min-height: 380px;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      border-bottom: 3px solid var(--gold-500);
+      background: radial-gradient(circle at center, rgba(4, 8, 20, 0.35), rgba(4, 8, 20, 0.72));
+      border-bottom: 3px solid var(--gold);
     }
-    #swarm-container {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      opacity: 0.78;
-      pointer-events: none;
-    }
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 20% 50%, rgba(4, 8, 20, 0.35), rgba(4, 8, 20, 0.88));
-      z-index: 1;
-    }
-    .hero-inner {
-      position: relative;
-      z-index: 2;
-      max-width: 820px;
-      padding: 48px 32px;
-    }
-    .hero-pill {
+    .hero-inner { max-width: 820px; margin: 0 auto; }
+    .hero-tagline {
       display: inline-block;
-      background: rgba(212, 175, 55, 0.16);
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      color: var(--gold-400);
-      font-size: 12px;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold);
+      font-size: 11.5px;
       font-weight: 700;
-      padding: 5px 12px;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 6px 14px;
       border-radius: 99px;
-      margin-bottom: 14px;
+      margin-bottom: 18px;
     }
-    .hero h1 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; line-height: 1.12; margin-bottom: 14px; }
-    .hero p { font-size: 16px; color: #cbd5e1; margin-bottom: 24px; max-width: 620px; }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.55);
+    }
+    .hero p {
+      font-size: 16.5px;
+      color: #E2E8F0;
+      max-width: 660px;
+      margin: 0 auto 28px;
+    }
     .hero-search {
       display: flex;
       gap: 10px;
-      background: #fff;
+      background: var(--white);
       padding: 8px;
       border-radius: 14px;
-      max-width: 640px;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      max-width: 660px;
+      margin: 0 auto 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
     }
     .hero-search input {
       flex: 1;
       border: 0;
       outline: none;
-      padding: 10px 14px;
+      padding: 12px 14px;
       font-size: 15px;
-      color: var(--navy-950);
+      color: var(--obsidian);
     }
+    .hero-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
-    /* Page Container */
-    .content { padding: 28px 24px 60px; max-width: 1280px; width: 100%; margin: 0 auto; }
-    .view-section { display: none; }
-    .view-section.active { display: block; }
-
+    /* Solid Slate Content Surface below Hero */
+    .surface-wrap {
+      background: rgba(244, 246, 249, 0.97);
+      flex: 1;
+    }
+    .container { max-width: 1240px; margin: 0 auto; padding: 48px 20px; }
     .section-head {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
       gap: 12px;
-      margin: 28px 0 16px;
+      margin-bottom: 22px;
       flex-wrap: wrap;
     }
-    .section-head h2 { font-size: 20px; font-weight: 800; color: var(--navy-900); }
-    .section-head p { font-size: 13.5px; color: var(--text-muted); }
+    .section-head h2 { font-size: 24px; font-weight: 800; color: var(--obsidian); }
+    .section-head p { font-size: 14px; color: var(--text-muted); }
+
+    /* View Switching */
+    .view-section { display: none; }
+    .view-section.active { display: block; }
 
     /* Grids & Cards */
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .stat-card {
-      background: var(--surface);
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 42px; }
+    .cat-card {
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px 20px;
-      box-shadow: var(--shadow);
+      padding: 20px;
+      cursor: pointer;
+      transition: all 0.18s ease;
     }
-    .stat-card span { font-size: 12.5px; color: var(--text-muted); font-weight: 600; }
-    .stat-card strong { display: block; font-size: 26px; color: var(--navy-900); margin-top: 4px; }
+    .cat-card:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: var(--shadow); }
+    .cat-card strong { display: block; font-size: 16px; color: var(--deep-navy); margin: 8px 0 4px; }
+    .cat-card p { font-size: 13px; color: var(--text-muted); }
 
     .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
     .opp-card {
-      background: var(--surface);
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 20px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      transition: all 0.18s ease;
     }
-    .opp-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: rgba(212, 175, 55, 0.55); }
-    .opp-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .opp-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: rgba(212, 175, 55, 0.6); }
+    .opp-badges { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
       padding: 4px 9px;
       border-radius: 99px;
-      background: #e2e8f0;
-      color: var(--navy-900);
     }
-    .badge-navy { background: var(--navy-900); color: #fff; }
-    .badge-gold { background: rgba(212, 175, 55, 0.18); color: #8a6d0b; }
-    .badge-green { background: #dcfce7; color: #166534; }
-    .opp-card h3 { font-size: 16px; font-weight: 700; color: var(--navy-900); line-height: 1.3; }
-    .opp-meta { font-size: 12.5px; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge-navy { background: var(--deep-navy); color: var(--white); }
+    .badge-gold { background: rgba(212, 175, 55, 0.2); color: #7C5E00; }
+    .badge-mint { background: var(--mint); color: var(--mint-text); }
+    .opp-card h3 { font-size: 16px; font-weight: 700; color: var(--obsidian); line-height: 1.3; }
+    .opp-meta { font-size: 12.5px; color: var(--text-muted); }
     .opp-summary { font-size: 13.5px; color: #334155; flex: 1; }
     .opp-actions { display: flex; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border); }
 
     /* Filters */
     .filter-bar {
-      background: var(--surface);
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 16px;
       display: grid;
       grid-template-columns: 2fr repeat(3, 1fr);
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .input, select, textarea {
       width: 100%;
@@ -314,43 +331,71 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       font-size: 13.5px;
-      background: #fff;
+      background: var(--white);
       color: var(--text-main);
     }
 
-    /* Info Box / Disclaimer */
+    /* AdSense Reserved Slot (Prevents CLS) */
+    .ad-slot {
+      min-height: 100px;
+      margin: 28px 0;
+      background: #E9EEF5;
+      border: 1px dashed #CBD5E1;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: #64748B;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    /* Inline Form Status Banner */
+    .status-banner {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .status-banner.success { display: block; background: var(--mint); color: var(--mint-text); border: 1px solid #86EFAC; }
+    .status-banner.error { display: block; background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }
+
+    /* Panels & Trust Notice */
     .panel {
-      background: var(--surface);
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 24px;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
-    .disclaimer {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      color: #92400e;
-      padding: 12px 16px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      margin: 14px 0;
+    .trust-strip {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      margin-top: 24px;
     }
 
     /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(4, 8, 20, 0.65);
+      background: rgba(4, 8, 20, 0.72);
       display: none;
       align-items: center;
       justify-content: center;
       padding: 20px;
-      z-index: 60;
+      z-index: 80;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      background: #fff;
+      background: var(--white);
       border-radius: 16px;
       max-width: 680px;
       width: 100%;
@@ -359,372 +404,252 @@
       padding: 26px;
       box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
     }
-    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
-    .close-btn { border: 0; background: var(--bg-light); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 18px; }
+    .modal-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .close-btn { border: 0; background: var(--slate-bg); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 18px; }
     .modal ul { padding-left: 20px; margin: 8px 0 14px; font-size: 14px; color: #334155; }
-
-    /* Table */
-    .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-    th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); }
-    th { font-size: 12px; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.5px; }
 
     /* Footer */
     footer {
-      margin-top: auto;
-      background: var(--navy-950);
-      color: #94a3b8;
-      padding: 26px 24px;
-      font-size: 13px;
+      background: var(--obsidian);
+      color: #CBD5E1;
+      padding: 34px 20px;
       text-align: center;
+      border-top: 2px solid var(--gold);
+      font-size: 13px;
     }
-    footer a { color: var(--gold-400); margin: 0 8px; }
+    footer a { color: var(--gold); margin: 0 10px; font-weight: 600; }
 
-    /* Responsive */
     @media (max-width: 960px) {
-      .sidebar { transform: translateX(-100%); }
-      .sidebar.open { transform: translateX(0); }
-      .main-wrap { margin-left: 0; }
-      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 66px;
+        left: 0;
+        right: 0;
+        background: var(--obsidian);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 20px;
+        border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      }
+      .nav-links.open { display: flex; }
+      .mobile-toggle { display: inline-flex; }
       .filter-bar { grid-template-columns: 1fr; }
       .hero-search { flex-direction: column; }
     }
   </style>
 </head>
 <body>
-  <div class="app-shell">
-    <!-- SIDEBAR -->
-    <aside class="sidebar" id="sidebar">
-      <div class="brand">
-        <div class="brand-mark">SA</div>
-        <div class="brand-text">
-          <strong>SA Opportunity Hub</strong>
-          <span>PORTAL 2.0</span>
-        </div>
+
+  <!-- FIXED FULL-SCREEN THREE.JS GPGPU PARTICLE SWARM BACKGROUND -->
+  <div id="swarm-bg" aria-hidden="true"></div>
+
+  <div class="page-layer">
+    <!-- STICKY HEADER -->
+    <header class="site-header">
+      <div class="nav-inner">
+        <a href="#" class="brand" onclick="switchView('home'); return false;">
+          <img src="logo.png" alt="SA Opportunity Hub logo" class="brand-logo" onerror="this.style.display='none'" />
+          <div class="brand-text">
+            <strong>SA Opportunity Hub</strong>
+            <span>Real Opportunities</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+          <button class="nav-link active" data-view="home">Home</button>
+          <button class="nav-link" data-view="explore" data-cat="Bursary">Bursaries</button>
+          <button class="nav-link" data-view="explore" data-cat="Job">Jobs</button>
+          <button class="nav-link" data-view="explore" data-cat="Learnership">Learnerships</button>
+          <button class="nav-link" data-view="explore" data-cat="Funding">Funding</button>
+          <button class="nav-link" data-view="explore" data-cat="Tender">Tenders</button>
+          <button class="nav-link" data-view="explore" data-cat="Guide">Guides</button>
+          <button class="nav-link" data-view="saved">Saved (<span id="saved-count">0</span>)</button>
+          <button class="nav-link" data-view="advertiser">Advertise</button>
+        </nav>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">☰</button>
       </div>
-      <div class="nav-scroll">
-        <div class="nav-group-label">Discover</div>
-        <button class="nav-btn active" data-view="home">🏠 Explore Home</button>
-        <button class="nav-btn" data-view="explore">🔎 Explore All</button>
-        <button class="nav-btn" data-view="explore" data-cat="Bursary">🎓 Bursaries</button>
-        <button class="nav-btn" data-view="explore" data-cat="Guide">📘 Guides</button>
-        <button class="nav-btn" data-view="explore" data-cat="Job">💼 Jobs</button>
-        <button class="nav-btn" data-view="explore" data-cat="Learnership">🛠️ Learnerships</button>
-        <button class="nav-btn" data-view="explore" data-cat="Funding">💰 Funding</button>
-        <button class="nav-btn" data-view="explore" data-cat="Tender">📄 Tenders</button>
+    </header>
 
-        <div class="nav-group-label">My Workspace</div>
-        <button class="nav-btn" data-view="dashboard">📊 Dashboard</button>
-        <button class="nav-btn" data-view="saved">🔖 Saved <span class="nav-badge" id="saved-count">0</span></button>
-        <button class="nav-btn" data-view="applications">✅ My Applications</button>
-        <button class="nav-btn" data-view="notifications">🔔 Notifications</button>
+    <!-- HOME VIEW -->
+    <section class="view-section active" id="view-home">
+      <div class="hero">
+        <div class="hero-inner">
+          <span class="hero-tagline">Discover Bursaries, Jobs, Funding &amp; Tenders in One Place</span>
+          <h1>Your Next Opportunity Starts Here.</h1>
+          <p>Discover bursaries, jobs, learnerships, funding opportunities, tenders and practical guides designed to help South Africans move forward.</p>
 
-        <div class="nav-group-label">Growth &amp; Portals</div>
-        <button class="nav-btn" data-view="resources">📂 Resource Centre</button>
-        <button class="nav-btn" data-view="tools">🧮 Business Tools</button>
-        <button class="nav-btn" data-view="community">💬 Community</button>
-        <button class="nav-btn" data-view="advertiser">📣 Advertiser Portal</button>
-        <button class="nav-btn" data-view="admin">🛡️ Admin Preview</button>
-      </div>
-    </aside>
+          <form class="hero-search" id="hero-search-form">
+            <input type="search" id="hero-search-input" placeholder="Search opportunities, funding, jobs or bursaries..." />
+            <button type="submit" class="btn btn-gold">Search</button>
+          </form>
 
-    <!-- MAIN -->
-    <div class="main-wrap">
-      <header class="topbar">
-        <div class="topbar-left">
-          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
-          <span class="topbar-title" id="page-title">Explore SA Opportunity Hub 2.0</span>
-        </div>
-        <div class="topbar-actions">
-          <button class="btn btn-outline btn-sm" id="btn-auth-modal">Sign In / Profile</button>
-          <button class="btn btn-gold btn-sm" onclick="switchView('explore')">Explore Opportunities</button>
-        </div>
-      </header>
-
-      <!-- VIEW: HOME -->
-      <section class="view-section active" id="view-home">
-        <div class="hero">
-          <div id="swarm-container" aria-hidden="true"></div>
-          <div class="hero-overlay"></div>
-          <div class="hero-inner">
-            <span class="hero-pill">South Africa's Digital Opportunities Ecosystem</span>
-            <h1>Discover Bursaries, Jobs, Funding &amp; Tenders in One Place</h1>
-            <p>Browse verified South African opportunities, read practical step-by-step guides, track your applications privately, and use free startup tools.</p>
-            <div class="hero-search">
-              <input type="text" id="hero-search-input" placeholder="Search bursaries, learnerships, NSFAS, CIPC, Limpopo..." />
-              <button class="btn btn-gold" id="hero-search-btn">Explore Opportunities</button>
-            </div>
+          <div class="hero-ctas">
+            <button class="btn btn-gold" onclick="switchView('explore')">Browse Opportunities</button>
+            <button class="btn btn-outline-light" onclick="switchView('explore', 'Guide')">Explore Guides</button>
           </div>
         </div>
+      </div>
 
-        <div class="content">
-          <div class="stats-grid">
-            <div class="stat-card"><span>Live Opportunities</span><strong id="stat-total">—</strong></div>
-            <div class="stat-card"><span>Saved on This Device</span><strong id="stat-saved">0</strong></div>
-            <div class="stat-card"><span>Tracked Applications</span><strong id="stat-apps">0</strong></div>
-            <div class="stat-card"><span>Evergreen SA Guides</span><strong>6</strong></div>
-          </div>
-
+      <div class="surface-wrap">
+        <div class="container">
+          <!-- Category Cards -->
           <div class="section-head">
             <div>
-              <h2>Featured &amp; Recently Added</h2>
-              <p>Loaded directly from your live <code>data/opportunities.json</code> feed.</p>
+              <h2>Opportunity Categories</h2>
+              <p>Jump straight into verified listings across South Africa.</p>
             </div>
-            <button class="btn btn-outline btn-sm" onclick="switchView('explore')">View All →</button>
+          </div>
+          <div class="cat-grid">
+            <div class="cat-card" onclick="switchView('explore', 'Bursary')">🎓<strong>Bursaries</strong><p>Financial assistance for further education.</p></div>
+            <div class="cat-card" onclick="switchView('explore', 'Job')">💼<strong>Jobs</strong><p>Employment opportunities across South Africa.</p></div>
+            <div class="cat-card" onclick="switchView('explore', 'Learnership')">🛠️<strong>Learnerships</strong><p>Skills development and workplace training.</p></div>
+            <div class="cat-card" onclick="switchView('explore', 'Funding')">💰<strong>Funding</strong><p>Grants, business funding and financial support.</p></div>
+            <div class="cat-card" onclick="switchView('explore', 'Tender')">📄<strong>Tenders</strong><p>Procurement and government tender listings.</p></div>
+            <div class="cat-card" onclick="switchView('explore', 'Guide')">📘<strong>Guides</strong><p>Step-by-step NSFAS, CIPC, CV and tender help.</p></div>
+          </div>
+
+          <!-- AdSense Responsive Placeholder -->
+          <div class="ad-slot" aria-label="Advertisement slot">Advertisement Space (Reserved)</div>
+
+          <!-- Featured Opportunities -->
+          <div class="section-head">
+            <div>
+              <h2>Featured Opportunities</h2>
+              <p>Loaded live from your <code>data/opportunities.json</code> feed.</p>
+            </div>
+            <button class="btn btn-navy btn-sm" onclick="switchView('explore')">View All →</button>
           </div>
           <div class="cards-grid" id="home-featured-grid"></div>
 
-          <div class="section-head">
-            <div>
-              <h2>Standalone South African Guides</h2>
-              <p>Direct links to your existing evergreen guide pages on saopportunity.co.za.</p>
-            </div>
-          </div>
-          <div class="cards-grid">
-            <div class="opp-card">
-              <div class="opp-top"><span class="badge badge-gold">Evergreen Guide</span></div>
-              <h3>How to Prepare a Winning Bursary Application</h3>
-              <p class="opp-summary">Certified documents, motivation letters, and common mistakes South African students should avoid.</p>
-              <div class="opp-actions"><a class="btn btn-primary btn-sm" href="bursary-guide.html">Open Guide</a></div>
-            </div>
-            <div class="opp-card">
-              <div class="opp-top"><span class="badge badge-gold">Evergreen Guide</span></div>
-              <h3>NSFAS Application &amp; Funding Guide</h3>
-              <p class="opp-summary">Step-by-step walkthrough for Grade 12 learners, TVET students, and university applicants.</p>
-              <div class="opp-actions"><a class="btn btn-primary btn-sm" href="nsfas-guide.html">Open Guide</a></div>
-            </div>
-            <div class="opp-card">
-              <div class="opp-top"><span class="badge badge-gold">Evergreen Guide</span></div>
-              <h3>CIPC Company Registration Guide</h3>
-              <p class="opp-summary">Register your South African Pty Ltd cleanly and prepare for CSD and tender compliance.</p>
-              <div class="opp-actions"><a class="btn btn-primary btn-sm" href="cipc-guide.html">Open Guide</a></div>
-            </div>
-            <div class="opp-card">
-              <div class="opp-top"><span class="badge badge-gold">Evergreen Guide</span></div>
-              <h3>CV &amp; Motivation Letter Guides</h3>
-              <p class="opp-summary">ATS-friendly CV layouts, no-experience job tips, and persuasive bursary motivation letters.</p>
-              <div class="opp-actions">
-                <a class="btn btn-primary btn-sm" href="cv-guide.html">CV Guide</a>
-                <a class="btn btn-outline btn-sm" href="motivation-letter-guide.html">Motivation Letter</a>
+          <!-- Newsletter Section (POPIA + Inline Feedback) -->
+          <div class="panel" style="margin-top:38px;">
+            <div class="section-head" style="margin-bottom:14px;">
+              <div>
+                <h2>Never Miss an Opportunity.</h2>
+                <p>Get the latest bursaries, jobs, funding opportunities and business updates delivered to your inbox.</p>
               </div>
             </div>
-          </div>
-
-          <div class="panel" style="margin-top:28px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
-            <div>
-              <h3 style="color:var(--navy-900); margin-bottom:4px;">Weekly Opportunity Alerts</h3>
-              <p style="font-size:13.5px; color:var(--text-muted);">Subscribe to receive newly verified bursaries, jobs, and funding updates.</p>
-            </div>
-            <form id="newsletter-form" style="display:flex; gap:8px; flex-wrap:wrap;">
-              <input class="input" type="email" id="newsletter-email" required placeholder="you@example.co.za" style="width:240px;" />
-              <button class="btn btn-gold" type="submit">Subscribe</button>
+            <form id="newsletter-form" style="display:grid; gap:12px; max-width:560px;">
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <input class="input" type="email" id="newsletter-email" required placeholder="you@example.co.za" style="flex:1; min-width:220px;" />
+                <button class="btn btn-gold" type="submit">Subscribe</button>
+              </div>
+              <label style="font-size:12.5px; color:var(--text-muted); display:flex; align-items:flex-start; gap:8px;">
+                <input type="checkbox" id="popia-consent" required style="margin-top:3px;" />
+                <span>I agree to receive opportunity alerts in line with POPIA and the <a href="privacy.html" style="text-decoration:underline;color:var(--deep-navy);">Privacy Policy</a>.</span>
+              </label>
+              <div id="newsletter-status" class="status-banner" role="status"></div>
             </form>
           </div>
-        </div>
-      </section>
 
-      <!-- VIEW: EXPLORE -->
-      <section class="view-section" id="view-explore">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;">
-            <div>
-              <h2>Explore Opportunities</h2>
-              <p>Filter by category, province, or keyword and sort by closing date.</p>
-            </div>
+          <div class="trust-strip">
+            <strong>Scam-Safety &amp; Verification Notice:</strong> Never pay an upfront fee to apply for a job, learnership, or bursary. Always verify final closing dates and requirements directly on the official organisation's website.
           </div>
-          <div class="filter-bar">
-            <input class="input" type="text" id="filter-q" placeholder="Search title, summary, or keywords..." />
-            <select id="filter-cat">
-              <option value="">All Categories</option>
-              <option value="Bursary">Bursary</option>
-              <option value="Guide">Guide</option>
-              <option value="Job">Job</option>
-              <option value="Learnership">Learnership</option>
-              <option value="Funding">Funding</option>
-              <option value="Tender">Tender</option>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE / CATEGORIES VIEW -->
+    <section class="view-section surface-wrap" id="view-explore">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Explore All Opportunities</h2>
+            <p>Filter by category, province, or keyword and sort by closing date.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <input class="input" type="search" id="filter-q" placeholder="Search title, summary, or keywords..." />
+          <select id="filter-cat">
+            <option value="">All Categories</option>
+            <option value="Bursary">Bursary</option>
+            <option value="Job">Job</option>
+            <option value="Learnership">Learnership</option>
+            <option value="Funding">Funding</option>
+            <option value="Tender">Tender</option>
+            <option value="Guide">Guide</option>
+          </select>
+          <select id="filter-prov">
+            <option value="">All Provinces</option>
+            <option value="National">National</option>
+            <option value="Limpopo">Limpopo</option>
+            <option value="Gauteng">Gauteng</option>
+            <option value="Western Cape">Western Cape</option>
+            <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+          </select>
+          <select id="filter-sort">
+            <option value="latest">Sort: Latest</option>
+            <option value="closing">Sort: Closing Soon</option>
+            <option value="title">Sort: A–Z</option>
+          </select>
+        </div>
+
+        <div class="cards-grid" id="explore-grid"></div>
+      </div>
+    </section>
+
+    <!-- SAVED VIEW -->
+    <section class="view-section surface-wrap" id="view-saved">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Saved Opportunities</h2>
+            <p>Stored privately on this device so you can return anytime.</p>
+          </div>
+        </div>
+        <div class="cards-grid" id="saved-grid"></div>
+      </div>
+    </section>
+
+    <!-- ADVERTISER VIEW -->
+    <section class="view-section surface-wrap" id="view-advertiser">
+      <div class="container">
+        <div class="panel" style="max-width:680px; margin:0 auto;">
+          <h2 style="color:var(--obsidian); margin-bottom:6px;">Business Advertising Portal</h2>
+          <p style="font-size:14px; color:var(--text-muted); margin-bottom:18px;">Promote verified jobs, bursaries, tenders, or business services to South African readers.</p>
+          <form id="advertiser-form" style="display:grid; gap:12px;">
+            <input class="input" id="adv-name" required placeholder="Business or Organisation Name" />
+            <input class="input" id="adv-email" type="email" required placeholder="Business Email" />
+            <select id="adv-type" required>
+              <option value="">Select Promotion Type</option>
+              <option>Sponsored Article</option>
+              <option>Featured Opportunity Listing</option>
+              <option>Job Promotion</option>
+              <option>Tender Advertisement</option>
             </select>
-            <select id="filter-prov">
-              <option value="">All Provinces</option>
-              <option value="National">National</option>
-              <option value="Limpopo">Limpopo</option>
-              <option value="Gauteng">Gauteng</option>
-              <option value="Western Cape">Western Cape</option>
-              <option value="KwaZulu-Natal">KwaZulu-Natal</option>
-            </select>
-            <select id="filter-sort">
-              <option value="latest">Sort: Latest</option>
-              <option value="closing">Sort: Closing Soon</option>
-              <option value="title">Sort: A–Z</option>
-            </select>
-          </div>
-          <div class="cards-grid" id="explore-grid"></div>
+            <textarea id="adv-msg" rows="3" placeholder="Tell us about your campaign goals..."></textarea>
+            <button class="btn btn-gold" type="submit">Request Custom Quotation</button>
+            <div id="adv-status" class="status-banner" role="status"></div>
+          </form>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- VIEW: DASHBOARD -->
-      <section class="view-section" id="view-dashboard">
-        <div class="content">
-          <div class="panel">
-            <h2>Welcome back!</h2>
-            <p style="font-size:14px; color:var(--text-muted); margin-top:6px;">
-              This interactive dashboard stores your saved bookmarks, application tracker, and calculator progress locally in your browser.
-              Connect <strong>Supabase Auth &amp; Database</strong> to sync across devices securely.
-            </p>
-          </div>
-          <div class="stats-grid">
-            <div class="stat-card"><span>Saved Opportunities</span><strong id="dash-saved">0</strong></div>
-            <div class="stat-card"><span>Tracked Applications</span><strong id="dash-apps">0</strong></div>
-            <div class="stat-card"><span>Notifications</span><strong>2</strong></div>
-          </div>
-          <div class="section-head"><h2>Your Saved Opportunities</h2></div>
-          <div class="cards-grid" id="dash-saved-grid"></div>
-        </div>
-      </section>
-
-      <!-- VIEW: SAVED -->
-      <section class="view-section" id="view-saved">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;"><div><h2>Saved Opportunities</h2><p>Quickly revisit bookmarked bursaries, guides, and funding calls.</p></div></div>
-          <div class="cards-grid" id="saved-grid"></div>
-        </div>
-      </section>
-
-      <!-- VIEW: APPLICATIONS -->
-      <section class="view-section" id="view-applications">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;">
-            <div>
-              <h2>My Applications &amp; Tracking</h2>
-              <p>Track your personal progress from Interested to Successful or Unsuccessful.</p>
-            </div>
-          </div>
-          <div class="disclaimer">
-            <strong>Important:</strong> SA Opportunity Hub tracks user-entered progress only and does not automatically know whether an external application has been submitted or accepted.
-          </div>
-          <div class="panel table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Opportunity</th>
-                  <th>Status</th>
-                  <th>Notes</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody id="apps-tbody"></tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: NOTIFICATIONS -->
-      <section class="view-section" id="view-notifications">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;"><div><h2>Smart Notifications</h2><p>Recent updates and your alert preferences.</p></div></div>
-          <div class="panel">
-            <h3>🔔 Standalone Guide Links Updated</h3>
-            <p style="font-size:13.5px; color:var(--text-muted); margin-top:4px;">Your Limpopo Youth Guide now points directly to <code>bursary-guide.html</code>.</p>
-          </div>
-          <div class="panel">
-            <h3>🔔 2027 Bursary Season Open</h3>
-            <p style="font-size:13.5px; color:var(--text-muted); margin-top:4px;">Explore verified national bursary listings and prepare your certified document folder.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: RESOURCES -->
-      <section class="view-section" id="view-resources">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;"><div><h2>User Resource Centre</h2><p>Free guides and downloadable templates for South African applicants and founders.</p></div></div>
-          <div class="cards-grid">
-            <div class="opp-card"><span class="badge badge-green">Free</span><h3>Business Plan Template (SA)</h3><p class="opp-summary">Structured starter outline suitable for funding applications.</p><div class="opp-actions"><button class="btn btn-primary btn-sm" onclick="alert('Connect Supabase Storage or upload your PDF to enable direct downloads.')">Download</button></div></div>
-            <div class="opp-card"><span class="badge badge-green">Free</span><h3>ATS-Friendly CV Guide</h3><p class="opp-summary">Read our complete South African CV guide online.</p><div class="opp-actions"><a class="btn btn-primary btn-sm" href="cv-guide.html">Open Guide</a></div></div>
-            <div class="opp-card"><span class="badge badge-gold">Paid Product</span><h3>Tender Submission Pack</h3><p class="opp-summary">Complete checklist and editable compliance bundle.</p><div class="opp-actions"><button class="btn btn-outline btn-sm" onclick="alert('Payment gateway (e.g. PayFast/Yoco) required for paid digital products.')">View Product</button></div></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: BUSINESS TOOLS -->
-      <section class="view-section" id="view-tools">
-        <div class="content">
-          <div class="section-head" style="margin-top:0;"><div><h2>Interactive South African Business Tools</h2><p>Plan your startup budget with instant ZAR estimates.</p></div></div>
-          <div class="panel">
-            <h3>Basic Startup Cost Calculator (ZAR)</h3>
-            <div class="disclaimer"><strong>Illustrative Only:</strong> All financial calculators provide illustrative estimates and are not financial guarantees or professional advice.</div>
-            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:16px;">
-              <div><label style="font-size:12.5px;font-weight:600;">CIPC Registration (R)</label><input class="input" type="number" id="calc-cipc" value="175" /></div>
-              <div><label style="font-size:12.5px;font-weight:600;">Domain &amp; Email (R)</label><input class="input" type="number" id="calc-domain" value="350" /></div>
-              <div><label style="font-size:12.5px;font-weight:600;">Initial Stock / Equipment (R)</label><input class="input" type="number" id="calc-stock" value="5000" /></div>
-              <div><label style="font-size:12.5px;font-weight:600;">Marketing &amp; Branding (R)</label><input class="input" type="number" id="calc-mkt" value="1500" /></div>
-            </div>
-            <button class="btn btn-gold" id="calc-btn">Calculate Estimate</button>
-            <div id="calc-result" style="margin-top:14px; font-size:20px; font-weight:800; color:var(--navy-900);"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: COMMUNITY -->
-      <section class="view-section" id="view-community">
-        <div class="content">
-          <div class="panel">
-            <h2>Community &amp; Support</h2>
-            <p style="font-size:14px; color:var(--text-muted); margin-top:6px;">Ask business questions, share bursary tips, and stay safe from scams. Never pay an upfront fee to apply for a job or bursary.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: ADVERTISER -->
-      <section class="view-section" id="view-advertiser">
-        <div class="content">
-          <div class="panel" style="max-width:680px;">
-            <h2>Business Advertising Portal</h2>
-            <p style="font-size:13.5px; color:var(--text-muted); margin:6px 0 16px;">Request a custom advertising quotation for sponsored articles, featured listings, or job promotions. All submissions are reviewed by the administrator.</p>
-            <form id="advertiser-form" style="display:grid; gap:12px;">
-              <input class="input" required placeholder="Business Name" />
-              <input class="input" type="email" required placeholder="Business Email" />
-              <select required>
-                <option value="">Select Promotion Type</option>
-                <option>Sponsored Article</option>
-                <option>Featured Business Listing</option>
-                <option>Job Promotion</option>
-                <option>Tender Advertisement</option>
-              </select>
-              <textarea rows="3" placeholder="Tell us about your campaign goals..."></textarea>
-              <button class="btn btn-gold" type="submit">Request Custom Quotation</button>
-            </form>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW: ADMIN -->
-      <section class="view-section" id="view-admin">
-        <div class="content">
-          <div class="panel">
-            <h2>Administrator Portal (Preview)</h2>
-            <p style="font-size:13.5px; color:var(--text-muted); margin-top:6px;">Protected administrator dashboards require server-side role-based authentication (e.g., Supabase RLS policies). This preview outlines your management modules:</p>
-            <ul style="padding-left:20px; margin-top:10px; font-size:14px; color:#334155;">
-              <li>User &amp; Role Management (Admin / Editor)</li>
-              <li>Opportunity &amp; Category Publishing</li>
-              <li>Advertiser Enquiry &amp; Custom Quotation Management</li>
-              <li>Google AdSense, Sponsored Content &amp; Analytics Reporting</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <footer>
-        <p>© 2026 SA Opportunity Hub · Built for South Africa · <a href="about.html">About</a> <a href="contact.html">Contact</a> <a href="privacy.html">Privacy</a></p>
-      </footer>
-    </div>
+    <!-- FOOTER -->
+    <footer>
+      <p style="font-weight:700; color:var(--white); margin-bottom:8px;">Real Opportunities. Practical Guidance. A Better Future.</p>
+      <p style="margin-bottom:10px;">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="bursary-guide.html">Bursary Guide</a>
+        <a href="nsfas-guide.html">NSFAS Guide</a>
+        <a href="cipc-guide.html">CIPC Guide</a>
+      </p>
+      <p>© 2026 SA Opportunity Hub · www.saopportunity.co.za</p>
+    </footer>
   </div>
 
-  <!-- OPPORTUNITY DETAILS MODAL -->
+  <!-- OPPORTUNITY DETAIL MODAL -->
   <div class="modal-backdrop" id="opp-modal">
     <div class="modal">
       <div class="modal-head">
         <div>
           <span class="badge badge-gold" id="m-cat">Category</span>
-          <h2 id="m-title" style="margin-top:8px; color:var(--navy-900);">Title</h2>
+          <h2 id="m-title" style="margin-top:8px; color:var(--obsidian);">Title</h2>
           <p id="m-meta" style="font-size:13px; color:var(--text-muted);"></p>
         </div>
         <button class="close-btn" id="m-close" aria-label="Close">×</button>
@@ -735,15 +660,16 @@
       <h4>Required Documents</h4>
       <ul id="m-docs"></ul>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
-        <a class="btn btn-gold" id="m-link" target="_blank" rel="noopener noreferrer">Open Official Source →</a>
+        <a class="btn btn-gold" id="m-link" target="_blank" rel="noopener noreferrer">Apply on Official Site →</a>
         <button class="btn btn-outline" id="m-save">Save Opportunity</button>
-        <button class="btn btn-primary" id="m-track">Track Application</button>
       </div>
     </div>
   </div>
 
+  <!-- APP LOGIC & LIVE GOOGLE SHEETS BACKEND -->
   <script>
-    // ---------- FALLBACK DATA (used only if ./data/opportunities.json isn't reachable locally) ----------
+    const SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbzPjG0ZHwCIbw-NnwzrpPdrRRnT-kOzAuZCodd2CGc2V8VxT8NONXTTcKwC_wVyY9yh/exec';
+
     const FALLBACK_OPPS = [
       {
         id: 'sasol-eng-2027',
@@ -751,6 +677,7 @@
         category: 'Bursary',
         province: 'National',
         deadline: '2027-01-31',
+        last_verified: '2026-12-20',
         source_url: 'https://www.sasolbursaries.com/',
         summary: 'Full-time bursary covering tuition, accommodation, and book allowance for South African students pursuing engineering.',
         eligibility: ['SA citizen', 'Grade 12 with strong Maths & Physical Science'],
@@ -762,6 +689,7 @@
         category: 'Guide',
         province: 'National',
         deadline: '',
+        last_verified: '2026-12-20',
         source_url: 'https://www.saopportunity.co.za/bursary-guide.html',
         summary: 'Step-by-step guide covering certified documents, motivation letters, and common mistakes South African students make.',
         eligibility: ['All Grade 12 learners and university students'],
@@ -769,79 +697,67 @@
       }
     ];
 
-    const STATUSES = ['Interested', 'Preparing Documents', 'Ready to Apply', 'Applied', 'Awaiting Feedback', 'Successful', 'Unsuccessful'];
     let opportunities = [];
     let savedIds = JSON.parse(localStorage.getItem('saoh_saved') || '[]');
-    let appTracker = JSON.parse(localStorage.getItem('saoh_apps') || '{}');
-    let activeOpp = null;
 
-    // ---------- NAVIGATION ----------
-    const sidebar = document.getElementById('sidebar');
-    document.getElementById('menu-toggle').onclick = () => sidebar.classList.toggle('open');
+    const navLinks = document.getElementById('nav-links');
+    document.getElementById('mobile-toggle').onclick = () => navLinks.classList.toggle('open');
 
     function switchView(view, category = '') {
       document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
       const target = document.getElementById('view-' + view);
       if (target) target.classList.add('active');
-      document.querySelectorAll('.nav-btn').forEach(b => {
+      document.querySelectorAll('.nav-link').forEach(b => {
         b.classList.toggle('active', b.dataset.view === view && (b.dataset.cat || '') === category);
       });
       if (view === 'explore' && category !== '') {
         document.getElementById('filter-cat').value = category;
         renderExplore();
       }
-      if (view === 'saved' || view === 'dashboard') renderSaved();
-      if (view === 'applications') renderApplications();
-      sidebar.classList.remove('open');
+      if (view === 'saved') renderSaved();
+      navLinks.classList.remove('open');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    document.querySelectorAll('.nav-btn').forEach(btn => {
+    document.querySelectorAll('.nav-link').forEach(btn => {
       btn.addEventListener('click', () => switchView(btn.dataset.view, btn.dataset.cat || ''));
     });
 
-    // ---------- LOAD LIVE JSON ----------
     async function loadOpportunities() {
       try {
         const res = await fetch('./data/opportunities.json');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         opportunities = Array.isArray(data) && data.length ? data : FALLBACK_OPPS;
-      } catch (e) {
+      } catch {
         opportunities = FALLBACK_OPPS;
       }
       updateCounts();
       renderHome();
       renderExplore();
       renderSaved();
-      renderApplications();
     }
 
     function updateCounts() {
-      document.getElementById('stat-total').textContent = opportunities.length;
-      document.getElementById('stat-saved').textContent = savedIds.length;
-      document.getElementById('dash-saved').textContent = savedIds.length;
       document.getElementById('saved-count').textContent = savedIds.length;
-      const appCount = Object.keys(appTracker).length;
-      document.getElementById('stat-apps').textContent = appCount;
-      document.getElementById('dash-apps').textContent = appCount;
     }
 
     function cardHTML(o) {
       const isSaved = savedIds.includes(o.id);
       return `
         <article class="opp-card">
-          <div class="opp-top">
+          <div class="opp-badges">
             <span class="badge ${o.category === 'Guide' ? 'badge-gold' : 'badge-navy'}">${o.category || 'Opportunity'}</span>
-            <span class="badge badge-green">${o.province || 'National'}</span>
+            <span class="badge badge-mint">${o.province || 'National'} · Verified</span>
           </div>
           <h3>${o.title}</h3>
           <div class="opp-meta">
-            <span>${o.deadline ? 'Closes: ' + o.deadline : 'Evergreen Resource'}</span>
+            ${o.deadline ? 'Closes: ' + o.deadline : 'Evergreen Resource'}
+            ${o.last_verified ? ' · Checked: ' + o.last_verified : ''}
           </div>
           <p class="opp-summary">${o.summary || ''}</p>
           <div class="opp-actions">
-            <button class="btn btn-primary btn-sm" onclick="openModal('${o.id}')">View Details</button>
+            <button class="btn btn-navy btn-sm" onclick="openModal('${o.id}')">View Details</button>
             <button class="btn btn-outline btn-sm" onclick="toggleSave('${o.id}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
           </div>
         </article>`;
@@ -875,7 +791,8 @@
       document.getElementById(id).addEventListener('input', renderExplore);
     });
 
-    document.getElementById('hero-search-btn').onclick = () => {
+    document.getElementById('hero-search-form').onsubmit = (e) => {
+      e.preventDefault();
       document.getElementById('filter-q').value = document.getElementById('hero-search-input').value;
       switchView('explore');
       renderExplore();
@@ -892,15 +809,14 @@
 
     function renderSaved() {
       const items = opportunities.filter(o => savedIds.includes(o.id));
-      const html = items.length ? items.map(cardHTML).join('') : '<div class="panel"><p>No saved opportunities yet. Click "Save" on any card to bookmark it here.</p></div>';
-      document.getElementById('saved-grid').innerHTML = html;
-      document.getElementById('dash-saved-grid').innerHTML = html;
+      document.getElementById('saved-grid').innerHTML = items.length
+        ? items.map(cardHTML).join('')
+        : '<div class="panel"><p>No saved opportunities yet. Click Save on any card to bookmark it here.</p></div>';
     }
 
     function openModal(id) {
       const o = opportunities.find(x => x.id === id);
       if (!o) return;
-      activeOpp = o;
       document.getElementById('m-cat').textContent = o.category;
       document.getElementById('m-title').textContent = o.title;
       document.getElementById('m-meta').textContent = `${o.province || 'National'} · ${o.deadline ? 'Closes ' + o.deadline : 'Evergreen'}`;
@@ -908,53 +824,18 @@
       document.getElementById('m-elig').innerHTML = (o.eligibility || ['Check official source']).map(i => `<li>${i}</li>`).join('');
       document.getElementById('m-docs').innerHTML = (o.documents || ['Check official source']).map(i => `<li>${i}</li>`).join('');
       document.getElementById('m-link').href = o.source_url || '#';
-      document.getElementById('m-save').onclick = () => { toggleSave(o.id); };
-      document.getElementById('m-track').onclick = () => {
-        if (!appTracker[o.id]) appTracker[o.id] = { title: o.title, status: 'Interested', note: '' };
-        localStorage.setItem('saoh_apps', JSON.stringify(appTracker));
-        updateCounts();
-        renderApplications();
-        document.getElementById('opp-modal').classList.remove('open');
-        switchView('applications');
-      };
+      document.getElementById('m-save').onclick = () => toggleSave(o.id);
       document.getElementById('opp-modal').classList.add('open');
     }
 
     document.getElementById('m-close').onclick = () => document.getElementById('opp-modal').classList.remove('open');
     document.getElementById('opp-modal').onclick = e => { if (e.target.id === 'opp-modal') e.target.classList.remove('open'); };
 
-    function renderApplications() {
-      const entries = Object.entries(appTracker);
-      const tbody = document.getElementById('apps-tbody');
-      if (!entries.length) {
-        tbody.innerHTML = '<tr><td colspan="4" style="color:var(--text-muted);">No tracked applications yet. Open any opportunity and click "Track Application".</td></tr>';
-        return;
-      }
-      tbody.innerHTML = entries.map(([id, a]) => `
-        <tr>
-          <td><strong>${a.title}</strong></td>
-          <td>
-            <select onchange="updateAppStatus('${id}', this.value)">
-              ${STATUSES.map(s => `<option ${a.status === s ? 'selected' : ''}>${s}</option>`).join('')}
-            </select>
-          </td>
-          <td><input class="input" value="${a.note || ''}" placeholder="Private note..." onchange="updateAppNote('${id}', this.value)" /></td>
-          <td><button class="btn btn-outline btn-sm" onclick="removeApp('${id}')">Remove</button></td>
-        </tr>`).join('');
+    function showStatus(elId, type, msg) {
+      const el = document.getElementById(elId);
+      el.className = 'status-banner ' + type;
+      el.textContent = msg;
     }
-    window.updateAppStatus = (id, status) => { appTracker[id].status = status; localStorage.setItem('saoh_apps', JSON.stringify(appTracker)); };
-    window.updateAppNote = (id, note) => { appTracker[id].note = note; localStorage.setItem('saoh_apps', JSON.stringify(appTracker)); };
-    window.removeApp = (id) => { delete appTracker[id]; localStorage.setItem('saoh_apps', JSON.stringify(appTracker)); updateCounts(); renderApplications(); };
-
-    // Calculator
-    document.getElementById('calc-btn').onclick = () => {
-      const total = ['calc-cipc', 'calc-domain', 'calc-stock', 'calc-mkt']
-        .reduce((sum, id) => sum + (Number(document.getElementById(id).value) || 0), 0);
-      document.getElementById('calc-result').textContent = 'Estimated Total: R' + total.toLocaleString('en-ZA');
-    };
-
-    // ---------- GOOGLE SHEETS BACKEND (LIVE) ----------
-    const SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbzPjG0ZHwCIbw-NnwzrpPdrRRnT-kOzAuZCodd2CGc2V8VxT8NONXTTcKwC_wVyY9yh/exec';
 
     document.getElementById('newsletter-form').onsubmit = async (e) => {
       e.preventDefault();
@@ -966,12 +847,12 @@
         await fetch(SHEET_WEBAPP_URL, {
           method: 'POST',
           mode: 'no-cors',
-          body: JSON.stringify({ type: 'subscriber', email })
+          body: JSON.stringify({ type: 'subscriber', email, consent: true })
         });
-        alert('Subscribed! You will receive weekly SA Opportunity Hub updates.');
+        showStatus('newsletter-status', 'success', 'Subscribed! You will receive weekly SA Opportunity Hub updates.');
         e.target.reset();
-      } catch (err) {
-        alert('Could not subscribe right now. Please try again.');
+      } catch {
+        showStatus('newsletter-status', 'error', 'Could not subscribe right now. Please try again in a moment.');
       } finally {
         btn.disabled = false;
         btn.textContent = 'Subscribe';
@@ -981,7 +862,10 @@
     document.getElementById('advertiser-form').onsubmit = async (e) => {
       e.preventDefault();
       const btn = e.target.querySelector('button[type="submit"]');
-      const [businessName, email, promoType, message] = [...e.target.querySelectorAll('input, select, textarea')].map(el => el.value.trim());
+      const businessName = document.getElementById('adv-name').value.trim();
+      const email = document.getElementById('adv-email').value.trim();
+      const promoType = document.getElementById('adv-type').value.trim();
+      const message = document.getElementById('adv-msg').value.trim();
       btn.disabled = true;
       btn.textContent = 'Submitting...';
       try {
@@ -990,95 +874,187 @@
           mode: 'no-cors',
           body: JSON.stringify({ type: 'advertiser', businessName, email, promoType, message })
         });
-        alert('Quotation request submitted! Our team will review and get back to you.');
+        showStatus('adv-status', 'success', 'Quotation request submitted! Our team will review and get back to you.');
         e.target.reset();
-      } catch (err) {
-        alert('Could not submit your request right now. Please try again.');
+      } catch {
+        showStatus('adv-status', 'error', 'Could not submit your request right now. Please try again.');
       } finally {
         btn.disabled = false;
         btn.textContent = 'Request Custom Quotation';
       }
     };
 
-    document.getElementById('btn-auth-modal').onclick = () => alert('Connect Supabase Auth to enable live email/password registration, sign-in, and cloud sync.');
-
     loadOpportunities();
   </script>
 
-  <!-- THREE.JS PARTICLE SWARM HERO -->
+  <!-- YOUR GPGPU PARTICLE SWARM BACKGROUND (with mobile guard & tab pause) -->
   <script type="module">
-    const container = document.getElementById('swarm-container');
-    if (container && window.innerWidth >= 640) {
-      import('three').then(async (THREE) => {
-        const { EffectComposer } = await import('three/addons/postprocessing/EffectComposer.js');
-        const { RenderPass } = await import('three/addons/postprocessing/RenderPass.js');
-        const { UnrealBloomPass } = await import('three/addons/postprocessing/UnrealBloomPass.js');
-        const { ShaderPass } = await import('three/addons/postprocessing/ShaderPass.js');
+    import * as THREE from 'three';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+    import { GPUComputationRenderer } from 'three/addons/misc/GPUComputationRenderer.js';
 
-        const w = container.clientWidth || window.innerWidth;
-        const h = container.clientHeight || 380;
+    const bgContainer = document.getElementById('swarm-bg');
+    const isMobile = window.innerWidth < 768;
+    const COUNT = isMobile ? 4096 : 16384; // Tuned for smooth mobile & desktop performance
+    const SPEED_MULT = 1;
+    const STIFFNESS = 2;
+    const DAMPING = 0.08;
 
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(60, w / h, 0.1, 1000);
-        camera.position.set(0, 0, 72);
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 2000);
+    camera.position.set(0, 0, 100);
 
-        const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-        renderer.setSize(w, h);
-        container.appendChild(renderer.domElement);
+    const renderer = new THREE.WebGLRenderer({ antialias: !isMobile, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    bgContainer.appendChild(renderer.domElement);
 
-        const composer = new EffectComposer(renderer);
-        composer.addPass(new RenderPass(scene, camera));
-        composer.addPass(new UnrealBloomPass(new THREE.Vector2(w, h), 0.5, 0.3, 0.25));
-        composer.addPass(new ShaderPass({
-          uniforms: { tDiffuse: { value: null }, bgColor: { value: new THREE.Color('#040814') } },
-          vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
-          fragmentShader: `uniform sampler2D tDiffuse; uniform vec3 bgColor; varying vec2 vUv; void main(){ vec4 t=texture2D(tDiffuse,vUv); float a=clamp(max(t.r,max(t.g,t.b)),0.0,1.0); gl_FragColor=vec4(t.rgb+bgColor*(1.0-a),1.0); }`
-        }));
+    const composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene, camera));
 
-        const COUNT = 2800;
-        const geo = new THREE.TetrahedronGeometry(0.28);
-        const mat = new THREE.MeshBasicMaterial({ color: 0xffffff });
-        const mesh = new THREE.InstancedMesh(geo, mat, COUNT);
-        scene.add(mesh);
+    const bloomPass = new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.5, 0.3, 0.25);
+    composer.addPass(bloomPass);
 
-        const dummy = new THREE.Object3D();
-        const color = new THREE.Color();
-        const clock = new THREE.Clock();
+    const BgCompositeShader = {
+      uniforms: {
+        tDiffuse: { value: null },
+        bgColor: { value: new THREE.Color('#040814') }
+      },
+      vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+      fragmentShader: `uniform sampler2D tDiffuse; uniform vec3 bgColor; varying vec2 vUv; void main(){ vec4 texel=texture2D(tDiffuse,vUv); float alpha=clamp(max(texel.r,max(texel.g,texel.b)),0.0,1.0); gl_FragColor=vec4(texel.rgb+bgColor*(1.0-alpha),1.0); }`
+    };
+    const bgCompositePass = new ShaderPass(BgCompositeShader);
+    bgCompositePass.renderToScreen = true;
+    composer.addPass(bgCompositePass);
 
-        function animate() {
-          requestAnimationFrame(animate);
-          const time = clock.getElapsedTime() * 0.45;
-          for (let i = 0; i < COUNT; i++) {
-            const t = time + i * 0.0022;
-            dummy.position.set(
-              Math.cos(t * 3.0) * 34 + Math.sin(i * 0.13) * 14,
-              Math.sin(t * 2.0) * 20 + Math.cos(i * 0.17) * 8,
-              Math.sin(t * 5.0) * 22
-            );
-            dummy.rotation.set(t, t * 0.7, 0);
-            dummy.updateMatrix();
-            mesh.setMatrixAt(i, dummy.matrix);
-            color.setHSL(0.11 + (i / COUNT) * 0.08, 0.85, 0.58);
-            mesh.setColorAt(i, color);
-          }
-          mesh.instanceMatrix.needsUpdate = true;
-          mesh.instanceColor.needsUpdate = true;
-          mesh.rotation.y = time * 0.15;
-          composer.render();
-        }
-        animate();
-
-        window.addEventListener('resize', () => {
-          const nw = container.clientWidth || window.innerWidth;
-          const nh = container.clientHeight || 380;
-          camera.aspect = nw / nh;
-          camera.updateProjectionMatrix();
-          renderer.setSize(nw, nh);
-          composer.setSize(nw, nh);
-        });
-      }).catch(() => {});
+    const W = Math.ceil(Math.sqrt(COUNT));
+    const H = W;
+    const geometry = new THREE.TetrahedronGeometry(0.25).clone();
+    const references = new Float32Array(COUNT * 2);
+    for (let i = 0; i < COUNT; i++) {
+      references[i * 2] = ((i % W) + 0.5) / W;
+      references[i * 2 + 1] = (Math.floor(i / W) + 0.5) / H;
     }
+    geometry.setAttribute('reference', new THREE.InstancedBufferAttribute(references, 2));
+
+    const material = new THREE.MeshBasicMaterial({ color: 0xffffff });
+    material.onBeforeCompile = (shader) => {
+      shader.uniforms.texturePosition = { value: null };
+      material.userData.shader = shader;
+      shader.vertexShader = `attribute vec2 reference; uniform sampler2D texturePosition;\n` + shader.vertexShader;
+      shader.vertexShader = shader.vertexShader.replace(
+        '#include <project_vertex>',
+        `
+        vec4 mvPosition = vec4(transformed, 1.0);
+        #ifdef USE_INSTANCING
+          mvPosition.xyz += texture2D(texturePosition, reference).xyz;
+        #endif
+        mvPosition = modelViewMatrix * mvPosition;
+        gl_Position = projectionMatrix * mvPosition;
+        `
+      );
+    };
+
+    const instancedMesh = new THREE.InstancedMesh(geometry, material, COUNT);
+    const dummy = new THREE.Object3D();
+    const color = new THREE.Color();
+    const target = new THREE.Vector3();
+    for (let i = 0; i < COUNT; i++) {
+      dummy.updateMatrix();
+      instancedMesh.setMatrixAt(i, dummy.matrix);
+      color.setHSL(0.11 + (i / COUNT) * 0.08, 0.9, 0.55); // Sovereign Gold spectrum
+      instancedMesh.setColorAt(i, color);
+    }
+    scene.add(instancedMesh);
+
+    const gpuCompute = new GPUComputationRenderer(W, H, renderer);
+    const dtPosition = gpuCompute.createTexture();
+    const dtVelocity = gpuCompute.createTexture();
+    const targetTex = new THREE.DataTexture(new Float32Array(W * H * 4), W, H, THREE.RGBAFormat, THREE.FloatType);
+
+    for (let i = 0; i < W * H; i++) {
+      const idx = i * 4;
+      dtPosition.image.data[idx] = (Math.random() - 0.5) * 100;
+      dtPosition.image.data[idx + 1] = (Math.random() - 0.5) * 100;
+      dtPosition.image.data[idx + 2] = (Math.random() - 0.5) * 100;
+      dtPosition.image.data[idx + 3] = 1.0;
+    }
+
+    const posVar = gpuCompute.addVariable('texturePosition', `
+      void main() {
+        vec2 uv = gl_FragCoord.xy / resolution.xy;
+        vec3 pos = texture2D(texturePosition, uv).xyz;
+        vec3 vel = texture2D(textureVelocity, uv).xyz;
+        gl_FragColor = vec4(pos + vel * 0.016, 1.0);
+      }
+    `, dtPosition);
+
+    const velVar = gpuCompute.addVariable('textureVelocity', `
+      uniform float uDeltaTime;
+      uniform sampler2D textureTarget;
+      void main() {
+        vec2 uv = gl_FragCoord.xy / resolution.xy;
+        vec3 pos = texture2D(texturePosition, uv).xyz;
+        vec3 vel = texture2D(textureVelocity, uv).xyz;
+        vec3 tgt = texture2D(textureTarget, uv).xyz;
+        vec3 force = (tgt - pos) * ${STIFFNESS.toFixed(1)};
+        vel = (vel + force * uDeltaTime) * ${(1 - DAMPING).toFixed(2)};
+        gl_FragColor = vec4(vel, 1.0);
+      }
+    `, dtVelocity);
+
+    gpuCompute.setVariableDependencies(posVar, [posVar, velVar]);
+    gpuCompute.setVariableDependencies(velVar, [posVar, velVar]);
+    velVar.material.uniforms.uDeltaTime = { value: 0.016 };
+    velVar.material.uniforms.textureTarget = { value: targetTex };
+    gpuCompute.init();
+
+    const clock = new THREE.Clock();
+    let isHidden = false;
+    document.addEventListener('visibilitychange', () => { isHidden = document.hidden; });
+
+    function updateTargets(time) {
+      const data = targetTex.image.data;
+      for (let i = 0; i < COUNT; i++) {
+        const t = time + i * 0.00025;
+        target.set(Math.cos(t * 3) * 36, Math.sin(t * 2) * 26, Math.sin(t * 5) * 24);
+        const idx = i * 4;
+        data[idx] = target.x;
+        data[idx + 1] = target.y;
+        data[idx + 2] = target.z;
+        data[idx + 3] = 1.0;
+      }
+      targetTex.needsUpdate = true;
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+      if (isHidden) return;
+      const delta = Math.min(clock.getDelta(), 0.05);
+      const time = clock.getElapsedTime() * SPEED_MULT * 0.5;
+      updateTargets(time);
+      velVar.material.uniforms.uDeltaTime.value = delta;
+      gpuCompute.compute();
+      if (material.userData.shader) {
+        material.userData.shader.uniforms.texturePosition.value = gpuCompute.getCurrentRenderTarget(posVar).texture;
+      }
+      instancedMesh.rotation.y = time * 0.12;
+      composer.render(delta);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      composer.setSize(window.innerWidth, window.innerHeight);
+      bloomPass.resolution.set(window.innerWidth, window.innerHeight);
+    });
   </script>
 </body>
 </html>
+
 
