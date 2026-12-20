@@ -892,9 +892,10 @@
     }
 
     function renderHome() {
-      const verified = opportunities.filter(
-  o => o.verified === true || o.verification_status === 'Verified' || o.status === 'Published'
-);
+     const verified = opportunities.filter(o => {
+  const s = (o.status || o.verification_status || '').toString().toLowerCase();
+  return o.verified === true || s === 'verified' || s === 'published' || s === 'active';
+});
       const latestBox = document.getElementById('latest-verified-grid');
       latestBox.innerHTML = verified.length
         ? verified.slice(0, 6).map(cardHTML).join('')
