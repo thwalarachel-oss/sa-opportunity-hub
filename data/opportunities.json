@@ -4,7 +4,7 @@
     "title": "Sasol Engineering Bursary",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.sasolbursaries.com/",
     "summary": "Full-time bursary covering tuition, accommodation, and book allowance for South African students pursuing engineering degrees.",
     "eligibility": [
@@ -41,7 +41,7 @@
     "title": "NSFAS Bursary Scheme",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.nsfas.org.za/",
     "summary": "Government-funded bursary covering tuition, accommodation, transport, and living allowances for qualifying South African students at public universities and TVET colleges.",
     "eligibility": [
@@ -62,7 +62,7 @@
     "title": "Funza Lushaka Teaching Bursary",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.funzalushaka.doe.gov.za/",
     "summary": "Full-cost bursary aimed at promoting teaching as a profession in South Africa. Recipients commit to teaching in a public school after graduating.",
     "eligibility": [
@@ -82,7 +82,7 @@
     "title": "Eskom Artisan & Technical Learnerships",
     "category": "Learnership",
     "province": "National",
-    "deadline": "2027-02-28",
+    "deadline": "Sun Feb 28 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.eskom.co.za/careers/",
     "summary": "Structured technical training combining classroom theory with practical workplace experience in electrical, mechanical, and instrumentation trades.",
     "eligibility": [
@@ -401,7 +401,7 @@
     "title": "Aspen Pharmacare Bursaries 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.graduates24.com/bursaries",
     "summary": "Aspen Pharmacare is inviting South African students to apply for its 2027 undergraduate bursary programme covering pharmacy, commerce, and related scarce-skills degrees at selected institutions.",
     "eligibility": [
@@ -422,7 +422,7 @@
     "title": "Armscor External Bursary Scheme 2027 (Engineering, IT & Science)",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-02-26",
+    "deadline": "Fri Feb 26 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.studentroom.co.za/",
     "summary": "Armscor, in partnership with the South African defence industry, offers full external bursaries for 2027 studies in Engineering, Information Technology, and Science fields.",
     "eligibility": [
@@ -443,9 +443,9 @@
     "title": "National Treasury 24-Month Graduate Internship Programme 2027",
     "category": "Internship",
     "province": "Gauteng",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.studentroom.co.za/",
-    "summary": "The National Treasury in Pretoria invites unemployed South African graduates to apply for its structured 24-month graduate internship programme across finance, economics, policy, and corporate services.",
+    "summary": "The National Treasury in Pretoria invites unemployed South African graduates to apply for its structured 24-month graduate internship programme across finance, economics, policy, and corporate support.",
     "eligibility": [
       "Unemployed South African graduate",
       "Completed relevant undergraduate degree or diploma",
@@ -464,9 +464,9 @@
     "title": "Eskom YES Programme 2026/2027 (Grade 12 Youth)",
     "category": "Learnership",
     "province": "National",
-    "deadline": "2026-12-23",
+    "deadline": "Wed Dec 23 2026 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.studentroom.co.za/",
-    "summary": "Eskom invites unemployed South African youth to apply for its 12-month Youth Employment Service (YES) Programme offering paid workplace experience.",
+    "summary": "Eskom invites unemployed South African youth to apply for its 12-month Youth Employment Service (YES) Programme offering paid workplace experience (current openings include KwaZulu-Natal and Free State).",
     "eligibility": [
       "Unemployed South African youth aged 18–35",
       "Minimum Grade 12 (Matric)",
@@ -485,7 +485,7 @@
     "title": "DSAC Heritage Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://fundiconnect.co.za/bursaries-2027",
     "summary": "Department of Sport, Arts and Culture (DSAC) bursaries for students pursuing heritage-related studies including history, archaeology, archives, library science, and museum studies.",
     "eligibility": [
@@ -506,7 +506,7 @@
     "title": "STANLIB-ABSIP Bursary Fund 2027 (Finance & Banking)",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-16",
+    "deadline": "Sat Jan 16 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://allbursaries.co.za/",
     "summary": "Comprehensive fully-funded bursary covering tuition, books, accommodation, laptop, and stipend for qualifying South African students pursuing finance, investment, and banking careers.",
     "eligibility": [
@@ -549,7 +549,7 @@
     "province": "National",
     "deadline": "",
     "source_url": "https://www.saopportunity.co.za/nsfas-guide.html",
-    "summary": "Complete walkthrough for South African students applying to NSFAS: household income thresholds, consent forms, common portal errors, what to do if funded with conditions, and how to submit a successful appeal.",
+    "summary": "Complete walkthrough for South African students applying to NSFAS: household income thresholds, consent forms, common portal errors, what to do if funded with conditions, and how to submit a clear appeal with supporting proof.",
     "eligibility": [
       "Matriculants, TVET college applicants, and returning university students applying for government funding"
     ],
@@ -568,7 +568,7 @@
     "province": "National",
     "deadline": "",
     "source_url": "https://www.saopportunity.co.za/scam-guide.html",
-    "summary": "Practical red-flag checklist for South African youth: why legitimate SETA learnerships and government jobs never charge registration or medical fees, and how to verify official domains.",
+    "summary": "Practical red-flag checklist for South African youth: why legitimate SETA learnerships and government jobs never charge registration or medical fees, how to verify official domains, and where to report fake WhatsApp recruiters.",
     "eligibility": [
       "All South African job seekers, learners, and graduates"
     ],
@@ -577,6 +577,5134 @@
       "Official organisation website for cross-checking"
     ],
     "status": "Published"
+  },
+  {
+    "id": "cipc-company-registration-guide-sa",
+    "title": "CIPC Company Registration & Youth Grant Readiness Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cipc-guide.html",
+    "summary": "Step-by-step overview of registering a Pty Ltd on CIPC, keeping director IDs and contact details accurate, opening a business bank account, and preparing documents before applying for NYDA or sefa funding.",
+    "eligibility": [
+      "South African entrepreneurs aged 18–35+ preparing a micro-enterprise or SMME"
+    ],
+    "documents": [
+      "Valid SA ID or smart card",
+      "Business name options",
+      "Proof of residential/business address",
+      "Basic business plan"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "tvet-nated-wil-guide-sa",
+    "title": "TVET NATED N1–N6 & In-Service Training (WIL) Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/tvet-wil-guide.html",
+    "summary": "Explains how TVET engineering and business students move from N-course exams to Work-Integrated Learning (WIL) placements, trade test readiness, and logbook completion for qualification awards.",
+    "eligibility": [
+      "Current and former South African TVET college students"
+    ],
+    "documents": [
+      "Statement of results (N1–N6)",
+      "Certified ID copy",
+      "Updated CV",
+      "College WIL placement letter"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "transnet-bursary-portal",
+    "title": "Transnet Bursary Programme (Engineering & Technical)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Full-time bursary supporting South African students in civil, mechanical, electrical, and industrial engineering disciplines.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths & Physical Science or registered university student"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate or latest transcript",
+      "Proof of university registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "anglo-american-bursary",
+    "title": "Anglo American Bursary & Scholarship Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.angloamerican.com/",
+    "summary": "Mining, engineering, geology, metallurgy, and commerce bursaries for high-performing South African students.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted at a recognised SA university",
+      "Strong academic average"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of acceptance",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "vodacom-bursary",
+    "title": "Vodacom Bursary Programme (STEM & ICT)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.vodacom.com/careers",
+    "summary": "Bursary funding tuition, accommodation, and books for ICT, computer science, data science, and engineering students.",
+    "eligibility": [
+      "SA citizen",
+      "Household income criteria may apply",
+      "Registered at an accredited SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pwc-bursary-ca",
+    "title": "PwC Chartered Accountancy Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.pwc.co.za/careers",
+    "summary": "Bursary and SAICA training pathway for aspiring Chartered Accountants pursuing BCom Accounting or PGDA.",
+    "eligibility": [
+      "SA citizen",
+      "Strong Maths and English results",
+      "Studying towards CA(SA)"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric results",
+      "University academic record"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "deloitte-bursary-ca",
+    "title": "Deloitte SAICA Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www2.deloitte.com/za/en/careers",
+    "summary": "Financial assistance toward tuition and study costs for BCom Accounting and Honours/PGDA students.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in a SAICA-accredited degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nedbank-external-bursary",
+    "title": "Nedbank External Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nedbank.co.za/",
+    "summary": "Bursary supporting academically strong students in finance, IT, data science, and scarce skills.",
+    "eligibility": [
+      "SA citizen",
+      "Proven financial need",
+      "Registered at a public SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of income",
+      "Latest academic results"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "standardbank-bursary",
+    "title": "Standard Bank Bursary Fund",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.standardbank.com/",
+    "summary": "Need-based and merit bursaries for undergraduate and postgraduate students in STEM, finance, and law.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic record",
+      "Financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Household income proof"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nrf-postgrad-funding",
+    "title": "NRF Postgraduate Scholarship & Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nrf.ac.za/",
+    "summary": "Honours, Master's, and Doctoral funding across science, engineering, humanities, and social sciences.",
+    "eligibility": [
+      "SA citizen or permanent resident",
+      "Meets NRF academic and equity criteria"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcripts",
+      "Research proposal (Master's/PhD)"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dpsa-gov-vacancies",
+    "title": "DPSA Public Service Vacancy Circulars",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dpsa.gov.za/newsroom/psvc/",
+    "summary": "Weekly official circular listing government department vacancies across national and provincial spheres.",
+    "eligibility": [
+      "Check specific post requirements",
+      "SA citizen where required"
+    ],
+    "documents": [
+      "Z83 form (updated)",
+      "Detailed CV",
+      "Certified qualifications on request"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "limpopo-gov-jobs",
+    "title": "Limpopo Provincial Government Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.limpopo.gov.za/",
+    "summary": "Official portal for provincial government department job openings in Limpopo.",
+    "eligibility": [
+      "Check specific circular requirements"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mogalakwena-municipality-jobs",
+    "title": "Mogalakwena Local Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.mogalakwena.gov.za/",
+    "summary": "Municipal career portal for administrative, technical, and community service vacancies in Mokopane.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form or Z83",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-careers",
+    "title": "Transnet Jobs & Graduate Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Rail, port, pipeline, engineering, and corporate vacancies across South Africa.",
+    "eligibility": [
+      "Check specific job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "eskom-careers",
+    "title": "Eskom Jobs & Graduate-in-Training Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.eskom.co.za/careers/",
+    "summary": "Energy sector engineering, technical, maintenance, and corporate positions.",
+    "eligibility": [
+      "Check individual post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saps-recruitment",
+    "title": "South African Police Service (SAPS) Recruitment",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saps.gov.za/",
+    "summary": "Official portal for police trainee and civilian support vacancies.",
+    "eligibility": [
+      "SA citizen",
+      "Clean criminal record",
+      "Grade 12 (check specific advert)"
+    ],
+    "documents": [
+      "SAPS application form",
+      "Certified ID",
+      "Matric certificate"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "chieta-learnerships",
+    "title": "CHIETA Chemical Industries Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.chieta.org.za/",
+    "summary": "SETA-backed artisan, manufacturing, and chemical industry learnerships and apprenticeships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or N2 depending on trade"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/N2 certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "merseta-learnerships",
+    "title": "merSETA Manufacturing & Engineering Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.merseta.org.za/",
+    "summary": "Learnerships and apprenticeships across automotive, metal, plastics, and manufacturing sectors.",
+    "eligibility": [
+      "SA citizen",
+      "N2/Grade 12 with Maths & Science for technical trades"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mict-seta-learnerships",
+    "title": "MICT SETA IT & Digital Skills Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mict.org.za/",
+    "summary": "Information technology, cybersecurity, media, and digital skills learnership programmes.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant NQF level"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "bankseta-learnerships",
+    "title": "BANKSETA Youth Learnership Programmes",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.bankseta.org.za/",
+    "summary": "Banking, financial services, and business administration learnerships across South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Unemployed youth aged 18–35",
+      "Grade 12"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "wrseta-learnerships",
+    "title": "W&RSETA Wholesale & Retail Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.wrseta.org.za/",
+    "summary": "Retail operations, supply chain, and store management learnerships nationwide.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "absa-graduate-programme",
+    "title": "Absa Graduate & Internship Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.absa.africa/careers",
+    "summary": "Structured graduate internships across banking, tech, risk, and data analytics.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or final-year student"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "seda-business-support",
+    "title": "Seda (Small Enterprise Development Agency) Support",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.seda.org.za/",
+    "summary": "Non-financial business development, mentoring, business plan assistance, and funding readiness for SMMEs.",
+    "eligibility": [
+      "Registered or aspiring South African small business"
+    ],
+    "documents": [
+      "CIPC registration (if registered)",
+      "ID",
+      "Business concept"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nef-business-funding",
+    "title": "National Empowerment Fund (NEF) Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nefcorp.co.za/",
+    "summary": "Financial and non-financial support for black-owned South African businesses across startups and expansions.",
+    "eligibility": [
+      "SA citizen",
+      "Black-owned enterprise meeting NEF criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial projections",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "idc-business-funding",
+    "title": "Industrial Development Corporation (IDC) Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.idc.co.za/",
+    "summary": "Development finance for industrial, manufacturing, agricultural, and green-economy enterprises.",
+    "eligibility": [
+      "Registered SA company",
+      "Viable business case with job-creation impact"
+    ],
+    "documents": [
+      "Business plan",
+      "CIPC docs",
+      "Financial statements"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "landbank-agri-funding",
+    "title": "Land Bank Agricultural Development Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.landbank.co.za/",
+    "summary": "Loans and blended finance solutions tailored for commercial and emerging South African farmers.",
+    "eligibility": [
+      "SA citizen",
+      "Agricultural enterprise or land access proof"
+    ],
+    "documents": [
+      "Farm profile/business plan",
+      "Financial statements",
+      "ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "etenders-national",
+    "title": "National Treasury eTenders Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.etenders.gov.za/",
+    "summary": "Central official South African government portal for national and provincial tenders and RFQs.",
+    "eligibility": [
+      "Registered on Central Supplier Database (CSD)",
+      "Tax compliant"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "SBD forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "csd-supplier-portal",
+    "title": "Central Supplier Database (CSD) Registration",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://secure.csd.gov.za/",
+    "summary": "Mandatory registration portal for businesses supplying goods or services to South African government organs.",
+    "eligibility": [
+      "CIPC-registered business or sole proprietor",
+      "Valid SARS tax status"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Bank confirmation letter",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cidb-tender-portal",
+    "title": "cidb Construction Tender & Contractor Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cidb.org.za/",
+    "summary": "Official registration and tender grading portal for South African construction contractors.",
+    "eligibility": [
+      "Active construction entity meeting cidb grading criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Financial statements",
+      "Track record certificates"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cipc-guide-sa",
+    "title": "CIPC Company Registration Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cipc-guide.html",
+    "summary": "Step-by-step guide to registering a (Pty) Ltd company in South Africa via CIPC.",
+    "eligibility": [
+      "Aspiring South African entrepreneurs"
+    ],
+    "documents": [
+      "SA ID",
+      "Proposed company names"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nsfas-guide-sa",
+    "title": "NSFAS Application Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/nsfas-guide.html",
+    "summary": "Step-by-step checklist covering eligibility, supporting documents, and submitting an NSFAS application.",
+    "eligibility": [
+      "Grade 12 learners, TVET and university students"
+    ],
+    "documents": [
+      "ID copy",
+      "Proof of income",
+      "Consent form"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "no-experience-jobs-guide",
+    "title": "How to Find No-Experience Jobs in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/no-experience-jobs-guide.html",
+    "summary": "Practical strategies for youth and graduates applying for entry-level jobs without prior work experience.",
+    "eligibility": [
+      "South African youth, matriculants and graduates"
+    ],
+    "documents": [
+      "Basic CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "old-mutual-bursary",
+    "title": "Old Mutual Bursary Programme (Actuarial & Accounting)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.oldmutual.co.za/careers",
+    "summary": "Bursary supporting academically strong South African students studying actuarial science, accounting, and related quantitative fields.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths or registered university student"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of university acceptance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "firstrand-fnb-bursary",
+    "title": "FirstRand / FNB External Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.firstrand.co.za/",
+    "summary": "Bursary covering tuition, accommodation, and study support for undergraduate and postgraduate students in commerce, STEM, and law.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic record",
+      "Financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sanlam-bursary",
+    "title": "Sanlam Actuarial & Finance Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sanlam.com/careers",
+    "summary": "Financial support and vacation work opportunities for students pursuing actuarial science, data science, and finance.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled or accepted at a recognised SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "investec-bursary",
+    "title": "Investec CSI Tertiary Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.investec.com/",
+    "summary": "Need-based bursary assisting South African students in commerce, science, engineering, and IT.",
+    "eligibility": [
+      "SA citizen",
+      "Proven financial need",
+      "Strong academic performance"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of household income",
+      "Academic transcript"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sibanye-stillwater-bursary",
+    "title": "Sibanye-Stillwater Mining & Engineering Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sibanyestillwater.com/careers/",
+    "summary": "Bursary funding mining, metallurgy, geology, mechanical, and electrical engineering studies.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths & Physical Science"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric results or university transcript",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kumba-iron-ore-bursary",
+    "title": "Kumba Iron Ore Bursary Scheme",
+    "category": "Bursary",
+    "province": "Northern Cape",
+    "deadline": "",
+    "source_url": "https://www.angloamericankumba.com/careers",
+    "summary": "Engineering, geology, and technical bursaries with preference for host-community students in the Northern Cape.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted into relevant engineering/science degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mtn-foundation-bursary",
+    "title": "MTN Foundation STEM & ICT Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mtn.co.za/",
+    "summary": "Bursary supporting South African students in ICT, computer science, software engineering, and digital disciplines.",
+    "eligibility": [
+      "SA citizen",
+      "Financially needy and academically deserving student"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "doh-limpopo-bursary",
+    "title": "Limpopo Department of Health Bursary",
+    "category": "Bursary",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.ldoh.gov.za/",
+    "summary": "Provincial health bursary supporting medical, nursing, pharmacy, and allied health students committed to serving in Limpopo.",
+    "eligibility": [
+      "SA citizen residing in Limpopo",
+      "Accepted into approved health science programme"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Acceptance letter",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "gauteng-gov-jobs",
+    "title": "Gauteng Provincial Government e-Recruitment Portal",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://professionaljobcentre.gpg.gov.za/",
+    "summary": "Official Gauteng Provincial Government portal for public service vacancies across provincial departments.",
+    "eligibility": [
+      "SA citizen where required",
+      "Check specific post advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Z83 form",
+      "Certified qualifications on request"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "western-cape-gov-jobs",
+    "title": "Western Cape Government Careers Portal",
+    "category": "Job",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://westerncapegov.erecruit.co/",
+    "summary": "Central e-recruitment portal for Western Cape provincial government jobs and internships.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Z83 form",
+      "ID copy"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kzn-gov-jobs",
+    "title": "KwaZulu-Natal Provincial Government Vacancies",
+    "category": "Job",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.kznonline.gov.za/",
+    "summary": "Official provincial portal listing public service vacancies across KwaZulu-Natal departments.",
+    "eligibility": [
+      "Check specific vacancy circular"
+    ],
+    "documents": [
+      "Z83 form",
+      "Detailed CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "polokwane-municipality-jobs",
+    "title": "Polokwane Local Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.polokwane.gov.za/",
+    "summary": "Career portal for municipal administrative, engineering, finance, and community service posts in Polokwane.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "waterberg-district-jobs",
+    "title": "Waterberg District Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.waterberg.gov.za/",
+    "summary": "Official portal for district municipality job openings serving the Waterberg region including Mokopane.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form or Z83",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sars-careers",
+    "title": "South African Revenue Service (SARS) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sars.gov.za/careers/",
+    "summary": "National tax authority portal listing permanent vacancies, graduate programmes, and specialist roles.",
+    "eligibility": [
+      "Check individual post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fasset-learnerships",
+    "title": "FASSET Finance & Accounting Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.fasset.org.za/",
+    "summary": "SETA-funded learnerships and bridging programmes in finance, accounting, tax, and audit.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant tertiary qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "inseta-learnerships",
+    "title": "INSETA Insurance Sector Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.inseta.org.za/",
+    "summary": "Insurance and financial services learnerships, internships, and skills programmes nationwide.",
+    "eligibility": [
+      "SA citizen",
+      "Unemployed youth",
+      "Grade 12 or relevant qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/degree certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "lgseta-learnerships",
+    "title": "LGSETA Local Government Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.lgseta.org.za/",
+    "summary": "Municipal administration, local government finance, and technical learnerships across South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or NQF level requirement per programme"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "Proof of residence",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "teta-learnerships",
+    "title": "TETA Transport Sector Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.teta.org.za/",
+    "summary": "Transport, logistics, maritime, aviation, and freight learnerships and apprenticeships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or N2 depending on trade"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/N2 certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "services-seta-learnerships",
+    "title": "Services SETA Learnerships & Skills Programmes",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.servicesseta.org.za/",
+    "summary": "Business services, real estate, cleaning, marketing, and hospitality learnerships nationwide.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant NQF level"
+    ],
+    "documents": [
+      "Certified ID",
+      "Qualification copy",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "standard-bank-grad-prog",
+    "title": "Standard Bank Graduate & Learner Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.standardbank.com/careers",
+    "summary": "Structured graduate internships across banking, software engineering, data science, and risk.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or final-year student"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dtic-incentives",
+    "title": "dtic Business Incentives & Grants",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.thedtic.gov.za/",
+    "summary": "Government grants and incentive schemes supporting manufacturing, exporting, and industrial growth in South Africa.",
+    "eligibility": [
+      "Registered SA business meeting scheme-specific criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Tax clearance PIN",
+      "Financial statements"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tia-innovation-funding",
+    "title": "Technology Innovation Agency (TIA) Seed & Innovation Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.tia.org.za/",
+    "summary": "Funding and commercialisation support for South African tech startups, researchers, and innovators.",
+    "eligibility": [
+      "SA citizen or registered SA entity with innovative prototype/IP"
+    ],
+    "documents": [
+      "Project proposal",
+      "Budget",
+      "CIPC docs (if registered)",
+      "ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dsbd-smme-funding",
+    "title": "Department of Small Business Development (DSBD) Programmes",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dsbd.gov.za/",
+    "summary": "National SMME and co-operative support schemes including township and rural enterprise development.",
+    "eligibility": [
+      "Registered South African SMME or co-operative"
+    ],
+    "documents": [
+      "CIPC registration",
+      "CSD report",
+      "Business plan",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "leda-limpopo-funding",
+    "title": "Limpopo Economic Development Agency (LEDA) Support",
+    "category": "Funding",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.lieda.co.za/",
+    "summary": "Provincial business development, enterprise finance, and incubation support for Limpopo SMMEs.",
+    "eligibility": [
+      "Registered business operating in Limpopo"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Proof of business address",
+      "Business plan",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "limpopo-treasury-tenders",
+    "title": "Limpopo Provincial Treasury Tender Portal",
+    "category": "Tender",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.limtreasury.gov.za/",
+    "summary": "Official provincial portal listing tender bulletins, awards, and procurement notices in Limpopo.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed SBD forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-tenders",
+    "title": "Transnet Tender & Procurement Notices",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Official procurement portal listing rail, port, pipeline, and logistics tender opportunities.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific BBBEE & technical criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance",
+      "Tender bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "eskom-tenders",
+    "title": "Eskom Tender Bulletin",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.eskom.co.za/tenders/",
+    "summary": "Central Eskom procurement portal listing energy, maintenance, construction, and supply tenders.",
+    "eligibility": [
+      "Registered vendor meeting Eskom tender compliance requirements"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance",
+      "Relevant technical certificates"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sars-efiling-guide",
+    "title": "SARS eFiling & Tax Compliance PIN Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sars.gov.za/",
+    "summary": "Step-by-step overview of registering on SARS eFiling and obtaining a Tax Compliance Status (TCS) PIN for tenders and funding.",
+    "eligibility": [
+      "South African taxpayers and registered businesses"
+    ],
+    "documents": [
+      "SA ID or CIPC registration",
+      "Banking details"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "csd-registration-guide",
+    "title": "How to Register on the Central Supplier Database (CSD)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://secure.csd.gov.za/",
+    "summary": "Practical guide to registering your business on CSD to bid for South African government tenders and RFQs.",
+    "eligibility": [
+      "CIPC-registered companies and sole proprietors"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Bank account details",
+      "Director IDs",
+      "SARS tax number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "interview-prep-guide",
+    "title": "Job Interview Preparation Guide for South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "summary": "Checklist covering common South African interview questions, STAR answers, dress code, and follow-up etiquette.",
+    "eligibility": [
+      "All job seekers, graduates, and learnership applicants"
+    ],
+    "documents": [
+      "Updated CV",
+      "Copy of job advert",
+      "Certified documents if requested"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "exxaro-bursary",
+    "title": "Exxaro Resources Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.exxaro.com/careers/",
+    "summary": "Mining, engineering, geology, and environmental science bursaries for South African students.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths & Physical Science or registered university student"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of university application"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "harmony-gold-bursary",
+    "title": "Harmony Gold Mining Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.harmony.co.za/careers/",
+    "summary": "Bursary covering tuition and study costs in mining engineering, metallurgy, electrical, and mechanical engineering.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted at a recognised SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric results or university transcript",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "impala-platinum-bursary",
+    "title": "Implats Bursary & Engineering Scholarship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.implats.co.za/careers/",
+    "summary": "Bursaries in mining, chemical, mechanical, and electrical engineering plus geology and finance.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic record",
+      "Preference may apply to host-community applicants"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "de-beers-bursary",
+    "title": "De Beers Group Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.debeersgroup.com/careers",
+    "summary": "Bursary funding engineering, earth sciences, and finance studies for South African youth.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled or accepted into relevant tertiary degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kpmg-bursary-ca",
+    "title": "KPMG South Africa Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://kpmg.com/za/en/home/careers.html",
+    "summary": "Financial assistance and training contract pathway for BCom Accounting and PGDA/CTA students.",
+    "eligibility": [
+      "SA citizen",
+      "Pursuing CA(SA) qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Updated CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ey-bursary-ca",
+    "title": "EY South Africa Chartered Accountancy Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.ey.com/en_za/careers",
+    "summary": "Bursary supporting aspiring Chartered Accountants studying at SAICA-accredited universities.",
+    "eligibility": [
+      "SA citizen",
+      "Strong Maths and English results"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate or academic transcript",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "bdo-bursary-ca",
+    "title": "BDO South Africa Bursary & Vacation Work",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.bdo.co.za/en-za/careers",
+    "summary": "Tuition support for accounting and auditing students pursuing a SAICA training contract.",
+    "eligibility": [
+      "SA citizen",
+      "Registered in SAICA-accredited degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "shoprite-bursary",
+    "title": "Shoprite Group Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.shopriteholdings.co.za/careers",
+    "summary": "Bursaries covering retail management, IT, data science, supply chain, and chartered accounting.",
+    "eligibility": [
+      "SA citizen",
+      "Registered at an accredited SA university",
+      "Minimum academic average applies"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ec-gov-jobs",
+    "title": "Eastern Cape Provincial Government Vacancies",
+    "category": "Job",
+    "province": "Eastern Cape",
+    "deadline": "",
+    "source_url": "https://www.ecprov.gov.za/",
+    "summary": "Official portal listing provincial government department vacancies across the Eastern Cape.",
+    "eligibility": [
+      "SA citizen where required",
+      "Check specific circular"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV",
+      "Certified qualifications on request"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fs-gov-jobs",
+    "title": "Free State Provincial Government Vacancies",
+    "category": "Job",
+    "province": "Free State",
+    "deadline": "",
+    "source_url": "https://www.freestateonline.fs.gov.za/",
+    "summary": "Official Free State provincial government portal for public service job openings.",
+    "eligibility": [
+      "Check individual vacancy circular requirements"
+    ],
+    "documents": [
+      "Z83 form",
+      "Detailed CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nw-gov-jobs",
+    "title": "North West Provincial Government Vacancies",
+    "category": "Job",
+    "province": "North West",
+    "deadline": "",
+    "source_url": "https://www.nwpg.gov.za/",
+    "summary": "Provincial government job portal for North West departments and public entities.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nc-gov-jobs",
+    "title": "Northern Cape Provincial Government Vacancies",
+    "category": "Job",
+    "province": "Northern Cape",
+    "deadline": "",
+    "source_url": "https://www.northern-cape.gov.za/",
+    "summary": "Official portal for Northern Cape provincial government vacancies and internships.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mp-gov-jobs",
+    "title": "Mpumalanga Provincial Government Vacancies",
+    "category": "Job",
+    "province": "Mpumalanga",
+    "deadline": "",
+    "source_url": "https://www.mpumalanga.gov.za/",
+    "summary": "Official portal listing government vacancies across Mpumalanga provincial departments.",
+    "eligibility": [
+      "Check specific circular requirements"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sandf-careers",
+    "title": "South African National Defence Force (SANDF) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dod.mil.za/",
+    "summary": "Military Skills Development System (MSDS) and specialist defence force recruitment opportunities.",
+    "eligibility": [
+      "SA citizen aged 18–22 (or up to 26 for graduates)",
+      "Grade 12",
+      "Medically fit"
+    ],
+    "documents": [
+      "SANDF application form",
+      "Certified ID",
+      "Matric certificate"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "agriseta-learnerships",
+    "title": "AgriSETA Agricultural Learnerships & Internships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.agriseta.co.za/",
+    "summary": "SETA-funded agricultural production, agribusiness, and farming learnership programmes.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant NQF level"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cathsseta-learnerships",
+    "title": "CATHSSETA Tourism & Hospitality Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cathsseta.org.za/",
+    "summary": "Hospitality, tourism, sports, arts, and conservation learnerships across South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Unemployed youth",
+      "Grade 12 or NQF requirement per programme"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/qualification copy",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ewseta-learnerships",
+    "title": "EWSETA Energy & Water Sector Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.ewseta.org.za/",
+    "summary": "Energy, renewable energy, water treatment, and artisan learnership programmes nationwide.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or N2 depending on trade"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/N2 certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fpbm-seta-learnerships",
+    "title": "FP&M SETA Clothing, Forestry & Media Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.fpmseta.org.za/",
+    "summary": "Fibre processing, manufacturing, printing, forestry, and furniture learnerships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant NQF level"
+    ],
+    "documents": [
+      "Certified ID",
+      "Qualification copy",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "hwseta-learnerships",
+    "title": "HWSETA Health & Welfare Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.hwseta.org.za/",
+    "summary": "Health, nursing auxiliary, social services, and wellness learnerships and internships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant tertiary qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fnb-grad-programme",
+    "title": "FNB Graduate & Internship Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.fnb.co.za/careers/",
+    "summary": "Structured graduate internships across digital banking, software engineering, analytics, and finance.",
+    "eligibility": [
+      "SA citizen",
+      "Final-year student or recent graduate"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dffe-green-fund",
+    "title": "Green Fund (DBSA / DFFE) Environmental Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.greenfund.org.za/",
+    "summary": "Funding support for green economy, renewable energy, waste management, and climate projects.",
+    "eligibility": [
+      "Registered SA entity, NGO, or municipality with green impact project"
+    ],
+    "documents": [
+      "Project proposal",
+      "Business plan",
+      "Financial statements",
+      "CIPC/NPO docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sab-foundation-funding",
+    "title": "SAB Foundation Social Innovation & Seed Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://sabfoundation.co.za/",
+    "summary": "Seed grants and business mentorship for social entrepreneurs, women, youth, and people with disabilities.",
+    "eligibility": [
+      "SA citizen",
+      "Innovative social enterprise solving community challenges"
+    ],
+    "documents": [
+      "Business plan/pitch deck",
+      "Certified ID",
+      "Financial projections"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sef-trep-programme",
+    "title": "DSBD Township & Rural Entrepreneurship Programme (TREP)",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dsbd.gov.za/",
+    "summary": "Blended finance and business support for township and rural micro-enterprises.",
+    "eligibility": [
+      "SA citizen operating in township or rural area",
+      "CIPC & SARS compliant"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Proof of address",
+      "Bank statements",
+      "Business plan"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mict-smme-grants",
+    "title": "MICT SETA Discretionary Grants for SMMEs",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mict.org.za/",
+    "summary": "Discretionary grant funding windows for training and skills development in ICT and media businesses.",
+    "eligibility": [
+      "Accredited/registered employer paying SDL in the MICT sector"
+    ],
+    "documents": [
+      "Tax clearance",
+      "SDL/company registration docs",
+      "Grant application"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sanral-tenders",
+    "title": "SANRAL Road & Infrastructure Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nra.co.za/",
+    "summary": "Official South African National Roads Agency portal for construction, engineering, and maintenance tenders.",
+    "eligibility": [
+      "CSD registered",
+      "cidb grading where required",
+      "Tax compliant"
+    ],
+    "documents": [
+      "CSD report",
+      "cidb certificate",
+      "Tax clearance PIN",
+      "Tender docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "prasa-tenders",
+    "title": "PRASA Rail & Maintenance Tender Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.prasa.com/",
+    "summary": "Passenger Rail Agency of South Africa procurement notices, RFQs, and tender bulletins.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific BBBEE & technical criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance",
+      "Completed bid forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-joburg-tenders",
+    "title": "City of Johannesburg Tender Notices",
+    "category": "Tender",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.joburg.org.za/",
+    "summary": "Municipal procurement portal listing City of Johannesburg RFQs and formal tenders.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Municipal bidding docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sars-tax-number-guide",
+    "title": "How to Register for a SARS Tax Number",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sars.gov.za/",
+    "summary": "Quick guide explaining how South African individuals and new businesses register for an income tax number.",
+    "eligibility": [
+      "SA citizens, residents, and registered businesses"
+    ],
+    "documents": [
+      "SA ID or CIPC registration",
+      "Proof of address",
+      "Banking details"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "z83-form-guide",
+    "title": "How to Complete the Updated Z83 Form Correctly",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dpsa.gov.za/",
+    "summary": "Step-by-step instructions to avoid common mistakes on the South African government Z83 job application form.",
+    "eligibility": [
+      "All applicants applying for South African public service vacancies"
+    ],
+    "documents": [
+      "Updated Z83 form",
+      "Detailed CV",
+      "Job circular reference number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "business-plan-guide-sa",
+    "title": "How to Write a Business Plan for SA Funding",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sefa.org.za/",
+    "summary": "Practical outline covering executive summary, market research, and financial projections for NYDA/sefa/IDC funding.",
+    "eligibility": [
+      "Aspiring and existing South African entrepreneurs"
+    ],
+    "documents": [
+      "None required—basic financial numbers and business concept"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "absa-bursary",
+    "title": "Absa Fellowship & Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.absa.africa/",
+    "summary": "Bursary and leadership development support for South African students in STEM, finance, and humanities.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled at a recognised SA university",
+      "Strong academic record"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "discovery-bursary",
+    "title": "Discovery Bursary & Actuarial Scholarship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.discovery.co.za/corporate/careers",
+    "summary": "Tuition and study support for actuarial science, data science, IT, and healthcare students.",
+    "eligibility": [
+      "SA citizen",
+      "Strong Maths and Science results",
+      "Accepted at accredited university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric results or transcript",
+      "Proof of acceptance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "momentum-bursary",
+    "title": "Momentum Metropolitan Bursary Fund",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.momentummetropolitan.co.za/en/careers",
+    "summary": "Financial assistance for undergraduate students in actuarial science, IT, finance, and risk management.",
+    "eligibility": [
+      "SA citizen",
+      "Registered at a public SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "capitec-bursary",
+    "title": "Capitec Bank Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.capitecbank.co.za/careers/",
+    "summary": "Bursary funding IT, data science, software engineering, and finance studies.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in relevant degree",
+      "Strong academic performance"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "telkom-bursary",
+    "title": "Telkom Foundation & ICT Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.telkom.co.za/careers",
+    "summary": "Bursaries for ICT, telecommunications, electrical engineering, and computer science students.",
+    "eligibility": [
+      "SA citizen",
+      "Financial need",
+      "Studying at accredited SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sanral-bursary",
+    "title": "SANRAL Civil Engineering Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nra.co.za/",
+    "summary": "Full-time bursary for civil engineering and built-environment students with vacation work opportunities.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in civil engineering degree at SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "csir-bursary",
+    "title": "CSIR Bursary & Postgraduate Studentship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.csir.co.za/careers",
+    "summary": "Science, engineering, and technology bursaries for undergraduate and postgraduate students.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic average in STEM field"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of university registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "psira-bursary",
+    "title": "PSiRA Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.psira.co.za/",
+    "summary": "Bursaries for qualifying students in criminology, law, IT, and corporate governance.",
+    "eligibility": [
+      "SA citizen",
+      "Financially needy and academically deserving"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-cape-town-jobs",
+    "title": "City of Cape Town Careers Portal",
+    "category": "Job",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://www.capetown.gov.za/Work%20and%20business/Jobs-and-careers",
+    "summary": "Official municipal career portal listing permanent, contract, and internship vacancies in Cape Town.",
+    "eligibility": [
+      "Check individual job advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ethekwini-municipality-jobs",
+    "title": "eThekwini Municipality Vacancies",
+    "category": "Job",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.durban.gov.za/",
+    "summary": "Official career portal for municipal engineering, administrative, and community vacancies in Durban.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-tshwane-jobs",
+    "title": "City of Tshwane Vacancies",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.tshwane.gov.za/",
+    "summary": "Municipal jobs, apprenticeships, and graduate vacancies across Pretoria and Tshwane.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-ekurhuleni-jobs",
+    "title": "City of Ekurhuleni Careers",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.ekurhuleni.gov.za/",
+    "summary": "Official municipal portal for administrative, technical, and emergency service vacancies.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-port-jobs",
+    "title": "Transnet Port Terminals & Rail Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Operations, logistics, artisan, and engineering roles across South African ports and rail corridors.",
+    "eligibility": [
+      "Check individual post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Relevant trade/degree certificate"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "post-office-careers",
+    "title": "South African Post Office (SAPO) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.postoffice.co.za/",
+    "summary": "Postal, logistics, retail, and corporate vacancies across South Africa.",
+    "eligibility": [
+      "Check specific job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ceta-learnerships",
+    "title": "CETA Construction Sector Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.ceta.org.za/",
+    "summary": "Construction, bricklaying, plumbing, electrical, and civil engineering learnerships and apprenticeships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or N2 depending on trade"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mer-seta-artisan",
+    "title": "merSETA Apprenticeship & Trade Test Programmes",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.merseta.org.za/",
+    "summary": "Artisan training and trade test pathways in diesel mechanics, fitting and turning, and welding.",
+    "eligibility": [
+      "SA citizen",
+      "N2 certificate or technical matric"
+    ],
+    "documents": [
+      "Certified ID",
+      "N2/Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "foodbev-seta-learnerships",
+    "title": "FoodBev SETA Food & Beverage Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.foodbev.co.za/",
+    "summary": "Food processing, quality control, and beverage manufacturing learnerships nationwide.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with Maths/Science preferred"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saseta-learnerships",
+    "title": "SASSETA Safety & Security Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sasseta.org.za/",
+    "summary": "Policing, legal, corrections, and private security learnerships and internships.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12",
+      "Clean criminal record"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mqa-learnerships",
+    "title": "MQA Mining Qualifications Authority Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mqa.org.za/",
+    "summary": "Mining, metallurgy, geology, and health-and-safety learnerships across mining regions.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or N2 depending on programme"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "Proof of residence",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nedbank-grad-programme",
+    "title": "Nedbank Graduate & Quants Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nedbank.co.za/careers",
+    "summary": "Graduate internships in technology, quantitative analysis, finance, and banking operations.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or final-year student"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ecdc-funding",
+    "title": "Eastern Cape Development Corporation (ECDC) Funding",
+    "category": "Funding",
+    "province": "Eastern Cape",
+    "deadline": "",
+    "source_url": "https://www.ecdc.co.za/",
+    "summary": "Business loans, export support, and enterprise development funding for Eastern Cape SMMEs.",
+    "eligibility": [
+      "Registered business operating in Eastern Cape"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial statements",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ggda-funding",
+    "title": "Gauteng Growth & Development Agency (GGDA) Support",
+    "category": "Funding",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.ggda.co.za/",
+    "summary": "Enterprise development, incubation, and trade facilitation for Gauteng-based businesses.",
+    "eligibility": [
+      "Registered business in Gauteng"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Company profile",
+      "Tax clearance PIN"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ithala-funding",
+    "title": "Ithala Development Finance Corporation (KZN)",
+    "category": "Funding",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.ithala.co.za/",
+    "summary": "SMME loans, asset finance, and industrial property support for KwaZulu-Natal enterprises.",
+    "eligibility": [
+      "Registered KZN business meeting lending criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "6 months bank statements",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mega-funding",
+    "title": "Mpumalanga Economic Growth Agency (MEGA) Funding",
+    "category": "Funding",
+    "province": "Mpumalanga",
+    "deadline": "",
+    "source_url": "https://www.mega.gov.za/",
+    "summary": "Agricultural, tourism, and SMME development finance for Mpumalanga entrepreneurs.",
+    "eligibility": [
+      "Registered business in Mpumalanga"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial projections",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-tshwane-tenders",
+    "title": "City of Tshwane Tender & RFQ Portal",
+    "category": "Tender",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.tshwane.gov.za/",
+    "summary": "Municipal tender bulletins and request-for-quotation notices across Tshwane.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Municipal bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-of-cape-town-tenders",
+    "title": "City of Cape Town Tender Notices",
+    "category": "Tender",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://www.capetown.gov.za/",
+    "summary": "Official portal for City of Cape Town formal tenders, RFQs, and supplier registration.",
+    "eligibility": [
+      "Registered on Cape Town supplier database and CSD"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed tender docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ethekwini-tenders",
+    "title": "eThekwini Municipality Tender Bulletin",
+    "category": "Tender",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.durban.gov.za/",
+    "summary": "Weekly municipal procurement notices and construction/supply tenders for Durban.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "bbbee-affidavit-guide",
+    "title": "How to Get a B-BBEE Sworn Affidavit (Free)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.thedtic.gov.za/",
+    "summary": "Guide for Exempted Micro Enterprises (EMEs) with turnover under R10m to complete a free B-BBEE affidavit.",
+    "eligibility": [
+      "South African EMEs and qualifying small businesses"
+    ],
+    "documents": [
+      "CIPC registration",
+      "Annual turnover figure",
+      "Commissioner of Oaths stamp"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sbd-forms-guide",
+    "title": "How to Complete Government Tender SBD Forms",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.etenders.gov.za/",
+    "summary": "Practical walkthrough of SBD 1, SBD 4, and SBD 6.1 forms required for South African government tenders.",
+    "eligibility": [
+      "CSD-registered suppliers bidding on government tenders"
+    ],
+    "documents": [
+      "CSD report",
+      "Company details",
+      "Director ID numbers"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cover-letter-sa-guide",
+    "title": "How to Write a Cover Letter for SA Jobs",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/motivation-letter-guide.html",
+    "summary": "Short structure and email template for introducing your CV to South African hiring managers.",
+    "eligibility": [
+      "All job seekers, graduates, and learnership applicants"
+    ],
+    "documents": [
+      "Updated CV",
+      "Job advert reference number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dpsa-bursary-portal",
+    "title": "DPSA Public Service Bursary Info",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dpsa.gov.za/",
+    "summary": "Government bursary opportunities advertised by national and provincial departments for scarce public-sector skills.",
+    "eligibility": [
+      "SA citizen",
+      "Studying at an accredited SA institution",
+      "Check department advert"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dst-nrf-honours",
+    "title": "NRF-DSI Honours Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nrf.ac.za/",
+    "summary": "Postgraduate funding for full-time Honours students in science, engineering, technology, and humanities.",
+    "eligibility": [
+      "SA citizen or permanent resident",
+      "Minimum 65% average in final undergrad year"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "samrc-bursary",
+    "title": "SAMRC Scholarship & Research Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.samrc.ac.za/",
+    "summary": "South African Medical Research Council funding for postgraduate health and biomedical research.",
+    "eligibility": [
+      "SA citizen or permanent resident",
+      "Enrolled in relevant health research degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Transcripts",
+      "Research proposal"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sars-bursary",
+    "title": "SARS External Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sars.gov.za/careers/",
+    "summary": "Bursary supporting undergraduate students in accounting, tax, IT, data analytics, and law.",
+    "eligibility": [
+      "SA citizen",
+      "Financially needy",
+      "Strong academic performance"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dws-bursary",
+    "title": "Department of Water & Sanitation Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dws.gov.za/",
+    "summary": "Full-cost bursary for civil, hydrology, environmental, and water-resource engineering students.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted into approved water-sector degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/university results",
+      "Proof of acceptance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dalrrd-bursary",
+    "title": "DALRRD Agricultural Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dalrrd.gov.za/",
+    "summary": "Bursaries for agricultural science, veterinary science, land surveying, and agribusiness students.",
+    "eligibility": [
+      "SA citizen",
+      "Unemployed youth",
+      "Studying at SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tpta-bursary",
+    "title": "Transnet Foundation Bursary Portal",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Additional technical and logistics bursary windows supporting freight, rail, and port skills.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in qualifying engineering/logistics qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Registration proof"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "allan-gray-orbis",
+    "title": "Allan Gray Orbis Foundation Fellowship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.allangrayorbis.org/",
+    "summary": "Full university tuition, accommodation, and entrepreneurial leadership development fellowship.",
+    "eligibility": [
+      "SA citizen",
+      "Strong Grade 12 results",
+      "Demonstrated entrepreneurial potential"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/Grade 11 results",
+      "Application essays"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nelson-mandela-bay-jobs",
+    "title": "Nelson Mandela Bay Municipality Vacancies",
+    "category": "Job",
+    "province": "Eastern Cape",
+    "deadline": "",
+    "source_url": "https://www.nelsonmandelabay.gov.za/",
+    "summary": "Official municipal portal listing job openings across Gqeberha, Uitenhage, and Despatch.",
+    "eligibility": [
+      "Check specific job advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "buffalo-city-jobs",
+    "title": "Buffalo City Metropolitan Municipality Careers",
+    "category": "Job",
+    "province": "Eastern Cape",
+    "deadline": "",
+    "source_url": "https://www.buffalocity.gov.za/",
+    "summary": "Municipal career portal for administrative, technical, and service roles in East London and Qonce.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal form",
+      "CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mangaung-metro-jobs",
+    "title": "Mangaung Metropolitan Municipality Vacancies",
+    "category": "Job",
+    "province": "Free State",
+    "deadline": "",
+    "source_url": "https://www.mangaung.co.za/",
+    "summary": "Official portal for municipal vacancies and internships in Bloemfontein and surrounding areas.",
+    "eligibility": [
+      "Check specific circular requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "msunduzi-municipality-jobs",
+    "title": "Msunduzi Local Municipality Careers",
+    "category": "Job",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.msunduzi.gov.za/",
+    "summary": "Municipal job openings across Pietermaritzburg in finance, engineering, and community services.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Municipal form",
+      "CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mbombela-municipality-jobs",
+    "title": "City of Mbombela Vacancies",
+    "category": "Job",
+    "province": "Mpumalanga",
+    "deadline": "",
+    "source_url": "https://www.mbombela.gov.za/",
+    "summary": "Municipal career portal for vacancies in Mbombela (Nelspruit) and surrounding towns.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "rustenburg-municipality-jobs",
+    "title": "Rustenburg Local Municipality Vacancies",
+    "category": "Job",
+    "province": "North West",
+    "deadline": "",
+    "source_url": "https://www.rustenburg.gov.za/",
+    "summary": "Official municipal portal listing administrative, technical, and artisan roles in Rustenburg.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Municipal form",
+      "CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "etdp-seta-learnerships",
+    "title": "ETDP SETA Education & Training Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.etdpseta.org.za/",
+    "summary": "Learnerships and internships in education, ECD, facilitation, and training administration.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant NQF qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest qualification",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "merce-seta-ict",
+    "title": "MICT SETA Cybersecurity & Cloud Internships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mict.org.za/",
+    "summary": "Work-integrated learning and internships focused on cybersecurity, cloud, and software support.",
+    "eligibility": [
+      "SA citizen",
+      "Completed IT/ICT diploma or degree"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pseta-learnerships",
+    "title": "PSETA Public Service Sector Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.pseta.org.za/",
+    "summary": "Public administration, policy, and governance learnerships and internships across government.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 or relevant public-admin qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/tertiary certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "yes4youth-programme",
+    "title": "YES4Youth (Youth Employment Service) Placements",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.yes4youth.co.za/",
+    "summary": "12-month quality paid work experience placements across South African corporate partners.",
+    "eligibility": [
+      "SA citizen aged 18–34",
+      "Currently unemployed"
+    ],
+    "documents": [
+      "SA ID",
+      "Updated CV",
+      "Mobile number for matching"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nyda-national-youth-service",
+    "title": "NYDA National Youth Service (NYS) Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nyda.gov.za/",
+    "summary": "Community-based work experience, stipends, and skills development for unemployed youth.",
+    "eligibility": [
+      "SA citizen aged 18–35",
+      "Unemployed"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Basic CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "capitec-grad-programme",
+    "title": "Capitec Bank Graduate & Tech Internship",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.capitecbank.co.za/careers/",
+    "summary": "Structured graduate internships in software development, data engineering, UX, and banking.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree in IT, data, or commerce"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fsdc-funding",
+    "title": "Free State Development Corporation (FDC) Funding",
+    "category": "Funding",
+    "province": "Free State",
+    "deadline": "",
+    "source_url": "https://www.fdc.co.za/",
+    "summary": "Business loans, property support, and enterprise finance for Free State SMMEs.",
+    "eligibility": [
+      "Registered business operating in Free State"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial statements",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nw-dc-funding",
+    "title": "North West Development Corporation (NWDC) Support",
+    "category": "Funding",
+    "province": "North West",
+    "deadline": "",
+    "source_url": "https://www.nwdc.co.za/",
+    "summary": "Enterprise development, industrial property, and trade support for North West businesses.",
+    "eligibility": [
+      "Registered business in North West"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Company profile",
+      "Tax clearance PIN"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nceda-funding",
+    "title": "Northern Cape Economic Development Agency (NCEDA)",
+    "category": "Funding",
+    "province": "Northern Cape",
+    "deadline": "",
+    "source_url": "https://www.nceda.co.za/",
+    "summary": "Investment facilitation and SMME support programmes in the Northern Cape.",
+    "eligibility": [
+      "Registered SA business operating in Northern Cape"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business proposal",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "wesgro-funding",
+    "title": "Wesgro Export & Investment Support (Western Cape)",
+    "category": "Funding",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://www.wesgro.co.za/",
+    "summary": "Market access, export readiness, and trade support for Western Cape businesses and tourism operators.",
+    "eligibility": [
+      "Registered business in Western Cape"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Export/business profile",
+      "Tax compliance status"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "eskom-rot-tenders",
+    "title": "Eskom Rotek Industries Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.eskom.co.za/tenders/",
+    "summary": "Procurement notices for engineering, construction, transport, and plant-maintenance services.",
+    "eligibility": [
+      "CSD registered",
+      "Compliant supplier meeting technical requirements"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "rand-water-tenders",
+    "title": "Rand Water Tender & RFQ Portal",
+    "category": "Tender",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.randwater.co.za/",
+    "summary": "Official procurement portal for bulk water infrastructure, maintenance, and supply tenders.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "SBD forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "umgeni-water-tenders",
+    "title": "uMngeni-uThukela Water Tender Notices",
+    "category": "Tender",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.umgeni.co.za/",
+    "summary": "Procurement notices and RFQs for water utility engineering and supply contracts in KZN.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific BBBEE & cidb criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "coida-letter-good-standing-guide",
+    "title": "How to Get a COIDA Letter of Good Standing",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.labour.gov.za/",
+    "summary": "Step-by-step guide to registering with the Compensation Fund and downloading your Letter of Good Standing.",
+    "eligibility": [
+      "South African employers bidding on tenders or hiring staff"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Director IDs",
+      "Payroll estimate"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "municipal-supplier-guide",
+    "title": "How to Register on Municipal Supplier Databases",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://secure.csd.gov.za/",
+    "summary": "Checklist explaining how CSD links to municipal supplier databases for local government RFQs.",
+    "eligibility": [
+      "CIPC-registered companies and sole proprietors"
+    ],
+    "documents": [
+      "CSD MAAA number",
+      "Tax PIN",
+      "Bank letter",
+      "Municipal proof of address"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "graduate-cv-template-guide",
+    "title": "Graduate CV Checklist (No Work Experience)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "summary": "How to highlight academic projects, volunteering, and practical skills when applying with zero experience.",
+    "eligibility": [
+      "Recent South African graduates and matriculants"
+    ],
+    "documents": [
+      "None required—degree/matric subjects and project details"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "gauteng-city-region-bursary",
+    "title": "Gauteng City Region Academy (GCRA) Bursary",
+    "category": "Bursary",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://gcrabursary.gauteng.gov.za/",
+    "summary": "Provincial bursary programme funding undergraduate and postgraduate studies for qualifying Gauteng youth.",
+    "eligibility": [
+      "SA citizen residing in Gauteng",
+      "Accepted at an accredited SA institution",
+      "Financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of Gauteng residence",
+      "Proof of income",
+      "Acceptance letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "western-cape-ed-bursary",
+    "title": "Western Cape Education Department Bursary",
+    "category": "Bursary",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://www.westerncape.gov.za/",
+    "summary": "Bursaries supporting Western Cape students pursuing priority education and scarce-skills qualifications.",
+    "eligibility": [
+      "SA citizen residing in Western Cape",
+      "Enrolled in approved degree/diploma"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Academic transcript"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kzn-office-premier-bursary",
+    "title": "KZN Office of the Premier Bursary Scheme",
+    "category": "Bursary",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.kznonline.gov.za/",
+    "summary": "Provincial bursary funding tuition and study support for qualifying KwaZulu-Natal students in scarce skills.",
+    "eligibility": [
+      "SA citizen residing in KZN",
+      "Accepted at accredited SA institution"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Proof of household income",
+      "Acceptance letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saps-bursary-info",
+    "title": "SAPS Bursary & Study Assistance",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saps.gov.za/",
+    "summary": "Information on policing, forensics, law, and ICT bursary support windows advertised by SAPS.",
+    "eligibility": [
+      "SA citizen",
+      "Meets advert-specific academic and background criteria"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Application form"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tshwane-bursary",
+    "title": "City of Tshwane External Bursary Scheme",
+    "category": "Bursary",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.tshwane.gov.za/",
+    "summary": "Municipal bursary assisting financially needy Tshwane students in engineering, finance, and urban planning.",
+    "eligibility": [
+      "SA citizen residing in Tshwane",
+      "Financially needy and academically deserving"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of Tshwane residence",
+      "Academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ec-otp-bursary",
+    "title": "Eastern Cape Office of the Premier Bursary",
+    "category": "Bursary",
+    "province": "Eastern Cape",
+    "deadline": "",
+    "source_url": "https://www.ecprov.gov.za/",
+    "summary": "Provincial bursary programme supporting Eastern Cape youth studying toward scarce public-sector skills.",
+    "eligibility": [
+      "SA citizen residing in Eastern Cape",
+      "Accepted at accredited SA institution"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Academic transcript",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mp-otp-bursary",
+    "title": "Mpumalanga Provincial Bursary Scheme",
+    "category": "Bursary",
+    "province": "Mpumalanga",
+    "deadline": "",
+    "source_url": "https://www.mpumalanga.gov.za/",
+    "summary": "Financial assistance for Mpumalanga students enrolled in approved tertiary qualifications.",
+    "eligibility": [
+      "SA citizen residing in Mpumalanga",
+      "Proven financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Latest academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fs-otp-bursary",
+    "title": "Free State Office of the Premier Bursary",
+    "category": "Bursary",
+    "province": "Free State",
+    "deadline": "",
+    "source_url": "https://www.freestateonline.fs.gov.za/",
+    "summary": "Provincial bursary funding Free State students in priority academic and technical fields.",
+    "eligibility": [
+      "SA citizen residing in Free State",
+      "Accepted at public SA university or TVET"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Proof of income",
+      "Acceptance letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sedibeng-municipality-jobs",
+    "title": "Sedibeng District Municipality Vacancies",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.sedibeng.gov.za/",
+    "summary": "Official municipal portal listing job openings and internships in the Sedibeng district.",
+    "eligibility": [
+      "Check specific job advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "capricorn-district-jobs",
+    "title": "Capricorn District Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.cdm.org.za/",
+    "summary": "Municipal career portal for administrative, technical, and water-service posts in Capricorn District (Polokwane region).",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form or Z83",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mopani-district-jobs",
+    "title": "Mopani District Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.mopani.gov.za/",
+    "summary": "Official portal for municipal job openings serving the Mopani district in Limpopo.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "vhembe-district-jobs",
+    "title": "Vhembe District Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.vhembe.gov.za/",
+    "summary": "Municipal career portal for administrative, technical, and community service posts in Vhembe District.",
+    "eligibility": [
+      "Check specific advert requirements"
+    ],
+    "documents": [
+      "Municipal form",
+      "CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sekhukhune-district-jobs",
+    "title": "Sekhukhune District Municipality Vacancies",
+    "category": "Job",
+    "province": "Limpopo",
+    "deadline": "",
+    "source_url": "https://www.sekhukhune.gov.za/",
+    "summary": "Official portal for municipal vacancies across Sekhukhune District in Limpopo.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Municipal application form",
+      "Updated CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sa-reserve-bank-careers",
+    "title": "South African Reserve Bank (SARB) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.resbank.co.za/en/home/careers",
+    "summary": "Central bank vacancies, graduate programmes, and specialist roles in economics, finance, and IT.",
+    "eligibility": [
+      "Check individual post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Academic transcript",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sarb-grad-programme",
+    "title": "SARB Graduate Development Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.resbank.co.za/en/home/careers",
+    "summary": "12-month structured graduate programme in economics, banking supervision, risk, and technology.",
+    "eligibility": [
+      "SA citizen",
+      "Completed Honours/Bachelor's degree in relevant field"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "vodacom-grad-programme",
+    "title": "Vodacom Discover Graduate Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.vodacom.com/careers",
+    "summary": "Multi-stream graduate internship across software engineering, data analytics, marketing, and finance.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree with strong academic average"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mtn-grad-programme",
+    "title": "MTN Graduate & Youth Internship Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mtn.co.za/careers/",
+    "summary": "Work-integrated learning and graduate placements in telecoms, ICT, digital, and commercial functions.",
+    "eligibility": [
+      "SA citizen",
+      "Recent graduate in relevant discipline"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "telkom-grad-programme",
+    "title": "Telkom FutureMakers & Graduate Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.telkom.co.za/careers",
+    "summary": "Graduate internships and technical learnerships across network engineering, IT, and business ops.",
+    "eligibility": [
+      "SA citizen",
+      "Relevant degree/diploma or Grade 12 per stream"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic record",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "old-mutual-grad-prog",
+    "title": "Old Mutual Graduate & Actuarial Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.oldmutual.co.za/careers",
+    "summary": "Structured graduate internships in actuarial science, IT, finance, and risk management.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or final-year student"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "shoprite-grad-programme",
+    "title": "Shoprite Group Graduate & Retail Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.shopriteholdings.co.za/careers",
+    "summary": "Graduate programmes and retail management learnerships across stores, logistics, and head office.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 (learnerships) or degree (graduate stream)"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric/degree certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dbsa-infrastructure-funding",
+    "title": "Development Bank of Southern Africa (DBSA) Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dbsa.org/",
+    "summary": "Development finance for municipal, energy, water, and large-scale infrastructure projects.",
+    "eligibility": [
+      "Registered SA entity, municipality, or SOE with bankable project"
+    ],
+    "documents": [
+      "Project proposal",
+      "Financial statements",
+      "Feasibility study"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "small-enterprise-dev-finance",
+    "title": "SEDFA (Small Enterprise Development & Finance Agency)",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sedfa.gov.za/",
+    "summary": "Consolidated South African agency combining Seda, sefa, and CBDA support for SMMEs and co-operatives.",
+    "eligibility": [
+      "Registered South African SMME or co-operative"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Tax clearance PIN",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kzn-growth-fund",
+    "title": "KZN Growth Fund Trust Financing",
+    "category": "Funding",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.kzngrowthfund.co.za/",
+    "summary": "Debt and equity financing for growth-oriented enterprises creating jobs in KwaZulu-Natal.",
+    "eligibility": [
+      "Registered SA company operating or expanding in KZN"
+    ],
+    "documents": [
+      "Business plan",
+      "Financial projections",
+      "CIPC docs",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "agribiz-mafisa-funding",
+    "title": "MAFISA Micro-Agricultural Financial Institutional Scheme",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dalrrd.gov.za/",
+    "summary": "Micro-loans and production credit supporting smallholder farmers and agribusinesses in South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Smallholder or emerging farmer meeting lending criteria"
+    ],
+    "documents": [
+      "Farm profile",
+      "Proof of land access",
+      "Certified ID",
+      "Business plan"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "johannesburg-water-tenders",
+    "title": "Johannesburg Water Tender & RFQ Portal",
+    "category": "Tender",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.johannesburgwater.co.za/",
+    "summary": "Municipal water and sanitation utility procurement notices, RFQs, and formal tenders.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-power-tenders",
+    "title": "City Power Johannesburg Tender Notices",
+    "category": "Tender",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.citypower.co.za/",
+    "summary": "Electricity distribution utility tenders, maintenance contracts, and RFQs in Johannesburg.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific technical & cidb criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed tender docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saa-tenders",
+    "title": "South African Airways (SAA) Procurement Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.flysaa.com/",
+    "summary": "Aviation, catering, logistics, IT, and corporate supplier tender opportunities.",
+    "eligibility": [
+      "CSD registered or compliant vendor per tender notice"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tax-clearance-pin-guide",
+    "title": "How to Check Your SARS Tax Compliance Status (TCS) PIN",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sars.gov.za/",
+    "summary": "Quick step-by-step guide to verifying your green compliant status on SARS eFiling for tenders and grants.",
+    "eligibility": [
+      "South African taxpayers and registered businesses"
+    ],
+    "documents": [
+      "SARS eFiling login",
+      "Tax reference number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cipc-annual-returns-guide",
+    "title": "How to File CIPC Annual Returns (Avoid Deregistration)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cipc.co.za/",
+    "summary": "Guide explaining CIPC annual return deadlines, turnover declarations, and keeping your (Pty) Ltd active.",
+    "eligibility": [
+      "All CIPC-registered South African companies and CCs"
+    ],
+    "documents": [
+      "CIPC registration number",
+      "Annual turnover figure",
+      "Beneficial ownership info"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ats-cv-tips-guide",
+    "title": "How to Make Your CV ATS-Friendly in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "summary": "Formatting tips and keyword checklist so online recruitment software reads your South African CV accurately.",
+    "eligibility": [
+      "All job seekers applying online in South Africa"
+    ],
+    "documents": [
+      "Current CV document in Word or PDF format"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "airports-company-sa-bursary",
+    "title": "Airports Company South Africa (ACSA) Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.airports.co.za/",
+    "summary": "Bursaries in aviation engineering, IT, finance, and built-environment disciplines.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled at accredited SA university",
+      "Strong academic record"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "denel-bursary",
+    "title": "Denel Engineering & Aerospace Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.denel.co.za/",
+    "summary": "Technical bursaries supporting aerospace, mechanical, electronic, and industrial engineering students.",
+    "eligibility": [
+      "SA citizen",
+      "Grade 12 with strong Maths & Science or university student"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric results or transcript",
+      "Proof of acceptance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "arcelormittal-sa-bursary",
+    "title": "ArcelorMittal South Africa Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://arcelormittalsa.com/",
+    "summary": "Engineering, metallurgy, and technical bursaries for South African students.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted into relevant engineering degree/diploma"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sappi-bursary",
+    "title": "Sappi Engineering & Forestry Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sappi.com/careers",
+    "summary": "Bursaries funding chemical, mechanical, electrical engineering, and forestry qualifications.",
+    "eligibility": [
+      "SA citizen",
+      "Strong Maths and Physical Science marks"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric certificate or transcript",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mondi-bursary",
+    "title": "Mondi South Africa Forestry & Engineering Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mondigroup.com/",
+    "summary": "Financial assistance for forestry, engineering, and environmental science students.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled or accepted at a recognised SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pick-n-pay-bursary",
+    "title": "Pick n Pay Tertiary Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.picknpayinvestor.co.za/",
+    "summary": "Bursaries supporting retail, supply chain, IT, finance, and food science students.",
+    "eligibility": [
+      "SA citizen",
+      "Registered at accredited SA university",
+      "Financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "woolworths-bursary",
+    "title": "Woolworths Trust & Careers Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.woolworthsholdings.co.za/",
+    "summary": "Financial support for students pursuing food science, fashion, supply chain, and IT.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in relevant degree",
+      "Strong academic record"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pepkor-bursary",
+    "title": "Pepkor Retail & IT Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.pepkor.co.za/",
+    "summary": "Bursaries for commerce, supply chain, data analytics, and IT students across South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Accepted at accredited SA institution"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "acsa-careers",
+    "title": "Airports Company South Africa (ACSA) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.airports.co.za/",
+    "summary": "Aviation operations, airport security, engineering, and corporate vacancies nationwide.",
+    "eligibility": [
+      "Check individual post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sanral-careers",
+    "title": "SANRAL Engineering & Corporate Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nra.co.za/",
+    "summary": "Civil engineering, project management, finance, and administrative jobs across South Africa.",
+    "eligibility": [
+      "Check specific job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Relevant degree/registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "csir-careers",
+    "title": "CSIR Research & Engineering Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.csir.co.za/careers",
+    "summary": "Scientific research, data science, engineering, and technology jobs in Pretoria and regions.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Academic transcript",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dbsa-careers",
+    "title": "DBSA Infrastructure & Finance Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dbsa.org/",
+    "summary": "Development finance, engineering, legal, and advisory vacancies in South Africa.",
+    "eligibility": [
+      "Check specific post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "idc-careers",
+    "title": "Industrial Development Corporation (IDC) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.idc.co.za/",
+    "summary": "Investment, risk, engineering, and corporate vacancies supporting SA industrial growth.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Academic transcript",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "armscor-careers",
+    "title": "Armscor Engineering & Technical Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.armscor.co.za/",
+    "summary": "Defence acquisition, engineering, IT, and procurement vacancies across South Africa.",
+    "eligibility": [
+      "Check specific job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sanlam-grad-programme",
+    "title": "Sanlam Graduate & Actuarial Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sanlam.com/careers",
+    "summary": "Structured graduate internships in actuarial science, IT, finance, and business analytics.",
+    "eligibility": [
+      "SA citizen",
+      "Final-year student or recent graduate"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "discovery-grad-programme",
+    "title": "Discovery Graduate & Tech Internship",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.discovery.co.za/corporate/careers",
+    "summary": "Graduate programmes across software engineering, actuarial science, data, and healthcare.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree with strong academic average"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "investec-grad-programme",
+    "title": "Investec Graduate Programme (Finance & Tech)",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.investec.com/",
+    "summary": "Structured graduate internships in investment banking, software engineering, and risk.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or Honours in relevant field"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pwc-vacation-grad",
+    "title": "PwC Vacation Work & Graduate Articles",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.pwc.co.za/careers",
+    "summary": "SAICA training contracts, advisory internships, and technology graduate placements.",
+    "eligibility": [
+      "SA citizen",
+      "Studying towards CA(SA), IT, or commerce degree"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "deloitte-grad-programme",
+    "title": "Deloitte South Africa Graduate & Vacation Work",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www2.deloitte.com/za/en/careers",
+    "summary": "Audit, consulting, tax, risk, and tech graduate internships across major SA cities.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree or final-year student"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "ey-grad-programme",
+    "title": "EY South Africa Graduate & Internship Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.ey.com/en_za/careers",
+    "summary": "Assurance, tax, consulting, and data analytics graduate programmes in South Africa.",
+    "eligibility": [
+      "SA citizen",
+      "Relevant degree in accounting, IT, or commerce"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "women-in-business-fund",
+    "title": "Women-Owned SMME Support & Empowerment Grants",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dsbd.gov.za/",
+    "summary": "Government-backed enterprise development and grant windows supporting women-owned SMMEs.",
+    "eligibility": [
+      "SA citizen",
+      "Minimum 51% women-owned registered business"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Tax clearance PIN",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "youth-agri-grant",
+    "title": "Youth in Agriculture Enterprise Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dalrrd.gov.za/",
+    "summary": "Grants and blended finance supporting young South African farmers and agribusiness startups.",
+    "eligibility": [
+      "SA citizen aged 18–35",
+      "Proof of agricultural project or land access"
+    ],
+    "documents": [
+      "Farm profile",
+      "Business plan",
+      "Certified ID",
+      "Proof of address"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tourism-equity-fund",
+    "title": "Tourism Equity Fund (TEF) South Africa",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.tourism.gov.za/",
+    "summary": "Blended debt-and-grant funding supporting transformation and growth in SA tourism businesses.",
+    "eligibility": [
+      "Registered SA tourism enterprise meeting equity & turnover rules"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial statements",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "smallholder-agri-grant",
+    "title": "Comprehensive Agricultural Support Programme (CASP)",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dalrrd.gov.za/",
+    "summary": "Provincial agricultural infrastructure, inputs, and mentorship support for emerging farmers.",
+    "eligibility": [
+      "SA citizen",
+      "Emerging/smallholder farmer with land access"
+    ],
+    "documents": [
+      "Proof of land access",
+      "Certified ID",
+      "Farm proposal"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "acsa-tenders",
+    "title": "Airports Company South Africa (ACSA) Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.airports.co.za/",
+    "summary": "Aviation infrastructure, maintenance, security, IT, and retail procurement opportunities.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "csir-tenders",
+    "title": "CSIR Tender & Procurement Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.csir.co.za/",
+    "summary": "Scientific equipment, IT, facilities, and consulting tenders issued by the CSIR.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific BBBEE & technical criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed tender forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "idc-tenders",
+    "title": "Industrial Development Corporation (IDC) Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.idc.co.za/",
+    "summary": "Corporate procurement notices, professional services RFPs, and IT tenders.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nbf-tender-guide",
+    "title": "How to Price a Government Tender Quotation (RFQ)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.etenders.gov.za/",
+    "summary": "Practical guide explaining cost calculation, delivery, VAT, and margins for SA government RFQs.",
+    "eligibility": [
+      "CSD-registered SMMEs and sole proprietors"
+    ],
+    "documents": [
+      "Costing sheet",
+      "CSD report",
+      "Official RFQ specification"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "company-bank-account-guide",
+    "title": "Opening a Business Bank Account in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cipc.co.za/",
+    "summary": "Checklist of documents required to open a (Pty) Ltd business bank account after CIPC registration.",
+    "eligibility": [
+      "Newly registered South African companies and directors"
+    ],
+    "documents": [
+      "CIPC COR14.3",
+      "Director IDs",
+      "Proof of address",
+      "Tax number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "matric-rewrite-guide",
+    "title": "Second Chance Matric Programme Guide (SA)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.education.gov.za/",
+    "summary": "How to register for the Department of Basic Education Second Chance Matric rewrite programme.",
+    "eligibility": [
+      "South African learners wishing to improve Matric results"
+    ],
+    "documents": [
+      "SA ID",
+      "Previous statement of results",
+      "Registration form"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "motsepe-foundation-bursary",
+    "title": "Motsepe Foundation Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://motsepefoundation.org/",
+    "summary": "Bursary support for South African students pursuing undergraduate degrees in scarce skills.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic record",
+      "Proven financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of household income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cyril-ramaphosa-ed-trust",
+    "title": "Cyril Ramaphosa Education Trust (CRET) Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cyrilramaphosafoundation.org/",
+    "summary": "Tuition, accommodation, and mentorship support for disadvantaged South African university students.",
+    "eligibility": [
+      "SA citizen",
+      "Financially needy",
+      "Accepted at accredited SA institution"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of income",
+      "Motivation letter"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "rupert-education-foundation",
+    "title": "Rupert Education Foundation Bursary",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://rupertfoundations.org.za/",
+    "summary": "Bursaries for tertiary study across commerce, agriculture, science, and engineering.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic performance",
+      "Financial need"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "canon-collins-scholarship",
+    "title": "Canon Collins Postgraduate Scholarship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://canoncollins.org/",
+    "summary": "Postgraduate funding for Southern African students in law, justice, education, and humanities.",
+    "eligibility": [
+      "SA citizen or qualifying Southern African resident",
+      "Honours/Master's/PhD applicant"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcripts",
+      "Research proposal",
+      "Reference letters"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saica-thuthuka-bursary",
+    "title": "SAICA Thuthuka Bursary Fund",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.thuthukabursaryfund.co.za/",
+    "summary": "Full-cost bursary and academic support for African and Coloured students pursuing CA(SA).",
+    "eligibility": [
+      "SA citizen (African/Coloured)",
+      "Financial need",
+      "Strong Grade 12 Maths"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic results",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fas-bursary-sa",
+    "title": "FASSET Bursary Scheme (Accounting & Finance)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.fasset.org.za/",
+    "summary": "Financial assistance for undergraduate students in finance, accounting, and related fields.",
+    "eligibility": [
+      "SA citizen",
+      "Enrolled in relevant degree at public university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "rand-water-bursary",
+    "title": "Rand Water External Bursary Scheme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.randwater.co.za/",
+    "summary": "Engineering, hydrology, environmental science, and IT bursaries for South African students.",
+    "eligibility": [
+      "SA citizen",
+      "Financially needy",
+      "Registered at SA university"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-power-bursary",
+    "title": "City Power External Bursary Programme",
+    "category": "Bursary",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.citypower.co.za/",
+    "summary": "Electrical engineering and energy-sector bursaries for qualifying Gauteng youth.",
+    "eligibility": [
+      "SA citizen residing in Johannesburg/Gauteng",
+      "Strong Maths & Science"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Academic results"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "rand-water-careers",
+    "title": "Rand Water Engineering & Operations Careers",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.randwater.co.za/",
+    "summary": "Water utility engineering, technical, scientific, and corporate vacancies.",
+    "eligibility": [
+      "Check individual job advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Relevant qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "joburg-water-careers",
+    "title": "Johannesburg Water Vacancies & Internships",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.johannesburgwater.co.za/",
+    "summary": "Municipal water and sanitation utility roles across engineering, admin, and maintenance.",
+    "eligibility": [
+      "Check specific job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "city-power-careers",
+    "title": "City Power Johannesburg Vacancies",
+    "category": "Job",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.citypower.co.za/",
+    "summary": "Electrical engineering, technician, and corporate jobs at Johannesburg's power utility.",
+    "eligibility": [
+      "Check individual advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Trade/degree certificate"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saa-careers",
+    "title": "South African Airways (SAA) Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.flysaa.com/",
+    "summary": "Aviation, cabin crew, engineering, IT, and corporate vacancies across South Africa.",
+    "eligibility": [
+      "Check specific post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Relevant aviation/tertiary certificates"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "prasa-careers",
+    "title": "PRASA Rail & Engineering Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.prasa.com/",
+    "summary": "Rail operations, engineering, signalling, security, and corporate roles nationwide.",
+    "eligibility": [
+      "Check individual job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Certified ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sa-postbank-careers",
+    "title": "Postbank South Africa Careers",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.postbank.co.za/",
+    "summary": "Banking, IT, compliance, and branch vacancies across South Africa.",
+    "eligibility": [
+      "Check specific post requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "SA ID",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sasol-grad-learnerships",
+    "title": "Sasol Graduate & Artisan Learnership Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sasol.com/careers",
+    "summary": "Structured graduate internships and artisan learnerships in chemical, mechanical, and electrical fields.",
+    "eligibility": [
+      "SA citizen",
+      "Relevant degree/diploma or N2/Matric with Maths & Science"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcript/certificate",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "anglo-grad-programme",
+    "title": "Anglo American Graduate Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.angloamerican.com/careers",
+    "summary": "Graduate internships across mining engineering, geology, finance, and sustainability.",
+    "eligibility": [
+      "SA citizen",
+      "Completed degree in relevant field"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "exxaro-grad-programme",
+    "title": "Exxaro Professionals-in-Training (PIT) Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.exxaro.com/careers/",
+    "summary": "Work-integrated training for graduates in mining, engineering, IT, and commerce.",
+    "eligibility": [
+      "SA citizen",
+      "Completed tertiary qualification in relevant discipline"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "eskom-grad-in-training",
+    "title": "Eskom Engineer-in-Training & Graduate Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.eskom.co.za/careers/",
+    "summary": "24-month structured graduate training across power generation, transmission, and distribution.",
+    "eligibility": [
+      "SA citizen",
+      "Completed BEng/BSc/BTech in engineering"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-grad-programme",
+    "title": "Transnet Young Professionals-in-Training Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.transnet.net/",
+    "summary": "Graduate internships across logistics, engineering, finance, and supply chain.",
+    "eligibility": [
+      "SA citizen",
+      "Completed relevant degree/diploma"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kpmg-grad-articles",
+    "title": "KPMG South Africa Graduate Articles & Internships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://kpmg.com/za/en/home/careers.html",
+    "summary": "Audit, tax, advisory, and technology graduate programmes across South African offices.",
+    "eligibility": [
+      "SA citizen",
+      "Pursuing or completed CA(SA), IT, or commerce degree"
+    ],
+    "documents": [
+      "Academic transcript",
+      "CV",
+      "Certified ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nyda-bds-vouchers",
+    "title": "NYDA Business Development Support (BDS) Vouchers",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nyda.gov.za/",
+    "summary": "Non-cash vouchers for business plans, CIPC registration, website design, and marketing for youth businesses.",
+    "eligibility": [
+      "SA citizen aged 18–35",
+      "Aspiring or existing youth entrepreneur"
+    ],
+    "documents": [
+      "Certified ID",
+      "Business concept",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sedfa-co-op-grant",
+    "title": "Co-operative Incentive Scheme (CIS / DSBD)",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dsbd.gov.za/",
+    "summary": "Grant support helping registered South African co-operatives acquire equipment and working capital.",
+    "eligibility": [
+      "Registered SA co-operative with minimum 5 members"
+    ],
+    "documents": [
+      "CIPC co-op docs",
+      "Tax clearance",
+      "Business plan",
+      "Bank details"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "idc-agro-processing",
+    "title": "IDC Agro-Processing & Agriculture Fund",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.idc.co.za/",
+    "summary": "Development finance for food processing, agricultural value chains, and rural job creation.",
+    "eligibility": [
+      "Registered SA company",
+      "Bankable agro-processing business plan"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial statements"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "landbank-blended-finance",
+    "title": "Land Bank Blended Finance Scheme",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.landbank.co.za/",
+    "summary": "Grant-and-loan blended finance helping commercialising black farmers expand agricultural operations.",
+    "eligibility": [
+      "SA citizen",
+      "Emerging/commercialising farmer meeting scheme rules"
+    ],
+    "documents": [
+      "Farm profile",
+      "Business plan",
+      "Proof of land access",
+      "ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "sabc-tenders",
+    "title": "SABC Tender & Procurement Notices",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sabc.co.za/",
+    "summary": "Broadcasting, IT, production, facilities, and professional services tenders at SABC.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid documents"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "saps-tenders",
+    "title": "South African Police Service (SAPS) Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saps.gov.za/",
+    "summary": "Official SAPS procurement notices for supplies, IT, fleet, and facilities services.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "SBD forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "dws-tenders",
+    "title": "Department of Water & Sanitation Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dws.gov.za/",
+    "summary": "National water infrastructure, engineering, consulting, and supply tenders.",
+    "eligibility": [
+      "CSD registered",
+      "Meet cidb/technical grading where required"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "beneficial-ownership-guide",
+    "title": "CIPC Beneficial Ownership Filing Guide",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cipc.co.za/",
+    "summary": "How to submit beneficial ownership declarations on CIPC to keep your company compliant.",
+    "eligibility": [
+      "All CIPC-registered South African companies and CCs"
+    ],
+    "documents": [
+      "CIPC registration number",
+      "Director/owner IDs",
+      "Shareholding percentages"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "popia-compliance-guide",
+    "title": "POPIA Basics for Small Businesses in South Africa",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://inforegulator.org.za/",
+    "summary": "Plain-language guide on customer consent, privacy notices, and protecting personal information.",
+    "eligibility": [
+      "South African SMMEs, websites, and nonprofits"
+    ],
+    "documents": [
+      "None required—basic list of customer data you collect"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "linkedin-sa-jobseekers-guide",
+    "title": "LinkedIn Profile Checklist for SA Job Seekers",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "summary": "Quick tips to align your headline, skills, and experience with South African recruiters on LinkedIn.",
+    "eligibility": [
+      "All South African students, graduates, and professionals"
+    ],
+    "documents": [
+      "Updated CV",
+      "Clear headshot",
+      "Current job/study dates"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "mandela-rhodes-scholarship",
+    "title": "Mandela Rhodes Scholarship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.mandelarhodes.org/",
+    "summary": "Postgraduate scholarship funding Honours or Master's study at South African universities with leadership development.",
+    "eligibility": [
+      "African citizen under 30",
+      "Strong academic record (70%+)",
+      "Leadership potential"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcripts",
+      "Personal essays",
+      "Reference letters"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "chevening-sa-scholarship",
+    "title": "Chevening Scholarship (South Africa to UK)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.chevening.org/south-africa/",
+    "summary": "Fully funded UK Master's scholarship open to South African graduates with work experience and leadership potential.",
+    "eligibility": [
+      "SA citizen",
+      "Undergraduate degree",
+      "Minimum 2 years work experience"
+    ],
+    "documents": [
+      "SA passport/ID",
+      "Degree transcripts",
+      "Reference letters",
+      "Motivation essays"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fulbright-sa-scholarship",
+    "title": "Fulbright Foreign Student Program (SA)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://za.usembassy.gov/",
+    "summary": "Postgraduate scholarship enabling South African graduates to pursue Master's or PhD degrees in the United States.",
+    "eligibility": [
+      "SA citizen",
+      "Strong academic record",
+      "Leadership and community impact"
+    ],
+    "documents": [
+      "Academic transcripts",
+      "Research/study objectives",
+      "Reference letters",
+      "ID/passport"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "commonwealth-sa-scholarship",
+    "title": "Commonwealth Scholarship & Fellowship (SA)",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://cscuk.fcdo.gov.uk/",
+    "summary": "Postgraduate scholarships funded by the UK government for talented South African students.",
+    "eligibility": [
+      "SA citizen",
+      "Honours degree or equivalent",
+      "Financial need"
+    ],
+    "documents": [
+      "Academic transcripts",
+      "Research proposal",
+      "Reference letters",
+      "ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "daad-nrf-sa-bursary",
+    "title": "DAAD-NRF In-Country Postgraduate Scholarship",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nrf.ac.za/",
+    "summary": "Joint German-South African Master's and Doctoral funding for full-time study at SA universities.",
+    "eligibility": [
+      "SA citizen or permanent resident",
+      "Strong academic performance"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic transcripts",
+      "Research proposal"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "kzn-health-bursary",
+    "title": "KwaZulu-Natal Department of Health Bursary",
+    "category": "Bursary",
+    "province": "KwaZulu-Natal",
+    "deadline": "",
+    "source_url": "https://www.kznhealth.gov.za/",
+    "summary": "Provincial bursary funding medical, nursing, pharmacy, and allied health students committed to serving in KZN.",
+    "eligibility": [
+      "SA citizen residing in KZN",
+      "Accepted into approved health science programme"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of KZN residence",
+      "Acceptance letter",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "western-cape-health-bursary",
+    "title": "Western Cape Health & Wellness Bursary",
+    "category": "Bursary",
+    "province": "Western Cape",
+    "deadline": "",
+    "source_url": "https://www.westerncape.gov.za/",
+    "summary": "Bursaries supporting Western Cape students studying nursing, medicine, and emergency medical care.",
+    "eligibility": [
+      "SA citizen residing in Western Cape",
+      "Accepted at accredited institution"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of residence",
+      "Academic transcript",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "gauteng-health-bursary",
+    "title": "Gauteng Department of Health Bursary",
+    "category": "Bursary",
+    "province": "Gauteng",
+    "deadline": "",
+    "source_url": "https://www.gauteng.gov.za/",
+    "summary": "Provincial bursary scheme for Gauteng students pursuing medicine, nursing, and scarce health professions.",
+    "eligibility": [
+      "SA citizen residing in Gauteng",
+      "Financially needy and academically deserving"
+    ],
+    "documents": [
+      "Certified ID",
+      "Proof of Gauteng residence",
+      "Acceptance letter",
+      "Proof of income"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "linkedin-sa-jobs",
+    "title": "LinkedIn Jobs South Africa",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.linkedin.com/jobs/",
+    "summary": "Major South African recruitment hub for corporate, tech, finance, engineering, and remote jobs.",
+    "eligibility": [
+      "Varies by employer and role"
+    ],
+    "documents": [
+      "Updated CV",
+      "LinkedIn profile",
+      "Cover note"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "pnet-sa-jobs",
+    "title": "Pnet South Africa Job Portal",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.pnet.co.za/",
+    "summary": "Leading South African job board listing vacancies across IT, engineering, retail, finance, and government.",
+    "eligibility": [
+      "Varies by job advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications",
+      "SA ID on request"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "careerjunction-sa-jobs",
+    "title": "CareerJunction South Africa Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.careerjunction.co.za/",
+    "summary": "Established South African online job portal covering entry-level to executive positions.",
+    "eligibility": [
+      "Check individual job advert requirements"
+    ],
+    "documents": [
+      "Updated CV",
+      "Qualifications"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "careers24-sa-jobs",
+    "title": "Careers24 South Africa Job Board",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.careers24.com/",
+    "summary": "National job board connecting South African job seekers with employers and recruitment agencies.",
+    "eligibility": [
+      "Check specific vacancy advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Relevant certificates"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "indeed-sa-jobs",
+    "title": "Indeed South Africa Job Search",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://za.indeed.com/",
+    "summary": "Job aggregator indexing South African corporate, retail, remote, and entry-level vacancies.",
+    "eligibility": [
+      "Check individual employer advert"
+    ],
+    "documents": [
+      "Updated CV",
+      "Cover letter where requested"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "govpage-sa-vacancies",
+    "title": "Govpage South Africa Government Vacancies",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.govpage.co.za/",
+    "summary": "Public-sector vacancy aggregator linking to DPSA circulars, municipalities, and learnerships.",
+    "eligibility": [
+      "Check official linked department circular"
+    ],
+    "documents": [
+      "Z83 form",
+      "Updated CV",
+      "Certified qualifications on request"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "alx-africa-tech",
+    "title": "ALX Africa Tech & Data Programmes (SA)",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.alxafrica.com/",
+    "summary": "Sponsored online tech, software engineering, and data analytics training programmes open to South African youth.",
+    "eligibility": [
+      "South African youth aged 18–34",
+      "Reliable internet access"
+    ],
+    "documents": [
+      "Basic ID",
+      "Online application assessment"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "wethinkcode-sa",
+    "title": "WeThinkCode_ Software Engineering Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.wethinkcode.co.za/",
+    "summary": "Tuition-free 2-year peer-to-peer software engineering academy in Johannesburg, Cape Town, and Durban.",
+    "eligibility": [
+      "SA citizen aged 17–35",
+      "No prior coding degree required"
+    ],
+    "documents": [
+      "Online aptitude test",
+      "SA ID",
+      "Bootcamp selection"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "capa-citi-learnerships",
+    "title": "CAPACITI Digital & Tech Career Accelerators",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.capaciti.org.za/",
+    "summary": "Stipend-supported digital skills, cloud, and software development programmes for SA youth.",
+    "eligibility": [
+      "SA citizen aged 18–34",
+      "Unemployed",
+      "Grade 12 or tertiary qualification"
+    ],
+    "documents": [
+      "Certified ID",
+      "Academic record",
+      "CV"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "harambee-youth-accelerator",
+    "title": "Harambee Youth Employment Accelerator",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.harambee.co.za/",
+    "summary": "Free platform matching unemployed South African youth to entry-level jobs, learnerships, and work readiness.",
+    "eligibility": [
+      "SA citizen aged 18–34",
+      "Currently unemployed"
+    ],
+    "documents": [
+      "SA ID number",
+      "Mobile phone number"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "digify-africa-skills",
+    "title": "Digify Africa Digital Marketing Programmes",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.digifyafrica.com/",
+    "summary": "Free digital marketing, social media, and e-commerce training programmes for South African youth.",
+    "eligibility": [
+      "SA citizen aged 18–35",
+      "Interest in digital careers"
+    ],
+    "documents": [
+      "Basic CV",
+      "Online application",
+      "SA ID"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "coursera-dst-sa",
+    "title": "NEMISA Digital Skills Courses (Free SA)",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nemisa.co.za/",
+    "summary": "Free national digital literacy and ICT skills programmes offered through NEMISA and partners.",
+    "eligibility": [
+      "SA citizen",
+      "Interest in digital skills"
+    ],
+    "documents": [
+      "SA ID",
+      "Online registration"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "fnb-business-funding",
+    "title": "FNB Business Funding & Vumela Enterprise Fund",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.fnb.co.za/business-banking/",
+    "summary": "Commercial loans, startup finance, and enterprise development funding through FNB and Vumela.",
+    "eligibility": [
+      "Registered SA business",
+      "Clear cashflow/business case"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "6 months bank statements",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "absa-enterprise-dev",
+    "title": "Absa Enterprise & Supplier Development Funding",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.absa.africa/business/",
+    "summary": "Tailored finance, working capital, and mentorship for South African SMMEs and suppliers.",
+    "eligibility": [
+      "Registered SA business meeting ESD criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Financial statements",
+      "Business plan",
+      "Tax clearance"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "nedbank-small-biz-funding",
+    "title": "Nedbank Small Business Finance & Support",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.nedbank.co.za/",
+    "summary": "Business loans, asset finance, and growth support for established South African SMEs.",
+    "eligibility": [
+      "Registered SA business with trading history"
+    ],
+    "documents": [
+      "CIPC docs",
+      "6–12 months bank statements",
+      "Financials",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "standardbank-biz-funding",
+    "title": "Standard Bank Business Lending & ESD",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.standardbank.co.za/",
+    "summary": "Enterprise development finance, working capital, and franchising support across South Africa.",
+    "eligibility": [
+      "Registered SA company meeting credit criteria"
+    ],
+    "documents": [
+      "CIPC docs",
+      "Business plan",
+      "Financial statements",
+      "Director IDs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-rfq-portal",
+    "title": "Transnet eTender & Supplier Registration",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://transnetetenders.azurewebsites.net/",
+    "summary": "Official Transnet electronic tender submission portal for rail, port, and logistics contracts.",
+    "eligibility": [
+      "CSD registered",
+      "Compliant vendor registered on portal"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Electronic bid submission"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "denel-tenders",
+    "title": "Denel Tender & Procurement Notices",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.denel.co.za/",
+    "summary": "Defence, engineering, IT, and corporate supplier tenders advertised by Denel.",
+    "eligibility": [
+      "CSD registered",
+      "Meet tender-specific BBBEE & technical criteria"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed bid forms"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "armscor-tenders",
+    "title": "Armscor Defence Procurement & Tenders",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.armscor.co.za/",
+    "summary": "Official defence acquisition, maintenance, IT, and facilities tender portal.",
+    "eligibility": [
+      "CSD registered",
+      "Tax compliant supplier"
+    ],
+    "documents": [
+      "CSD report",
+      "Tax clearance PIN",
+      "Completed tender docs"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "scam-awareness-sa-guide",
+    "title": "How to Spot Fake Job & Bursary Scams in SA",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.saopportunity.co.za/about.html",
+    "summary": "Practical safety checklist for verifying job adverts, spotting upfront-fee scams, and checking official URLs.",
+    "eligibility": [
+      "All South African students, job seekers, and entrepreneurs"
+    ],
+    "documents": [
+      "None required—always cross-check the official organisation domain"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "cipc-name-reservation-guide",
+    "title": "How to Choose & Reserve a Company Name (CIPC)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.cipc.co.za/",
+    "summary": "Step-by-step guide to checking name availability and reserving a (Pty) Ltd name on CIPC BizPortal.",
+    "eligibility": [
+      "Aspiring South African business owners"
+    ],
+    "documents": [
+      "SA ID",
+      "4 proposed company names",
+      "CIPC fee payment"
+    ],
+    "status": "Pending Verification"
+  },
+  {
+    "id": "tvet-college-application-guide",
+    "title": "How to Apply to Public TVET Colleges in SA",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dhet.gov.za/",
+    "summary": "Overview of NCV and Report 191 programmes, entry requirements, and NSFAS funding at public TVET colleges.",
+    "eligibility": [
+      "South African learners with Grade 9–12 depending on course"
+    ],
+    "documents": [
+      "Certified ID",
+      "Latest school report",
+      "Proof of residence"
+    ],
+    "status": "Pending Verification"
   }
 ]
-
