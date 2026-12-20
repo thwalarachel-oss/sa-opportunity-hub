@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SA Opportunity Hub — Discover Opportunities. Build Your Future.</title>
-  <meta name="description" content="Your trusted South African hub for verified bursaries, jobs, learnerships, funding, tenders and practical career guidance." />
+  <title>SA Opportunity Hub — Your Next Opportunity Starts Here.</title>
+  <meta name="description" content="Real Opportunities. Practical Guidance. A Better Future. Your trusted South African hub for verified bursaries, jobs, learnerships, business funding, tenders and practical career guidance." />
   <link rel="canonical" href="https://www.saopportunity.co.za/" />
   <meta name="theme-color" content="#040814" />
   <link rel="icon" type="image/png" href="logo.png" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="SA Opportunity Hub — Discover Opportunities. Build Your Future." />
+  <meta property="og:title" content="SA Opportunity Hub — Your Next Opportunity Starts Here." />
   <meta property="og:description" content="Verified South African bursaries, jobs, learnerships, business funding, tenders and practical guides." />
   <meta property="og:url" content="https://www.saopportunity.co.za/" />
   <meta property="og:image" content="https://www.saopportunity.co.za/logo.png" />
@@ -392,6 +392,7 @@
       border: 1px solid var(--border);
       font-size: 12.5px;
       color: #334155;
+      line-height: 1.5;
     }
     .status-banner {
       display: none;
@@ -656,7 +657,8 @@
           <option value="">Open &amp; Upcoming</option>
           <option value="Verified">Verified</option>
           <option value="Closing Soon">Closing Soon</option>
-          <option value="Pending Verification">Pending Verification</option>
+          <option value="Upcoming">Upcoming</option>
+          <option value="Under Verification">Under Verification</option>
           <option value="Closed">Archived (Closed)</option>
         </select>
         <select id="filter-sort">
@@ -787,7 +789,8 @@
       <div class="modal-trust-box" id="m-trust"></div>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:14px; border-top:1px solid var(--border);">
         <a class="btn btn-gold" id="m-link" target="_blank" rel="noopener noreferrer">Apply on Official Website →</a>
-        <button class="btn btn-outline" id="m-save">Save</button>
+        <button class="btn btn-outline" id="m-save" type="button">Save</button>
+        <button class="btn btn-outline" id="m-share" type="button">Share</button>
         <a class="btn btn-outline" href="contact.html">Report Incorrect Info</a>
       </div>
     </div>
@@ -819,6 +822,15 @@
 
     let opportunities = [];
     let savedIds = JSON.parse(localStorage.getItem('saoh_saved') || '[]');
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
 
     const navLinks = document.getElementById('nav-links');
     document.getElementById('mobile-toggle').onclick = () => navLinks.classList.toggle('open');
@@ -856,8 +868,18 @@
       return false;
     }
 
+    function isUpcomingOpportunity(o) {
+      if (String(o.status || '').toLowerCase() === 'upcoming') return true;
+      if (o.opening_date) {
+        const openDate = new Date(o.opening_date);
+        if (!Number.isNaN(openDate.getTime()) && openDate > new Date()) return true;
+      }
+      return false;
+    }
+
     function getStatusInfo(o) {
       if (isClosedOpportunity(o)) return { label: 'Closed', cls: 'badge-red' };
+      if (isUpcomingOpportunity(o)) return { label: 'Upcoming', cls: 'badge-slate' };
       if (o.deadline) {
         const deadlineDate = new Date(o.deadline);
         if (!Number.isNaN(deadlineDate.getTime())) {
@@ -869,27 +891,31 @@
       if (o.verified === true || vStatus === 'verified') {
         return { label: 'Verified', cls: 'badge-mint' };
       }
-      return { label: 'Pending Verification', cls: 'badge-slate' };
+      if (vStatus === 'under verification') {
+        return { label: 'Under Verification', cls: 'badge-slate' };
+      }
+      return { label: 'Open', cls: 'badge-mint' };
     }
 
     function cardHTML(o) {
       const st = getStatusInfo(o);
       const isSaved = savedIds.includes(o.id);
+      const safeId = escapeHtml(o.id);
       return `
         <article class="opp-card">
           <div class="badges">
-            <span class="badge badge-navy">${o.category || 'Opportunity'}</span>
+            <span class="badge badge-navy">${escapeHtml(o.category || 'Opportunity')}</span>
             <span class="badge ${st.cls}">${st.label}</span>
           </div>
-          <h3>${o.title}</h3>
-          ${o.organisation ? `<div class="opp-org">${o.organisation}</div>` : ''}
+          <h3>${escapeHtml(o.title)}</h3>
+          ${o.organisation ? `<div class="opp-org">${escapeHtml(o.organisation)}</div>` : ''}
           <div class="opp-meta">
-            ${o.province || 'National'} · ${o.deadline ? 'Closes: ' + o.deadline : 'Ongoing / Check official site'}
+            ${escapeHtml(o.province || 'National')} · ${o.deadline ? 'Closes: ' + escapeHtml(o.deadline) : 'Ongoing / Check official site'}
           </div>
-          <p class="opp-summary">${o.summary || ''}</p>
+          <p class="opp-summary">${escapeHtml(o.summary || '')}</p>
           <div class="opp-actions">
-            <button class="btn btn-navy btn-sm" onclick="openModal('${o.id}')">View Details</button>
-            <button class="btn btn-outline btn-sm" onclick="toggleSave('${o.id}')">${isSaved ? 'Saved' : 'Save'}</button>
+            <button class="btn btn-navy btn-sm" onclick="openModal('${safeId}')">View Details</button>
+            <button class="btn btn-outline btn-sm" onclick="toggleSave('${safeId}')">${isSaved ? 'Saved' : 'Save'}</button>
           </div>
         </article>`;
     }
@@ -897,10 +923,10 @@
     function guideHTML(g) {
       return `
         <article class="guide-card">
-          <span class="badge badge-slate" style="align-self:flex-start;">${g.category}</span>
-          <h3>${g.title}</h3>
-          <p>${g.summary}</p>
-          <a href="${g.url}">Read guide →</a>
+          <span class="badge badge-slate" style="align-self:flex-start;">${escapeHtml(g.category)}</span>
+          <h3>${escapeHtml(g.title)}</h3>
+          <p>${escapeHtml(g.summary)}</p>
+          <a href="${escapeHtml(g.url)}">Read guide →</a>
         </article>`;
     }
 
@@ -957,8 +983,8 @@
         return `
           <div class="cat-card" onclick="${action}">
             <div class="cat-icon">${c.icon}</div>
-            <h3>${c.label}</h3>
-            <p>${c.desc}</p>
+            <h3>${escapeHtml(c.label)}</h3>
+            <p>${escapeHtml(c.desc)}</p>
             <span class="cat-meta">${countText}</span>
           </div>`;
       }).join('');
@@ -1045,18 +1071,39 @@
       const st = getStatusInfo(o);
       const isVerified = o.verified === true || String(o.verification_status || '').toLowerCase() === 'verified';
       const verifiedLabel = isVerified ? 'VERIFIED' : 'PENDING VERIFICATION';
-      const lastChecked = o.last_verified ? ` · Last verified: ${o.last_verified}` : '';
+      const lastChecked = o.last_verified ? ` · Last verified: ${escapeHtml(o.last_verified)}` : '';
 
-      document.getElementById('m-badges').innerHTML = `<span class="badge badge-navy">${o.category || 'Opportunity'}</span><span class="badge ${st.cls}">${st.label}</span>`;
-      document.getElementById('m-title').textContent = o.title;
+      document.getElementById('m-badges').innerHTML = `<span class="badge badge-navy">${escapeHtml(o.category || 'Opportunity')}</span><span class="badge ${st.cls}">${st.label}</span>`;
+      document.getElementById('m-title').textContent = o.title || '';
       document.getElementById('m-org').textContent = o.organisation || '';
-      document.getElementById('m-meta').textContent = `${o.province || 'National'} · ${o.deadline ? 'Closes: ' + o.deadline : 'Ongoing'}${lastChecked}`;
+      document.getElementById('m-meta').textContent = `${o.province || 'National'} · ${o.deadline ? 'Closes: ' + o.deadline : 'Ongoing'}${o.last_verified ? ' · Last verified: ' + o.last_verified : ''}`;
       document.getElementById('m-summary').textContent = o.summary || '';
-      document.getElementById('m-elig').innerHTML = (o.eligibility || ['Confirm directly on official website']).map(i => `<li>${i}</li>`).join('');
-      document.getElementById('m-docs').innerHTML = (o.documents || ['Confirm directly on official website']).map(i => `<li>${i}</li>`).join('');
+      document.getElementById('m-elig').innerHTML = (Array.isArray(o.eligibility) && o.eligibility.length ? o.eligibility : ['Confirm directly on official website']).map(i => `<li>${escapeHtml(i)}</li>`).join('');
+      document.getElementById('m-docs').innerHTML = (Array.isArray(o.documents) && o.documents.length ? o.documents : ['Confirm directly on official website']).map(i => `<li>${escapeHtml(i)}</li>`).join('');
       document.getElementById('m-trust').innerHTML = `<strong>${verifiedLabel}</strong>${lastChecked}<br><span>Scam prevention: SA Opportunity Hub never charges application fees. Always confirm requirements on the official source link.</span>`;
       document.getElementById('m-link').href = o.source_url || '#';
       document.getElementById('m-save').onclick = () => toggleSave(o.id);
+
+      try {
+        const recent = JSON.parse(localStorage.getItem('saoh_recent') || '[]').filter(x => x !== o.id);
+        recent.unshift(o.id);
+        localStorage.setItem('saoh_recent', JSON.stringify(recent.slice(0, 8)));
+      } catch (_) {}
+
+      const shareBtn = document.getElementById('m-share');
+      if (shareBtn) {
+        shareBtn.onclick = async () => {
+          const shareUrl = `${location.origin}${location.pathname}?q=${encodeURIComponent(o.title || '')}`;
+          if (navigator.share) {
+            navigator.share({ title: o.title, text: `Check this opportunity on SA Opportunity Hub: ${o.title}`, url: shareUrl });
+          } else if (navigator.clipboard) {
+            await navigator.clipboard.writeText(shareUrl);
+            shareBtn.textContent = 'Link Copied';
+            setTimeout(() => { shareBtn.textContent = 'Share'; }, 2000);
+          }
+        };
+      }
+
       document.getElementById('opp-modal').classList.add('open');
     }
 
