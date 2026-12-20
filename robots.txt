@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
 
+# Keep local/admin previews and query-filtered duplicates out of search indexes
+Disallow: /admin
+Disallow: /*?q=
+Disallow: /*?cat=
+Disallow: /*?prov=
+Disallow: /*?sort=
+
 Sitemap: https://www.saopportunity.co.za/sitemap.xml
