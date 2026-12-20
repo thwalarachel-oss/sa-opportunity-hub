@@ -563,7 +563,7 @@
             <h2>Latest Verified Opportunities</h2>
             <p>Checked against official sources before publication.</p>
           </div>
-          <button class="btn btn-navy btn-sm" onclick="switchView('explore')">View All →</button>
+          <button class="btn btn-navy btn-sm" onclick="switchView('explore')">View All &rarr;</button>
         </div>
         <div class="cards-grid" id="latest-verified-grid"></div>
 
@@ -586,7 +586,7 @@
           <h2>Popular Application Guides</h2>
           <p>Practical South African guides for education, employment and business compliance.</p>
         </div>
-        <button class="btn btn-outline btn-sm" onclick="switchView('guides')">All Guides →</button>
+        <button class="btn btn-outline btn-sm" onclick="switchView('guides')">All Guides &rarr;</button>
       </div>
       <div class="cards-grid" id="home-guides-grid"></div>
 
@@ -764,7 +764,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 SA Opportunity Hub · www.saopportunity.co.za</span>
+      <span>&copy; 2026 SA Opportunity Hub &middot; www.saopportunity.co.za</span>
       <span>Always verify application details on the official organisation's website.</span>
     </div>
   </footer>
@@ -779,7 +779,7 @@
           <p id="m-org" style="font-size:13.5px; font-weight:600; color:var(--deep-navy);"></p>
           <p id="m-meta" style="font-size:12.5px; color:var(--muted); margin-top:2px;"></p>
         </div>
-        <button class="close-btn" id="m-close" aria-label="Close modal">×</button>
+        <button class="close-btn" id="m-close" aria-label="Close modal">&times;</button>
       </div>
       <p id="m-summary" style="font-size:14.5px; color:#334155; margin-bottom:14px;"></p>
       <h4 style="font-size:13px; text-transform:uppercase; letter-spacing:0.4px; color:var(--deep-navy);">Eligibility Criteria</h4>
@@ -788,7 +788,7 @@
       <ul id="m-docs"></ul>
       <div class="modal-trust-box" id="m-trust"></div>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:14px; border-top:1px solid var(--border);">
-        <a class="btn btn-gold" id="m-link" target="_blank" rel="noopener noreferrer">Apply on Official Website →</a>
+        <a class="btn btn-gold" id="m-link" target="_blank" rel="noopener noreferrer">Apply on Official Website &rarr;</a>
         <button class="btn btn-outline" id="m-save" type="button">Save</button>
         <button class="btn btn-outline" id="m-share" type="button">Share</button>
         <a class="btn btn-outline" href="contact.html">Report Incorrect Info</a>
@@ -817,6 +817,7 @@
       { key: 'Learnership', icon: '🛠️', label: 'Learnerships & Internships', desc: 'Workplace training, skills development and graduate programmes.' },
       { key: 'Funding', icon: '💰', label: 'Business Funding & Grants', desc: 'Grants, SME finance and enterprise development support.' },
       { key: 'Tender', icon: '📄', label: 'Government & Private Tenders', desc: 'Procurement opportunities and supplier calls.' },
+      { key: 'Business Opportunity', icon: '🏢', label: 'Business Opportunities', desc: 'Entrepreneurship, franchises, market leads and enterprise programmes.' },
       { key: 'Guide', icon: '📘', label: 'Career & Business Guides', desc: 'Practical step-by-step NSFAS, CIPC, CV and application help.' }
     ];
 
@@ -910,12 +911,12 @@
           <h3>${escapeHtml(o.title)}</h3>
           ${o.organisation ? `<div class="opp-org">${escapeHtml(o.organisation)}</div>` : ''}
           <div class="opp-meta">
-            ${escapeHtml(o.province || 'National')} · ${o.deadline ? 'Closes: ' + escapeHtml(o.deadline) : 'Ongoing / Check official site'}
+            ${escapeHtml(o.province || 'National')} &middot; ${o.deadline ? 'Closes: ' + escapeHtml(o.deadline) : 'Ongoing / Check official site'}
           </div>
           <p class="opp-summary">${escapeHtml(o.summary || '')}</p>
           <div class="opp-actions">
-            <button class="btn btn-navy btn-sm" onclick="openModal('${safeId}')">View Details</button>
-            <button class="btn btn-outline btn-sm" onclick="toggleSave('${safeId}')">${isSaved ? 'Saved' : 'Save'}</button>
+            <button class="btn btn-navy btn-sm" type="button" data-action="view" data-id="${safeId}">View Details</button>
+            <button class="btn btn-outline btn-sm" type="button" data-action="save" data-id="${safeId}">${isSaved ? 'Saved' : 'Save'}</button>
           </div>
         </article>`;
     }
@@ -926,7 +927,7 @@
           <span class="badge badge-slate" style="align-self:flex-start;">${escapeHtml(g.category)}</span>
           <h3>${escapeHtml(g.title)}</h3>
           <p>${escapeHtml(g.summary)}</p>
-          <a href="${escapeHtml(g.url)}">Read guide →</a>
+          <a href="${escapeHtml(g.url)}">Read guide &rarr;</a>
         </article>`;
     }
 
@@ -978,7 +979,7 @@
         const count = c.key === 'Guide'
           ? GUIDES.length
           : activeOpps.filter(o => o.category === c.key).length;
-        const countText = count > 0 ? `${count} active listing${count === 1 ? '' : 's'}` : 'Explore category →';
+        const countText = count > 0 ? `${count} active listing${count === 1 ? '' : 's'}` : 'Explore category &rarr;';
         const action = c.key === 'Guide' ? "switchView('guides')" : `switchView('explore','${c.key}')`;
         return `
           <div class="cat-card" onclick="${action}">
@@ -1066,12 +1067,12 @@
     }
 
     function openModal(id) {
-      const o = opportunities.find(x => x.id === id);
+      const o = opportunities.find(x => String(x.id) === String(id));
       if (!o) return;
       const st = getStatusInfo(o);
       const isVerified = o.verified === true || String(o.verification_status || '').toLowerCase() === 'verified';
       const verifiedLabel = isVerified ? 'VERIFIED' : 'PENDING VERIFICATION';
-      const lastChecked = o.last_verified ? ` · Last verified: ${escapeHtml(o.last_verified)}` : '';
+      const lastChecked = o.last_verified ? ` &middot; Last verified: ${escapeHtml(o.last_verified)}` : '';
 
       document.getElementById('m-badges').innerHTML = `<span class="badge badge-navy">${escapeHtml(o.category || 'Opportunity')}</span><span class="badge ${st.cls}">${st.label}</span>`;
       document.getElementById('m-title').textContent = o.title || '';
@@ -1106,6 +1107,14 @@
 
       document.getElementById('opp-modal').classList.add('open');
     }
+
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('[data-action][data-id]');
+      if (!btn) return;
+      const id = btn.dataset.id;
+      if (btn.dataset.action === 'view') openModal(id);
+      if (btn.dataset.action === 'save') toggleSave(id);
+    });
 
     document.getElementById('m-close').onclick = () => document.getElementById('opp-modal').classList.remove('open');
     document.getElementById('opp-modal').onclick = e => { if (e.target.id === 'opp-modal') e.target.classList.remove('open'); };
@@ -1232,6 +1241,13 @@
       draw();
       window.addEventListener('resize', () => { resize(); createDots(); });
     })();
+
+    // Support ?q= search URLs (from JSON-LD SearchAction and Share links)
+    const initialQuery = new URLSearchParams(window.location.search).get('q');
+    if (initialQuery) {
+      document.getElementById('filter-q').value = initialQuery;
+      switchView('explore');
+    }
 
     loadOpportunities();
   </script>
