@@ -1038,6 +1038,52 @@
         btn.disabled = false; btn.textContent = 'Submit Enquiry';
       }
     };
+const OPPORTUNITIES_FEED_URL = 'https://script.google.com/macros/s/AKfycbx3CE3hQ5JfixmyR8Mci71muKwR6Vi8ItQ3lt4YHVdv-GvldaQK_3MnRmVSK_LzvRmI/exec';
+const CACHE_KEY = 'saoh_opp_cache_v1';
+const CACHE_TTL_MS = 15 * 60 * 1000;
+
+window.loadOpportunities = async function () {
+  const now = Date.now();
+
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null');
+    if (cached && Array.isArray(cached.data) && (now - cached.ts) < CACHE_TTL_MS) {
+      opportunities = cached.data;
+      renderAllViews();
+    }
+  } catch (_) {}
+
+  try {
+    const res = await fetch(`${OPPORTUNITIES_FEED_URL}?t=${now}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error('Feed HTTP ' + res.status);
+    const data = await res.json();
+    if (!Array.isArray(data)) throw new Error('Invalid feed payload');
+
+    opportunities = data;
+    sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: now, data }));
+  } catch (_) {
+    try {
+      const localRes = await fetch('./data/opportunities.json', { cache: 'no-store' });
+      const localData = await localRes.json();
+      opportunities = Array.isArray(localData) ? localData : [];
+    } catch {
+      opportunities = [];
+    }
+  }
+
+  renderAllViews();
+};
+
+function renderAllViews() {
+  renderCategories();
+  renderHome();
+  renderExplore();
+  renderGuides();
+  renderSaved();
+  const savedEl = document.getElementById('saved-count');
+  if (savedEl) savedEl.textContent = savedIds.length;
+}
+
 
     loadOpportunities();
   </script>
