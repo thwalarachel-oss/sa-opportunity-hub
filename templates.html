@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Downloadable Document &amp; Template Centre | SA Opportunity Hub</title>
+  <meta name="description" content="Free South African templates for CVs, cover letters, motivation letters, business plans, funding proposals, supplier quotations, invoices, and application trackers." />
+  <link rel="canonical" href="https://www.saopportunity.co.za/templates.html" />
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #164e87;
+      --gold: #d4a017;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #526071;
+      --border: #dce5f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 20px;
+    }
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--gold); }
+    nav a {
+      color: #dbe7f5;
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 0.92rem;
+    }
+    nav a:hover { color: #fff; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    .hero p { margin: 0 auto; max-width: 760px; color: #e2ecf8; }
+    main {
+      max-width: 1140px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .notice {
+      background: #fff8e6;
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #e8f0fe;
+      color: #1967d2;
+      margin-bottom: 8px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 1.05rem; color: var(--navy); }
+    .card p { margin: 0 0 14px; font-size: 0.9rem; color: var(--muted); }
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: none;
+      background: var(--navy);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover { background: var(--blue); }
+    .btn-light {
+      background: #eef4fb;
+      color: var(--navy);
+    }
+    .btn-light:hover { background: #dce8f6; }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 31, 58, 0.65);
+      z-index: 1000;
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-head {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .modal-head h3 { margin: 0; font-size: 1.05rem; }
+    .close-btn {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.4rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-body {
+      padding: 18px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88rem;
+      background: #f8fafc;
+      color: #0f172a;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-foot {
+      padding: 12px 18px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: #fff;
+    }
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.88rem;
+    }
+    footer a { color: #f8fafc; margin: 0 8px; text-decoration: none; }
+    @media print {
+      header, .hero, .notice, .filter-bar, .grid, footer, .modal-head, .modal-foot { display: none !important; }
+      .modal-backdrop { position: static; background: none; display: block !important; padding: 0; }
+      .modal { max-height: none; max-width: none; border-radius: 0; }
+      .modal-body { border: none; background: #fff; font-size: 11pt; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">SA Opportunity <span>Hub</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="checklists.html">Checklists</a>
+        <a href="funding-directory.html">Funding Directory</a>
+        <a href="templates.html">Templates</a>
+        <a href="cv-guide.html">CV Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Document &amp; Template Centre</h1>
+    <p>Discover Opportunities. Build Your Future. Preview, copy, or print original, ready-to-edit South African templates marked clearly as examples.</p>
+  </section>
+
+  <main>
+    <div class="notice">
+      <strong>Example Templates Notice:</strong> All documents below are original sample templates for educational and preparation use. Always replace placeholder details in <code>[brackets]</code> with your real information. We never provide fake official certificates or government documents.
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-cat="all">All Templates</button>
+      <button class="filter-btn" data-cat="career">Career &amp; Study</button>
+      <button class="filter-btn" data-cat="business">Business &amp; Funding</button>
+      <button class="filter-btn" data-cat="tender">Tenders &amp; CSD</button>
+      <button class="filter-btn" data-cat="tracker">Trackers</button>
+    </div>
+
+    <div class="grid" id="template-grid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modal-title">Template Preview</h3>
+        <button class="close-btn" id="modal-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot">
+        <button class="btn btn-light" id="copy-btn">Copy Text</button>
+        <button class="btn" id="print-btn">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 SA Opportunity Hub — Discover Opportunities. Build Your Future.</p>
+    <p>
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+  </footer>
+
+  <script>
+    const TEMPLATES = [
+      {
+        id: "pro-cv",
+        cat: "career",
+        tag: "Career & Study",
+        title: "1. Professional CV Template",
+        desc: "Clean, ATS-friendly layout for experienced South African job seekers.",
+        content: `[SAMPLE TEMPLATE — REPLACE ALL BRACKETS]
+
+[FULL NAME]
+[City, Province, South Africa] | [Phone Number] | [Email Address] | [LinkedIn URL]
+
+PROFESSIONAL SUMMARY
+Results-driven [Job Title] with [X] years of experience in [Industry/Field]. Proven ability to [key achievement].
+
+CORE SKILLS
+- [Skill 1]  |  [Skill 2]  |  [Skill 3]
+- [Skill 4]  |  [Skill 5]  |  [Skill 6]
+
+WORK EXPERIENCE
+[Job Title] — [Company Name], [Location]
+[Month Year] – [Present / Month Year]
+- [Action verb + measurable result]
+- [Action verb + measurable result]
+
+EDUCATION
+[Qualification Name] — [Institution Name] ([Year])
+[Matric / National Senior Certificate] — [School Name] ([Year])
+
+REFERENCES
+Available on request (or list 2–3 contacts with name, title, organisation, and phone/email).`
+      },
+      {
+        id: "entry-cv",
+        cat: "career",
+        tag: "Career & Study",
+        title: "2. Entry-Level CV Template",
+        desc: "Designed for matriculants, graduates, and first-time job seekers.",
+        content: `[SAMPLE TEMPLATE — REPLACE ALL BRACKETS]
+
+[FULL NAME]
+[City, Province] | [Phone Number] | [Email Address]
+
+CAREER OBJECTIVE
+Motivated [Matriculant / Graduate] seeking a [learnership / internship / entry-level role] in [Field] to apply strong [skill 1] and [skill 2] skills while gaining practical workplace experience.
+
+EDUCATION
+[Highest Qualification] — [Institution Name] ([Year])
+Key Subjects: [Subject 1, Subject 2, Subject 3]
+
+VOLUNTEER / SCHOOL / COMMUNITY EXPERIENCE
+[Role] — [Organisation / School] ([Year])
+- [Brief description of responsibility]
+
+SKILLS
+- Communication, teamwork, time management, computer literacy (MS Word, Excel)
+
+REFERENCES
+[Name], [Relationship/Title], [Phone Number]`
+      },
+      {
+        id: "cover-letter",
+        cat: "career",
+        tag: "Career & Study",
+        title: "3. Cover Letter Template",
+        desc: "Short, tailored cover letter for job applications.",
+        content: `[SAMPLE TEMPLATE]
+
+[Your Name]
+[Your Address]
+[Phone] | [Email]
+[Date]
+
+The Hiring Manager
+[Company Name]
+[Location]
+
+RE: Application for [Job Title] (Ref: [Reference Number])
+
+Dear Hiring Manager,
+
+I am writing to apply for the [Job Title] position advertised on [Platform]. With my background in [Field/Qualification] and experience in [Key Skill], I am confident I can contribute effectively to [Company Name].
+
+In my previous role/studies at [Organisation/School], I [describe one concrete achievement].
+
+I have attached my CV and supporting documents for your review. Thank you for considering my application.
+
+Yours sincerely,
+[Your Name]`
+      },
+      {
+        id: "motivation-letter",
+        cat: "career",
+        tag: "Career & Study",
+        title: "4. Motivation Letter Template",
+        desc: "General motivation letter for learnerships, internships, and programmes.",
+        content: `[SAMPLE TEMPLATE]
+
+[Your Name]
+[Phone] | [Email]
+[Date]
+
+Dear Selection Committee,
+
+I am applying for the [Programme Name] at [Organisation Name]. My goal is to build a career in [Field], and this opportunity aligns directly with my commitment to developing practical skills.
+
+[Paragraph 2: Briefly explain your background, passion for the field, and what you have done so far.]
+
+[Paragraph 3: Explain how you will contribute, your work ethic, and how this programme helps you reach your goals.]
+
+Thank you for your time and consideration.
+
+Kind regards,
+[Your Name]`
+      },
+      {
+        id: "bursary-motivation",
+        cat: "career",
+        tag: "Career & Study",
+        title: "5. Bursary Application Motivation",
+        desc: "Structured motivation letter explaining academic goals and financial need.",
+        content: `[SAMPLE TEMPLATE]
+
+[Your Name]
+[Phone] | [Email]
+[Date]
+
+Dear Bursary Selection Committee,
+
+I am writing to motivate for the [Bursary Name] for the [Year] academic year. I am currently [studying / accepted to study] [Qualification] at [Institution].
+
+Academic Performance & Goals:
+[Share your strongest subjects, achievements, and why you chose this field.]
+
+Financial Need:
+[Briefly and honestly explain your household circumstances without exaggerating.]
+
+Giving Back:
+Upon graduating, I plan to [explain how you aim to contribute to your profession/community in South Africa].
+
+Thank you for considering my application.
+
+Yours sincerely,
+[Your Name]`
+      },
+      {
+        id: "business-plan",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "6. Business Plan Outline",
+        desc: "One-page-ready structure covering all core sections SA funders expect.",
+        content: `[SAMPLE TEMPLATE]
+
+1. EXECUTIVE SUMMARY
+Business Name | Registration No | Location | Funding Needed | Purpose
+
+2. BUSINESS DESCRIPTION
+Products/services, problem solved, legal structure (Pty Ltd / Co-op / Sole Prop).
+
+3. MARKET & CUSTOMERS
+Target market, competitors, pricing strategy, proof of demand.
+
+4. OPERATIONS PLAN
+Location, equipment, suppliers, staffing, daily operations.
+
+5. MARKETING STRATEGY
+How customers will find and buy from you (WhatsApp, social media, local tenders, referrals).
+
+6. FINANCIAL PLAN
+Startup costs, monthly income & expenses, 12-month cash-flow forecast, break-even point.`
+      },
+      {
+        id: "funding-proposal",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "7. Business Funding Proposal",
+        desc: "Focused proposal explaining how grant or loan funds will be used.",
+        content: `[SAMPLE TEMPLATE]
+
+To: [Funder Name — e.g. NYDA / SEDFA / NEF]
+From: [Business Name] ([CIPC Number])
+Amount Requested: R[Amount]
+
+1. Business Overview
+2. Exact Use of Funds (Item | Supplier | Cost)
+3. Expected Impact (Revenue growth & jobs created)
+4. Repayment Plan (if applying for a loan)
+5. Supporting Documents Attached (CIPC, IDs, SARS PIN, Quotes, Bank Statements)`
+      },
+      {
+        id: "company-profile",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "8. Company Profile Template",
+        desc: "Professional summary for clients, funders, and tender submissions.",
+        content: `[SAMPLE TEMPLATE]
+
+[COMPANY NAME]
+Tagline: [Your Tagline]
+
+About Us: [Brief company story & mission]
+Services / Products: [Bullet list]
+Compliance Details:
+- CIPC Registration: [Number]
+- CSD Supplier Number: [MAAA...]
+- Tax Reference: [Number]
+- B-BBEE Level: [Level]
+
+Contact Details: [Phone | Email | Physical Address]`
+      },
+      {
+        id: "cash-flow",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "9. Cash-Flow Forecast Format",
+        desc: "Simple monthly cash-in vs. cash-out spreadsheet structure.",
+        content: `[SAMPLE FORMAT — COPY INTO EXCEL OR GOOGLE SHEETS]
+
+Month | Opening Balance | Cash Sales | Other Income | Total Cash In | Stock/Materials | Rent & Utilities | Salaries | Other Expenses | Total Cash Out | Closing Balance
+Jan   | R0              | R0         | R0           | R0            | R0              | R0               | R0       | R0             | R0             | R0`
+      },
+      {
+        id: "income-expense",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "10. Income & Expenditure Sheet",
+        desc: "Track monthly business sales, costs, and net profit.",
+        content: `[SAMPLE FORMAT — COPY INTO EXCEL OR GOOGLE SHEETS]
+
+Date | Description | Category (Income/Expense) | Payment Method | Amount (R) | Receipt Ref
+YYYY-MM-DD | Sample sale | Income | EFT | 1500.00 | INV-001`
+      },
+      {
+        id: "funding-checklist",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "11. Business Funding Checklist",
+        desc: "Quick printable checklist—pair with our interactive Checklists page.",
+        content: `[ ] CIPC Registration Certificate & Annual Returns
+[ ] Certified IDs of Directors/Owners
+[ ] Proof of Address
+[ ] Business Bank Statements (3–6 months)
+[ ] Bank Confirmation Letter
+[ ] SARS Tax Compliance PIN
+[ ] B-BBEE Affidavit or Certificate
+[ ] Business Plan & Financial Projections
+[ ] Supplier Quotations`
+      },
+      {
+        id: "tender-checklist",
+        cat: "tender",
+        tag: "Tenders & CSD",
+        title: "12. Government Tender Checklist",
+        desc: "Avoid disqualification with this pre-submission check.",
+        content: `[ ] CIPC Documents
+[ ] CSD Report (MAAA Number)
+[ ] SARS Tax Compliance PIN
+[ ] B-BBEE Certificate / Sworn Affidavit
+[ ] Bank Confirmation Letter
+[ ] COIDA Letter of Good Standing (if required)
+[ ] CIDB Grading (for construction tenders)
+[ ] Compulsory Briefing Attendance Certificate (if applicable)
+[ ] All SBD Forms Completed & Signed
+[ ] Pricing Schedule Checked & Sealed Correctly`
+      },
+      {
+        id: "csd-guide",
+        cat: "tender",
+        tag: "Tenders & CSD",
+        title: "13. CSD Registration Quick Guide",
+        desc: "Step-by-step summary to obtain your MAAA supplier number.",
+        content: `1. Visit secure.csd.gov.za (registration is free).
+2. Create an account and verify your email/cellphone.
+3. Capture supplier identification (CIPC number), contacts, address, bank account, tax PIN, and B-BBEE details.
+4. Submit and download your CSD Summary Report showing your MAAA supplier number.
+5. Keep your details updated whenever bank, address, or tax info changes.`
+      },
+      {
+        id: "quote-template",
+        cat: "tender",
+        tag: "Tenders & CSD",
+        title: "14. Supplier Quotation Template",
+        desc: "Clean quotation layout for clients, funders, and RFQs.",
+        content: `[SAMPLE TEMPLATE]
+
+QUOTATION
+From: [Company Name] | Reg: [CIPC] | VAT: [If applicable]
+To: [Client Name]
+Quote No: [QT-001] | Date: [YYYY-MM-DD] | Valid Until: [Date]
+
+Item Description | Qty | Unit Price (R) | Total (R)
+[Item 1]         | 1   | 0.00           | 0.00
+
+Subtotal: R0.00
+VAT (if registered): R0.00
+TOTAL: R0.00`
+      },
+      {
+        id: "invoice-template",
+        cat: "tender",
+        tag: "Tenders & CSD",
+        title: "15. Invoice Template",
+        desc: "Standard South African invoice template with banking details.",
+        content: `[SAMPLE TEMPLATE]
+
+INVOICE
+From: [Company Name] | Reg: [CIPC] | VAT: [If applicable]
+To: [Client Name]
+Invoice No: [INV-001] | Date: [YYYY-MM-DD] | Due Date: [Date]
+
+Description | Qty | Unit Price (R) | Total (R)
+[Service/Product] | 1 | 0.00 | 0.00
+
+TOTAL DUE: R0.00
+
+Banking Details:
+Bank: [Bank] | Account Name: [Name] | Account No: [Number] | Branch Code: [Code] | Ref: [INV-001]`
+      },
+      {
+        id: "recordkeeping",
+        cat: "business",
+        tag: "Business & Funding",
+        title: "16. Financial Recordkeeping Log",
+        desc: "Simple daily log to stay audit- and tax-ready.",
+        content: `[SAMPLE FORMAT — COPY INTO EXCEL OR GOOGLE SHEETS]
+
+Week | Sales Total (R) | Purchases (R) | Transport/Fuel (R) | Wages (R) | Notes / Slip No.`
+      },
+      {
+        id: "job-tracker",
+        cat: "tracker",
+        tag: "Trackers",
+        title: "17. Job Application Tracker",
+        desc: "Keep track of every job you apply for and follow-up dates.",
+        content: `[SAMPLE FORMAT]
+
+Company | Position | Ref No. | Date Applied | Closing Date | Portal/Email | Status | Notes`
+      },
+      {
+        id: "bursary-tracker",
+        cat: "tracker",
+        tag: "Trackers",
+        title: "18. Bursary Application Tracker",
+        desc: "Never miss a bursary deadline or supporting document.",
+        content: `[SAMPLE FORMAT]
+
+Bursary Provider | Field | Documents Ready (Y/N) | Date Submitted | Closing Date | Status | Outcome`
+      },
+      {
+        id: "learnership-tracker",
+        cat: "tracker",
+        tag: "Trackers",
+        title: "19. Learnership Tracker",
+        desc: "Organise SETA, corporate, and government learnership applications.",
+        content: `[SAMPLE FORMAT]
+
+Organisation / SETA | Programme | Province | Ref No. | Date Applied | Closing Date | Status | Notes`
+      }
+    ];
+
+    const grid = document.getElementById("template-grid");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const backdrop = document.getElementById("modal-backdrop");
+    const modalTitle = document.getElementById("modal-title");
+    const modalBody = document.getElementById("modal-body");
+    const closeBtn = document.getElementById("modal-close");
+    const copyBtn = document.getElementById("copy-btn");
+    const printBtn = document.getElementById("print-btn");
+
+    let activeCat = "all";
+
+    function render() {
+      const items = activeCat === "all" ? TEMPLATES : TEMPLATES.filter(t => t.cat === activeCat);
+      grid.innerHTML = items.map(t => `
+        <article class="card">
+          <div>
+            <span class="tag">${t.tag}</span>
+            <h2>${t.title}</h2>
+            <p>${t.desc}</p>
+          </div>
+          <div class="actions">
+            <button class="btn" data-open="${t.id}">Open Template</button>
+            <button class="btn btn-light" data-copy="${t.id}">Copy</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    grid.addEventListener("click", (e) => {
+      const openId = e.target.dataset.open;
+      const copyId = e.target.dataset.copy;
+      if (openId) {
+        const t = TEMPLATES.find(x => x.id === openId);
+        if (!t) return;
+        modalTitle.textContent = t.title;
+        modalBody.textContent = t.content;
+        backdrop.classList.add("open");
+      } else if (copyId) {
+        const t = TEMPLATES.find(x => x.id === copyId);
+        if (!t) return;
+        navigator.clipboard.writeText(t.content).then(() => {
+          const old = e.target.textContent;
+          e.target.textContent = "Copied!";
+          setTimeout(() => e.target.textContent = old, 1500);
+        });
+      }
+    });
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeCat = btn.dataset.cat;
+        filterBtns.forEach(b => b.classList.toggle("active", b === btn));
+        render();
+      });
+    });
+
+    closeBtn.addEventListener("click", () => backdrop.classList.remove("open"));
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) backdrop.classList.remove("open");
+    });
+    copyBtn.addEventListener("click", () => {
+      navigator.clipboard.writeText(modalBody.textContent).then(() => {
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => copyBtn.textContent = "Copy Text", 1500);
+      });
+    });
+    printBtn.addEventListener("click", () => window.print());
+
+    render();
+  </script>
+</body>
+</html>
+
