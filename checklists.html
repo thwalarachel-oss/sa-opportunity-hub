@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Document Checklist Centre | SA Opportunity Hub</title>
+  <meta name="description" content="Interactive South African application document checklists for bursaries, jobs, learnerships, internships, business funding, and government tenders." />
+  <link rel="canonical" href="https://www.saopportunity.co.za/checklists.html" />
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #164e87;
+      --gold: #d4a017;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #526071;
+      --border: #dce5f0;
+      --green: #15803d;
+      --amber-bg: #fff8e6;
+      --amber-border: #f0c96d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 20px;
+    }
+    .nav-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--gold); }
+    nav a {
+      color: #dbe7f5;
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 0.92rem;
+    }
+    nav a:hover { color: #fff; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    .hero p { margin: 0 auto; max-width: 720px; color: #e2ecf8; }
+    main {
+      max-width: 1100px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--navy);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .progress-bar-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .progress-track {
+      flex: 1 1 240px;
+      height: 10px;
+      background: #e5ecf4;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--green);
+      transition: width 0.2s ease;
+    }
+    .reset-btn {
+      background: transparent;
+      border: 1px solid #cbd5e1;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .panel {
+      display: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .panel.active { display: block; }
+    .panel h2 { margin-top: 0; color: var(--navy); }
+    .note {
+      background: var(--amber-bg);
+      border-left: 4px solid var(--amber-border);
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin: 14px 0 18px;
+      font-size: 0.92rem;
+    }
+    .group-title {
+      margin: 20px 0 8px;
+      font-size: 1rem;
+      color: var(--blue);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    .checklist { list-style: none; padding: 0; margin: 0; }
+    .checklist li {
+      border-bottom: 1px solid #eef2f7;
+      padding: 10px 4px;
+    }
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .checklist input[type="checkbox"] {
+      margin-top: 4px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--green);
+      flex-shrink: 0;
+    }
+    .checked-text { text-decoration: line-through; color: var(--muted); }
+    .info-box {
+      background: #f0f6fc;
+      border: 1px solid #cfe0f5;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 18px;
+      font-size: 0.92rem;
+    }
+    .scam-box {
+      margin-top: 28px;
+      background: #fff5f5;
+      border: 1px solid #f5c2c7;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .scam-box h3 { margin: 0 0 8px; color: #842029; }
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.88rem;
+    }
+    footer a { color: #f8fafc; margin: 0 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">SA Opportunity <span>Hub</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="checklists.html">Document Checklists</a>
+        <a href="nsfas-guide.html">NSFAS Guide</a>
+        <a href="bursary-guide.html">Bursary Guide</a>
+        <a href="cv-guide.html">CV Guide</a>
+        <a href="cipc-guide.html">CIPC Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Your Application Document Checklist</h1>
+    <p>Discover Opportunities. Build Your Future. Tick off what you already have prepared—your progress saves automatically on this device.</p>
+  </section>
+
+  <main>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="general">General Documents</button>
+      <button class="tab-btn" data-tab="bursary">Bursaries</button>
+      <button class="tab-btn" data-tab="jobs">Jobs &amp; Vacancies</button>
+      <button class="tab-btn" data-tab="learnerships">Learnerships &amp; Internships</button>
+      <button class="tab-btn" data-tab="funding">Business Funding</button>
+      <button class="tab-btn" data-tab="tenders">Government Tenders</button>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <strong id="progress-label">0 of 0 documents prepared (0%)</strong>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <button class="reset-btn" id="reset-tab-btn" type="button">Reset this checklist</button>
+    </div>
+
+    <!-- A. GENERAL -->
+    <section class="panel active" id="panel-general">
+      <h2>A. General Personal Documents</h2>
+      <ul class="checklist" data-group="general">
+        <li><label><input type="checkbox" data-id="gen-1" /><span>Certified South African ID copy or valid passport, as specified</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-2" /><span>Updated CV</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-3" /><span>Proof of residential address, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-4" /><span>Academic certificates</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-5" /><span>Latest academic results or transcripts</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-6" /><span>Matric certificate, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-7" /><span>Qualifications and training certificates</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-8" /><span>Professional licences, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-9" /><span>References or recommendation letters, where requested</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-10" /><span>Motivation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-11" /><span>Cover letter</span></label></li>
+        <li><label><input type="checkbox" data-id="gen-12" /><span>Portfolio, where relevant</span></label></li>
+      </ul>
+    </section>
+
+    <!-- B. BURSARY -->
+    <section class="panel" id="panel-bursary">
+      <h2>B. Bursary Application Documents</h2>
+      <div class="note"><strong>Note:</strong> Each bursary has its own requirements. Always verify the exact list on the official bursary provider's website before submitting.</div>
+      <ul class="checklist" data-group="bursary">
+        <li><label><input type="checkbox" data-id="bur-1" /><span>Certified ID copy</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-2" /><span>Matric results or latest academic results</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-3" /><span>Matric certificate, if available</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-4" /><span>University or college acceptance letter</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-5" /><span>Proof of registration, if already registered</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-6" /><span>Academic transcripts</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-7" /><span>Proof of household income</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-8" /><span>Parents' or guardians' payslips, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-9" /><span>Affidavit for unemployed parents or guardians, where accepted</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-10" /><span>Death certificates, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-11" /><span>Proof of NSFAS status, where requested</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-12" /><span>Disability documentation, where relevant</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-13" /><span>Motivation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="bur-14" /><span>Proof of residential address</span></label></li>
+      </ul>
+    </section>
+
+    <!-- C. JOBS -->
+    <section class="panel" id="panel-jobs">
+      <h2>C. Job Application Documents</h2>
+      <div class="note"><strong>Safety reminder:</strong> Do not send sensitive documents unnecessarily, and never provide banking details, card numbers, or OTPs during an ordinary job application.</div>
+      <ul class="checklist" data-group="jobs">
+        <li><label><input type="checkbox" data-id="job-1" /><span>Updated professional CV</span></label></li>
+        <li><label><input type="checkbox" data-id="job-2" /><span>Certified ID copy, if requested</span></label></li>
+        <li><label><input type="checkbox" data-id="job-3" /><span>Certified qualifications</span></label></li>
+        <li><label><input type="checkbox" data-id="job-4" /><span>Academic transcripts, if requested</span></label></li>
+        <li><label><input type="checkbox" data-id="job-5" /><span>Relevant professional certificates</span></label></li>
+        <li><label><input type="checkbox" data-id="job-6" /><span>Driver's licence, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="job-7" /><span>Professional registration, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="job-8" /><span>Reference contacts</span></label></li>
+        <li><label><input type="checkbox" data-id="job-9" /><span>Cover letter</span></label></li>
+        <li><label><input type="checkbox" data-id="job-10" /><span>Portfolio or work samples, where relevant</span></label></li>
+      </ul>
+    </section>
+
+    <!-- D. LEARNERSHIPS & INTERNSHIPS -->
+    <section class="panel" id="panel-learnerships">
+      <h2>D. Learnership &amp; Internship Documents</h2>
+      <ul class="checklist" data-group="learnerships">
+        <li><label><input type="checkbox" data-id="lrn-1" /><span>Certified ID copy</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-2" /><span>Updated CV</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-3" /><span>Matric certificate</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-4" /><span>Academic results</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-5" /><span>Highest qualification</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-6" /><span>Proof of address, where requested</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-7" /><span>Proof of unemployment, if requested</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-8" /><span>Disability documentation, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-9" /><span>Motivation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="lrn-10" /><span>Relevant certificates</span></label></li>
+      </ul>
+    </section>
+
+    <!-- E. BUSINESS FUNDING -->
+    <section class="panel" id="panel-funding">
+      <h2>E. Business Funding Application Documents</h2>
+      <div class="note"><strong>Note:</strong> Requirements vary by funder (grants vs. loans vs. blended finance). Not every funder requires every document listed below—confirm the exact checklist on the official funding portal.</div>
+
+      <h3 class="group-title">Business Registration</h3>
+      <ul class="checklist" data-group="funding">
+        <li><label><input type="checkbox" data-id="fnd-1" /><span>CIPC registration certificate</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-2" /><span>Company registration number</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-3" /><span>Memorandum of Incorporation, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-4" /><span>Current director information</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-5" /><span>Beneficial ownership information, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-6" /><span>CIPC annual returns compliance</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-7" /><span>Cooperative registration documents, where applicable</span></label></li>
+      </ul>
+
+      <h3 class="group-title">Owner Documents</h3>
+      <ul class="checklist" data-group="funding">
+        <li><label><input type="checkbox" data-id="fnd-8" /><span>Certified IDs of directors and owners, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-9" /><span>Proof of residential address</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-10" /><span>Ownership/shareholding information</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-11" /><span>Relevant qualifications and experience</span></label></li>
+      </ul>
+
+      <h3 class="group-title">Financial Documents</h3>
+      <ul class="checklist" data-group="funding">
+        <li><label><input type="checkbox" data-id="fnd-12" /><span>Business bank statements (usually latest 3–6 months or as specified by the funder)</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-13" /><span>Bank confirmation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-14" /><span>Annual financial statements, where available or required</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-15" /><span>Recent management accounts</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-16" /><span>Income and expenditure statements</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-17" /><span>Cash-flow forecast</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-18" /><span>Profit and loss statement</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-19" /><span>Existing loan and debt information</span></label></li>
+      </ul>
+
+      <h3 class="group-title">Tax &amp; Compliance</h3>
+      <ul class="checklist" data-group="funding">
+        <li><label><input type="checkbox" data-id="fnd-20" /><span>SARS tax compliance status PIN, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-21" /><span>Income tax registration details</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-22" /><span>VAT registration and returns, if applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-23" /><span>B-BBEE sworn affidavit or certificate, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-24" /><span>Relevant industry permits and licences</span></label></li>
+      </ul>
+
+      <h3 class="group-title">Business Proposal</h3>
+      <ul class="checklist" data-group="funding">
+        <li><label><input type="checkbox" data-id="fnd-25" /><span>Business plan &amp; executive summary</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-26" /><span>Company profile</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-27" /><span>Market research &amp; evidence of market demand</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-28" /><span>Products and services description, target market &amp; marketing strategy</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-29" /><span>Operational plan &amp; employment creation projections</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-30" /><span>Financial projections &amp; detailed breakdown of how funding will be used</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-31" /><span>Funding motivation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-32" /><span>Supplier quotations</span></label></li>
+        <li><label><input type="checkbox" data-id="fnd-33" /><span>Purchase orders or customer contracts, where relevant</span></label></li>
+      </ul>
+    </section>
+
+    <!-- F. TENDERS -->
+    <section class="panel" id="panel-tenders">
+      <h2>F. Government Tender Application Documents</h2>
+      <ul class="checklist" data-group="tenders">
+        <li><label><input type="checkbox" data-id="tnd-1" /><span>CIPC registration documents</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-2" /><span>CSD registration report and supplier number (MAAA...)</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-3" /><span>SARS tax compliance PIN</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-4" /><span>B-BBEE certificate or sworn affidavit, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-5" /><span>Company profile</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-6" /><span>Certified IDs of authorised signatories, where requested</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-7" /><span>Proof of banking details &amp; bank confirmation letter</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-8" /><span>Proof of address</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-9" /><span>Relevant industry registrations, professional licences &amp; certifications</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-10" /><span>Health and safety documents, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-11" /><span>COIDA Letter of Good Standing, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-12" /><span>Public liability insurance, where required</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-13" /><span>CIDB registration (for applicable construction tenders)</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-14" /><span>Supplier quotations, technical proposal &amp; pricing schedules</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-15" /><span>Completed tender forms &amp; signed declarations (e.g. SBD forms)</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-16" /><span>Joint venture agreements, where applicable</span></label></li>
+        <li><label><input type="checkbox" data-id="tnd-17" /><span>Relevant experience, reference letters &amp; previous project completion certificates</span></label></li>
+      </ul>
+
+      <div class="info-box">
+        <strong>Quick CSD &amp; Tender Submission Tip:</strong> Register free on the official National Treasury Central Supplier Database (<code>secure.csd.gov.za</code>) to get your <strong>MAAA supplier number</strong>. Before submitting any tender, double-check whether there is a <strong>compulsory briefing session</strong>, confirm the exact <strong>closing date/time and delivery address</strong>, and ensure every required form and declaration is signed so you are not disqualified on compliance.
+      </div>
+    </section>
+
+    <section class="scam-box">
+      <h3>Scam Protection Reminder</h3>
+      <ul>
+        <li>Government bursaries do not require payment to guarantee selection.</li>
+        <li>Legitimate employers do not sell jobs.</li>
+        <li>Funding approval cannot be guaranteed by an agent.</li>
+        <li>Never share banking passwords or OTPs.</li>
+        <li>Always verify application details on the official organisation website.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SA Opportunity Hub — Discover Opportunities. Build Your Future.</p>
+    <p>
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+  </footer>
+
+  <script>
+    const STORAGE_KEY = "sa_opp_checklists_v1";
+    let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    let activeTab = "general";
+
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const panels = document.querySelectorAll(".panel");
+    const progressLabel = document.getElementById("progress-label");
+    const progressFill = document.getElementById("progress-fill");
+    const resetBtn = document.getElementById("reset-tab-btn");
+
+    function updateProgress() {
+      const panel = document.getElementById("panel-" + activeTab);
+      const boxes = panel.querySelectorAll('input[type="checkbox"]');
+      const checked = Array.from(boxes).filter(b => b.checked).length;
+      const total = boxes.length;
+      const pct = total ? Math.round((checked / total) * 100) : 0;
+      progressLabel.textContent = `${checked} of ${total} documents prepared (${pct}%)`;
+      progressFill.style.width = pct + "%";
+    }
+
+    function applySavedState() {
+      document.querySelectorAll('input[type="checkbox"][data-id]').forEach(box => {
+        const isChecked = !!saved[box.dataset.id];
+        box.checked = isChecked;
+        const text = box.nextElementSibling;
+        if (text) text.classList.toggle("checked-text", isChecked);
+      });
+      updateProgress();
+    }
+
+    document.querySelectorAll('input[type="checkbox"][data-id]').forEach(box => {
+      box.addEventListener("change", () => {
+        saved[box.dataset.id] = box.checked;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        const text = box.nextElementSibling;
+        if (text) text.classList.toggle("checked-text", box.checked);
+        updateProgress();
+      });
+    });
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeTab = btn.dataset.tab;
+        tabBtns.forEach(b => b.classList.toggle("active", b === btn));
+        panels.forEach(p => p.classList.toggle("active", p.id === "panel-" + activeTab));
+        updateProgress();
+      });
+    });
+
+    resetBtn.addEventListener("click", () => {
+      const panel = document.getElementById("panel-" + activeTab);
+      panel.querySelectorAll('input[type="checkbox"][data-id]').forEach(box => {
+        delete saved[box.dataset.id];
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      applySavedState();
+    });
+
+    applySavedState();
+  </script>
+</body>
+</html>
+
