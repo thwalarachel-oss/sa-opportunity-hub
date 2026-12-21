@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>South African Funding Directory | SA Opportunity Hub</title>
+  <meta name="description" content="Official directory of South African business funding and support institutions including SEDFA, NYDA, NEF, IDC, Land Bank, TIA, DSBD, provincial agencies, and SETAs." />
+  <link rel="canonical" href="https://www.saopportunity.co.za/funding-directory.html" />
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #164e87;
+      --gold: #d4a017;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #526071;
+      --border: #dce5f0;
+      --grant-bg: #e6f4ea;
+      --grant-text: #137333;
+      --loan-bg: #fce8e6;
+      --loan-text: #a50e0e;
+      --blended-bg: #e8f0fe;
+      --blended-text: #1967d2;
+      --equity-bg: #f3e8fd;
+      --equity-text: #6b21a8;
+      --support-bg: #fff4e5;
+      --support-text: #9a3412;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 20px;
+    }
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand span { color: var(--gold); }
+    nav a {
+      color: #dbe7f5;
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 0.92rem;
+    }
+    nav a:hover { color: #fff; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    .hero p { margin: 0 auto; max-width: 760px; color: #e2ecf8; }
+    main {
+      max-width: 1140px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .notice {
+      background: #fff8e6;
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--navy);
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.86rem;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    #search-input {
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      min-width: 240px;
+      font-size: 0.92rem;
+      background: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h2 {
+      margin: 8px 0 6px;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .b-grant { background: var(--grant-bg); color: var(--grant-text); }
+    .b-loan { background: var(--loan-bg); color: var(--loan-text); }
+    .b-blended { background: var(--blended-bg); color: var(--blended-text); }
+    .b-equity { background: var(--equity-bg); color: var(--equity-text); }
+    .b-support { background: var(--support-bg); color: var(--support-text); }
+    .meta {
+      margin: 10px 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.9rem;
+    }
+    .meta li { margin-bottom: 6px; }
+    .meta strong { color: var(--navy); }
+    .card-footer {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #eef2f7;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .btn:hover { background: var(--blue); }
+    .btn-light {
+      background: #eef4fb;
+      color: var(--navy);
+    }
+    .btn-light:hover { background: #dce8f6; }
+    .empty {
+      display: none;
+      text-align: center;
+      padding: 30px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--muted);
+    }
+    .scam-box {
+      margin-top: 28px;
+      background: #fff5f5;
+      border: 1px solid #f5c2c7;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .scam-box h3 { margin: 0 0 8px; color: #842029; }
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.88rem;
+    }
+    footer a { color: #f8fafc; margin: 0 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">SA Opportunity <span>Hub</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="checklists.html">Checklists</a>
+        <a href="funding-directory.html">Funding Directory</a>
+        <a href="cipc-guide.html">CIPC Guide</a>
+        <a href="bursary-guide.html">Bursary Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>South African Funding Directory</h1>
+    <p>Discover Opportunities. Build Your Future. Compare official South African funding institutions—clearly separating grants, loans, blended finance, equity, and non-financial support.</p>
+  </section>
+
+  <main>
+    <div class="notice">
+      <strong>Important:</strong> Loans must be repaid with interest/terms and are <strong>never</strong> free grants. Always confirm current funding windows, eligibility, and required documents directly on each institution's official portal before applying.
+    </div>
+
+    <div class="controls">
+      <div class="filter-group" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="grant">Grants</button>
+        <button class="filter-btn" data-filter="loan">Loans</button>
+        <button class="filter-btn" data-filter="blended">Blended Finance</button>
+        <button class="filter-btn" data-filter="equity">Equity</button>
+        <button class="filter-btn" data-filter="support">Vouchers &amp; Support</button>
+      </div>
+      <input type="search" id="search-input" placeholder="Search provider or sector..." aria-label="Search funding directory" />
+    </div>
+
+    <div class="grid" id="directory-grid">
+      <!-- SEDFA -->
+      <article class="card" data-types="loan blended support">
+        <div>
+          <div class="badges">
+            <span class="badge b-loan">Loans</span>
+            <span class="badge b-blended">Blended Finance</span>
+            <span class="badge b-support">Support</span>
+          </div>
+          <h2>Small Enterprise Development and Finance Agency (SEDFA)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> SMMEs, co-operatives, micro-enterprises &amp; start-ups</li>
+            <li><strong>Eligibility:</strong> South African registered businesses (CIPC/co-op) with viable business plans</li>
+            <li><strong>Repayment:</strong> Varies by product (loans are repayable; selected schemes include blended/non-financial support)</li>
+            <li><strong>Documents:</strong> CIPC, IDs, business plan, bank statements, SARS tax PIN, quotes</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.sedfa.org.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- NYDA -->
+      <article class="card" data-types="grant support">
+        <div>
+          <div class="badges">
+            <span class="badge b-grant">Grant</span>
+            <span class="badge b-support">Vouchers &amp; Support</span>
+          </div>
+          <h2>National Youth Development Agency (NYDA)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Young South African entrepreneurs (ages 18–35)</li>
+            <li><strong>Eligibility:</strong> Youth-owned business, SA citizen; training/mentorship completion where required</li>
+            <li><strong>Repayment:</strong> Non-refundable grant (must meet milestone &amp; reporting conditions)</li>
+            <li><strong>Documents:</strong> Certified ID, proof of address, business profile/plan, supplier quotes, CIPC (where applicable)</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.nyda.gov.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- NEF -->
+      <article class="card" data-types="loan equity">
+        <div>
+          <div class="badges">
+            <span class="badge b-loan">Loans</span>
+            <span class="badge b-equity">Equity</span>
+          </div>
+          <h2>National Empowerment Fund (NEF)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Black-owned &amp; managed businesses (start-up, expansion &amp; franchising)</li>
+            <li><strong>Eligibility:</strong> Commercial viability, active owner involvement, regulatory compliance</li>
+            <li><strong>Repayment:</strong> Repayable loan and/or equity stake depending on fund product</li>
+            <li><strong>Documents:</strong> CIPC, business plan, financial projections, bank statements, SARS tax compliance, IDs</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.nefcorp.co.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- IDC -->
+      <article class="card" data-types="loan equity">
+        <div>
+          <div class="badges">
+            <span class="badge b-loan">Loans</span>
+            <span class="badge b-equity">Equity</span>
+          </div>
+          <h2>Industrial Development Corporation (IDC)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Industrial, manufacturing, agro-processing, energy &amp; tourism projects</li>
+            <li><strong>Eligibility:</strong> Commercially sustainable projects with strong job-creation or economic impact</li>
+            <li><strong>Repayment:</strong> Debt/loan repayments or equity participation per approved term sheet</li>
+            <li><strong>Documents:</strong> Detailed business plan, feasibility/market study, audited/management financials, CIPC</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.idc.co.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Land Bank -->
+      <article class="card" data-types="loan blended">
+        <div>
+          <div class="badges">
+            <span class="badge b-loan">Loans</span>
+            <span class="badge b-blended">Blended Finance</span>
+          </div>
+          <h2>Land and Agricultural Development Bank (Land Bank)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Commercial &amp; emerging farmers and agribusinesses</li>
+            <li><strong>Eligibility:</strong> Agricultural production or value-chain businesses meeting credit &amp; viability criteria</li>
+            <li><strong>Repayment:</strong> Repayable agricultural loans; blended schemes combine grant/concessional terms where applicable</li>
+            <li><strong>Documents:</strong> ID, CIPC/trust/farm docs, lease or title deed, cash-flow forecast, bank statements</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.landbank.co.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- TIA -->
+      <article class="card" data-types="grant support">
+        <div>
+          <div class="badges">
+            <span class="badge b-grant">Grant / Seed Fund</span>
+            <span class="badge b-support">Support</span>
+          </div>
+          <h2>Technology Innovation Agency (TIA)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Tech entrepreneurs, researchers, innovators &amp; SMMEs</li>
+            <li><strong>Eligibility:</strong> Innovative technology projects moving from concept/prototype toward commercialisation</li>
+            <li><strong>Repayment:</strong> Milestone-based funding; terms vary by programme (seed fund vs. technology development)</li>
+            <li><strong>Documents:</strong> Technical proposal, project plan, IP details (if any), budget breakdown, CIPC</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.tia.org.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- DSBD -->
+      <article class="card" data-types="grant blended support">
+        <div>
+          <div class="badges">
+            <span class="badge b-grant">Grant Schemes</span>
+            <span class="badge b-blended">Blended Finance</span>
+            <span class="badge b-support">Support</span>
+          </div>
+          <h2>Department of Small Business Development (DSBD)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> SMMEs, township/rural enterprises &amp; co-operatives</li>
+            <li><strong>Eligibility:</strong> Varies by programme (e.g., Co-operative Incentive Scheme, Township &amp; Rural programmes)</li>
+            <li><strong>Repayment:</strong> Depends on specific scheme—some are grants/incentives, others are blended with loans</li>
+            <li><strong>Documents:</strong> CIPC/co-op cert, CSD (where applicable), SARS tax PIN, quotes, business plan</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.dsbd.gov.za/" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+
+      <!-- SETAs -->
+      <article class="card" data-types="grant support">
+        <div>
+          <div class="badges">
+            <span class="badge b-grant">Training Grants</span>
+            <span class="badge b-support">Skills Support</span>
+          </div>
+          <h2>Sector Education and Training Authorities (SETAs)</h2>
+          <ul class="meta">
+            <li><strong>Target:</strong> Employers, learners, graduates &amp; training providers across SA sectors</li>
+            <li><strong>Eligibility:</strong> Mandatory/discretionary grants apply to registered levy-paying employers &amp; accredited programmes</li>
+            <li><strong>Repayment:</strong> Non-refundable when grant/learnership conditions and reporting are met</li>
+            <li><strong>Documents:</strong> Workplace Skills Plan (WSP), ATR, tax compliance, accreditation/IDs for learners</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="btn btn-light" href="checklists.html">Checklist</a>
+          <a class="btn" href="https://www.gov.za/about-government/contact-directory/setas" target="_blank" rel="noopener noreferrer">Official Portal &rarr;</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty" id="empty-state">No funding providers match your search or filter. Try clearing the search box.</div>
+
+    <section class="scam-box">
+      <h3>Scam Protection Reminder</h3>
+      <ul>
+        <li>No agent can guarantee funding approval for a fee.</li>
+        <li>Never share banking passwords, card PINs, or OTPs during an application.</li>
+        <li>Always confirm official contact details and URLs ending in <code>.gov.za</code>, <code>.org.za</code>, or <code>.co.za</code> directly with the institution.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SA Opportunity Hub — Discover Opportunities. Build Your Future.</p>
+    <p>
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll("#directory-grid .card");
+    const searchInput = document.getElementById("search-input");
+    const emptyState = document.getElementById("empty-state");
+    let currentFilter = "all";
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const types = card.dataset.types || "";
+        const text = card.textContent.toLowerCase();
+        const matchType = currentFilter === "all" || types.includes(currentFilter);
+        const matchText = !q || text.includes(q);
+        const show = matchType && matchText;
+        card.style.display = show ? "flex" : "none";
+        if (show) visible++;
+      });
+      emptyState.style.display = visible === 0 ? "block" : "none";
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        buttons.forEach(b => b.classList.toggle("active", b === btn));
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener("input", applyFilters);
+  </script>
+</body>
+</html>
+
