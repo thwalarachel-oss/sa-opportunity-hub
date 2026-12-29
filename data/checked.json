@@ -26,7 +26,15 @@
     ],
     "how_source": "https://nydawebsite.azurewebsites.net/Products-Services/NYDA-Grant-Programme.html",
     "how_source_name": "an NYDA web page",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "NYDA's page sets a lifetime limit of R200,000 per person or business, or R250,000 for agriculture and technology projects. Different rules apply to cooperatives. Applicants under debt administration are not considered.",
+    "checked_sources": [
+      {
+        "name": "NYDA grant page",
+        "url": "https://nydawebsite.azurewebsites.net/Products-Services/NYDA-Grant-Programme.html"
+      }
+    ]
   },
   "sayouth-entry-jobs": {
     "how_to_apply": [
@@ -37,7 +45,19 @@
     ],
     "how_source": "https://harambee.co.za/work-seekers/",
     "how_source_name": "Harambee",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Registration is free and the site is zero-rated. SA Youth staff and partners will not ask you for money.",
+    "checked_sources": [
+      {
+        "name": "YES youth FAQ",
+        "url": "https://www.yes4youth.co.za/faqs/youth"
+      },
+      {
+        "name": "Harambee",
+        "url": "https://harambee.co.za/work-seekers/"
+      }
+    ]
   },
   "essa-labour-database": {
     "how_to_apply": [
@@ -48,7 +68,19 @@
     ],
     "how_source": "https://www.gov.za/news/media-statements/labour-improves-reliability-work-seeker-database-01-mar-2019",
     "how_source_name": "a government statement (2019)",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "The service is free. The Department was still registering new work-seekers on ESSA in August 2026. Registering does not guarantee a job.",
+    "checked_sources": [
+      {
+        "name": "SAnews, 11 August 2026",
+        "url": "https://www.sanews.gov.za/node/83489"
+      },
+      {
+        "name": "Department of Employment and Labour statement",
+        "url": "https://www.gov.za/news/media-statements/employment-and-labour-urges-employers-use-public-employment-services-unit"
+      }
+    ]
   },
   "agriseta-agriculture-opportunities": {
     "how_to_apply": [
@@ -58,7 +90,19 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "AgriSETA's 2027/28 funding advert is for companies and says individual applications are not considered. Ask an employer or an accredited training provider whether it is taking learners. AgriSETA says its yearly window runs from 1 August to 15 September.",
+    "checked_sources": [
+      {
+        "name": "AgriSETA 2027/28 advert",
+        "url": "https://www.agriseta.co.za/wp-content/uploads/2026/08/0.1.-Advert-for-DG-Window-2027-2028-final-4.pdf"
+      },
+      {
+        "name": "AgriSETA learning programmes",
+        "url": "https://www.agriseta.co.za/agriseta-learning-programmes/"
+      }
+    ]
   },
   "bankseta-banking-finance-programmes": {
     "how_to_apply": [
@@ -68,7 +112,17 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "The funding window reported to close on 1 February 2027 is for employers, not individuals. If you work, ask your employer about bursary funding for staff. Learnerships and internships have their own adverts and closing dates.",
+    "checked_sources": [
+      {
+        "name": "Edupstairs: BANKSETA learnerships explained",
+        "url": "https://www.edupstairs.org/bankseta-r6000-monthly-stipend-learnerships-internships-2027/"
+      }
+    ],
+    "title": "BANKSETA Banking & Finance Learnerships",
+    "summary": "Banking Sector Education and Training Authority (BANKSETA) learnerships and skills programmes preparing matriculants and graduates for careers in banking and related financial services."
   },
   "ewseta-energy-water-skills": {
     "how_to_apply": [
@@ -78,7 +132,15 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Look for adverts from employers and apply to them if you qualify. We found no open EWSETA call with a closing date for individuals. The career guide we used is from 2020, so confirm with EWSETA.",
+    "checked_sources": [
+      {
+        "name": "EWSETA career guide",
+        "url": "https://ewseta.org.za/wp-content/uploads/2020/09/EWSETA-Career-Guide-Cover-Update-V24.pdf"
+      }
+    ]
   },
   "hwseta-healthcare-social-dev": {
     "how_to_apply": [
@@ -88,7 +150,19 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Bursaries for people with disabilities are reported to close on 10 February 2027. Institutions apply, so ask your college or university's financial aid or disability office well before then. A separate work experience programme for people with disabilities runs through partner organisations, which must apply by 15 January 2027.",
+    "checked_sources": [
+      {
+        "name": "Edupstairs: HWSETA disability funding",
+        "url": "https://www.edupstairs.org/hwseta-bursaries-work-experience-people-with-disabilities-2027/"
+      },
+      {
+        "name": "Uni2Study: SETA bursaries",
+        "url": "https://www.uni2study.com/articles/seta-bursaries-south-africa"
+      }
+    ]
   },
   "mqa-mining-learnerships-bursaries": {
     "how_to_apply": [
@@ -98,7 +172,19 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Two 2027 bursary calls: the one for people employed in mining closed on 19 November 2026. The continuing bursary is reported to close on 15 January 2027, but only for people who already have an MQA bursary. We found no open 2027 call for new unemployed applicants. General enquiries: 011 547 2600.",
+    "checked_sources": [
+      {
+        "name": "MQA bursaries",
+        "url": "https://mqa.org.za/?p=551"
+      },
+      {
+        "name": "Nasi Ispani: MQA continuing bursary",
+        "url": "https://www.nasi-ispani.co.za/mqa-continuing-bursary-2027/"
+      }
+    ]
   },
   "wrseta-retail-wholesale-learnerships": {
     "how_to_apply": [
@@ -108,7 +194,19 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "W&RSETA does not take 2027 bursary applications from individual students. Colleges, universities and other approved bodies apply, and their window is reported to close on 20 January 2027. Ask your institution's financial aid office now whether it is applying. We did not find a W&RSETA closing date for learnerships.",
+    "checked_sources": [
+      {
+        "name": "Uni2Study: SETA bursaries",
+        "url": "https://www.uni2study.com/articles/seta-bursaries-south-africa"
+      },
+      {
+        "name": "Edupstairs: W&RSETA bursary 2027",
+        "url": "https://www.edupstairs.org/wrseta-bursary-programme-for-unemployed-students-2027/"
+      }
+    ]
   },
   "merseta-artisan-engineering-apprenticeships": {
     "how_to_apply": [
@@ -118,7 +216,15 @@
     ],
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Companies advertise and choose learners themselves, so apply to the employer, not to merSETA. We found no single merSETA closing date for individuals.",
+    "checked_sources": [
+      {
+        "name": "merSETA learnerships page",
+        "url": "https://www.merseta.org.za/skills-development/curriculum-learning-programmes/learnerships/"
+      }
+    ]
   },
   "isfap-bursary-2027": {
     "deadline": "2026-10-31",
@@ -144,7 +250,24 @@
     ],
     "how_source": "https://www.yes4youth.co.za/faqs/youth",
     "how_source_name": "the YES youth FAQ",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "You apply through SA Youth, which is free. Sources differ on the upper age: a YES partner document says 18 to 35, while SA Youth registers people aged 18 to 34. Employers can set their own requirements.",
+    "checked_sources": [
+      {
+        "name": "YES youth FAQ",
+        "url": "https://www.yes4youth.co.za/faqs/youth"
+      },
+      {
+        "name": "YES partner document",
+        "url": "https://portal.yes4youth.co.za/downloads_ip_vetting"
+      }
+    ],
+    "eligibility": [
+      "Aged 18 to 34 to register on SA Youth",
+      "Currently unemployed",
+      "Other requirements depend on the employer"
+    ]
   },
   "dpsi-gov-jobs-portal": {
     "how_to_apply": [
@@ -155,7 +278,23 @@
     ],
     "how_source": "https://www.sanews.gov.za/south-africa/job-applicants-no-longer-required-attach-certified-copies",
     "how_source_name": "SAnews",
-    "how_read": "29 December 2026"
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "The circular is weekly except during December. The first one for 2027 is reported for 15 January 2027. Some posts in Circular 44 of 2026 are reported to stay open until 25 January 2027, so check each closing date.",
+    "checked_sources": [
+      {
+        "name": "Public Service Vacancy Circular 02 of 2026",
+        "url": "https://www.gov.za/sites/default/files/PUBLIC%20SERVICE%20VACANCY%20CIRCULAR%2002%20OF%202026_national.pdf"
+      },
+      {
+        "name": "Edupstairs: 2027 circular dates",
+        "url": "https://www.edupstairs.org/dpsa-government-jobs-circular-2027-publication-dates/"
+      },
+      {
+        "name": "Nasi Ispani: Circular 44",
+        "url": "https://www.nasi-ispani.co.za/dpsa-vacancy-circular-44-of-2026/"
+      }
+    ]
   },
   "etenders-sa-portal": {
     "how_to_apply": [
@@ -166,6 +305,98 @@
     ],
     "how_source": "https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government",
     "how_source_name": "a government FAQ",
+    "how_read": "29 December 2026",
+    "checked_on": "2026-12-29",
+    "note": "Viewing tenders on the portal is free. Each government body runs its own tender, so follow the instructions in that bid document.",
+    "checked_sources": [
+      {
+        "name": "Western Cape Government: e-Tender portal",
+        "url": "https://www.westerncape.gov.za/provincial-treasury/node/57"
+      },
+      {
+        "name": "Government statement on the portal",
+        "url": "https://www.gov.za/nr/news/media-statements/national-treasury-its-e-tender-portal-technical-difficulties-07-apr-2021"
+      }
+    ]
+  },
+  "eskom-learnerships-2027": {
+    "checked_on": "2026-12-29",
+    "note": "We could not confirm the 28 February 2027 closing date shown here before, so we removed it. Eskom advertises artisan training per site, each with its own closing date. The latest advert we found, for an electrical apprenticeship, was reported to close on 4 December 2026. Look for a current advert on Eskom's careers page.",
+    "checked_sources": [
+      {
+        "name": "mySOLcareers: Eskom electrical apprenticeship",
+        "url": "https://mysolcareers.co.za/eskom-electrical-apprenticeship-programme-2027-three-year-contract/"
+      }
+    ],
+    "deadline": "",
+    "eligibility": [
+      "Requirements differ per advert",
+      "The latest advert we found asked for Grade 12, N3 or NCV Level 4 with Mathematics and Physical Science at 50% and English at 40%"
+    ],
+    "documents": [
+      "Certified ID",
+      "Grade 12, N3 or NCV Level 4 certificate",
+      "Updated CV",
+      "Anything else the advert asks for"
+    ]
+  },
+  "sedfa-business-support": {
+    "checked_on": "2026-12-29",
+    "note": "SEDFA's loans must be repaid. Published guides disagree on ownership: some say majority South African ownership, others say 100% for certain products. Confirm the rule for your product with SEDFA before you prepare an application.",
+    "checked_sources": [
+      {
+        "name": "Business News South Africa: SEDFA products",
+        "url": "https://businessnewssouthafrica.co.za/business/sefa-funding-explained-sedfa-products-amounts-how-to-apply/"
+      },
+      {
+        "name": "SME South Africa: SEDFA guide",
+        "url": "https://smesouthafrica.co.za/sme-guides/a-guide-to-seda-funding/"
+      }
+    ],
+    "eligibility": [
+      "Business registered with CIPC, or a registered co-operative",
+      "South African ownership; the percentage depends on the product",
+      "Tax compliant with SARS",
+      "A viable business that can repay a loan"
+    ],
+    "documents": [
+      "CIPC registration",
+      "Business plan",
+      "3 to 6 months of business bank statements",
+      "IDs of the owners",
+      "SARS tax compliance status PIN"
+    ],
+    "how_to_apply": [
+      "Create a free profile on OneSEDFA, using the link on sedfa.org.za.",
+      "See which programmes match your business and choose one.",
+      "Upload your documents and submit.",
+      "Keep your reference number and follow up if you do not hear back."
+    ],
+    "how_source": "https://businessnewssouthafrica.co.za/business/sefa-funding-explained-sedfa-products-amounts-how-to-apply/",
+    "how_source_name": "a Business News South Africa guide",
+    "how_read": "29 December 2026"
+  },
+  "dtic-incentives-grant": {
+    "checked_on": "2026-12-29",
+    "note": "Each incentive has its own rules. The Black Industrialists Scheme is reported to accept only online applications since 1 June 2026. The Manufacturing Support Programme is reported to offer up to 20% of qualifying costs, to a maximum of R10 million. The dtic call centre is 0861 843 384.",
+    "checked_sources": [
+      {
+        "name": "Business News South Africa: what is open",
+        "url": "https://businessnewssouthafrica.co.za/business/business-funding-south-africa-what-is-open-right-now-october-2026/"
+      },
+      {
+        "name": "dtic incentives overview, July 2026",
+        "url": "https://productivitysa.co.za/wp-content/uploads/2026/07/Overview-of-dtic-Incentives-Productivity-SA-Mpumalanga-WMyeni-20-July-2026.pdf"
+      }
+    ],
+    "how_to_apply": [
+      "Find an incentive that fits your industry on the dtic website.",
+      "Read its guidelines and confirm that it is open.",
+      "Apply the way that incentive's page says. Some use an online system and others use email.",
+      "Call 0861 843 384 if you are unsure."
+    ],
+    "how_source": "https://businessnewssouthafrica.co.za/business/business-funding-south-africa-what-is-open-right-now-october-2026/",
+    "how_source_name": "a Business News South Africa guide",
     "how_read": "29 December 2026"
   }
 }

@@ -86,6 +86,8 @@ if folder.exists():
 for o in ITEMS:
     checked = f'<p><strong>Checked on:</strong> {e(o["checked_on"])} &middot; <a href="/how-we-check.html">What this means</a></p>' if o.get("checked_on") else ""
     note = f'<div class="trust-notice">{e(o["note"])}</div>' if o.get("note") else ""
+    if o.get("checked_sources"):
+        note += '<p class="opp-meta">Checked against: ' + "; ".join(f'<a href="{e(x["url"])}" rel="noopener" target="_blank">{e(x["name"])}</a>' for x in o["checked_sources"]) + ".</p>"
     how = ""
     if o.get("how_to_apply"):
         how = (f'<h2>How to apply</h2>{ul(o["how_to_apply"])}<p class="opp-meta">Based on <a href="{e(o["how_source"])}" rel="noopener" target="_blank">{e(o["how_source_name"])}</a>, '
