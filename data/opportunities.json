@@ -5706,5 +5706,206 @@
       "Proof of residence"
     ],
     "status": "Pending Verification"
+  },
+  {
+    "id": "transnet-bursary-2027",
+    "title": "Transnet Full-Time Bursary Programme",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "Sun Feb 28 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "source_url": "https://www.transnet.net/Career/Bursaries/",
+    "summary": "Full-time bursary covering tuition, accommodation, and book allowances for South African students studying engineering, IT, and logistics.",
+    "eligibility": [
+      "South African citizen",
+      "Grade 12 with strong Maths and Physical Science",
+      "Accepted at an accredited SA university"
+    ],
+    "documents": [
+      "Certified ID copy",
+      "Latest academic transcript or matric results",
+      "Proof of university acceptance"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "isfap-bursary-2027",
+    "title": "ISFAP Missing Middle Student Funding",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "source_url": "https://www.isfap.org.za/",
+    "summary": "Financial aid supporting missing-middle South African students studying critical-skills degrees in fields such as health, engineering, and accounting.",
+    "eligibility": [
+      "South African citizen",
+      "Household income between R350,000 and R600,000 per year",
+      "Studying a designated scarce-skills programme"
+    ],
+    "documents": [
+      "Certified ID copy",
+      "Proof of household income",
+      "Latest academic results",
+      "Proof of registration or acceptance"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "dpsi-gov-jobs-portal",
+    "title": "Public Service Vacancies (DPSA Circular)",
+    "category": "Job",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.dpsa.gov.za/newsroom/psvc/",
+    "summary": "Weekly official Public Service Vacancy Circular listing government jobs across national and provincial departments using the Z83 application form.",
+    "eligibility": [
+      "South African citizen",
+      "Requirements vary by post",
+      "Completed Z83 form required"
+    ],
+    "documents": [
+      "Completed and signed Z83 form",
+      "Detailed CV",
+      "Certified copies of ID and qualifications (when shortlisted)"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "etenders-sa-portal",
+    "title": "National Treasury eTender Publication Portal",
+    "category": "Tender",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.etenders.gov.za/",
+    "summary": "Official South African government portal publishing open tenders, RFQs, and bid documents across national, provincial, and municipal entities.",
+    "eligibility": [
+      "Registered South African business",
+      "Active Central Supplier Database (CSD) registration",
+      "Valid SARS Tax Compliance Status"
+    ],
+    "documents": [
+      "CIPC registration documents",
+      "CSD summary report",
+      "Valid tax PIN",
+      "Completed Standard Bidding Documents (SBD)"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "sedfa-business-support",
+    "title": "SEDFA Small Business Support & Finance",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.sedfa.org.za/",
+    "summary": "Integrated South African agency providing financial and non-financial support, advisory services, and funding pathways to SMMEs and co-operatives.",
+    "eligibility": [
+      "Registered South African SMME or co-operative",
+      "At least 51% SA ownership",
+      "Viable business model"
+    ],
+    "documents": [
+      "CIPC registration",
+      "Business plan",
+      "6 months bank statements",
+      "Certified IDs of directors",
+      "Tax clearance"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "dtic-incentives-grant",
+    "title": "dtic Business Incentives & Grants",
+    "category": "Funding",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/",
+    "summary": "Government incentive schemes supporting manufacturing, black industrialists, export development, and job creation in South Africa.",
+    "eligibility": [
+      "Registered South African entity",
+      "Sector-specific eligibility per incentive scheme",
+      "Compliant with B-BBEE and tax rules"
+    ],
+    "documents": [
+      "CIPC documents",
+      "Business plan and financials",
+      "Tax compliance PIN",
+      "B-BBEE affidavit or certificate"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "transnet-learnership-2027",
+    "title": "Transnet Artisan & Technical Learnerships",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "Mon Mar 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "source_url": "https://www.transnet.net/Career/",
+    "summary": "Structured workplace training and trade-test preparation in rail, electrical, mechanical, and diesel fitter trades across South Africa.",
+    "eligibility": [
+      "South African citizen",
+      "N2 certificate or Grade 12 with Maths and Science",
+      "Medically fit"
+    ],
+    "documents": [
+      "Certified ID",
+      "Matric or N2 certificate",
+      "Updated CV",
+      "Proof of residence"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "yes4youth-programme",
+    "title": "YES4Youth Work Experience Programme",
+    "category": "Learnership",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://www.yes4youth.co.za/",
+    "summary": "Youth Employment Service connecting unemployed South African youth to 12-month paid quality work experiences with leading employers.",
+    "eligibility": [
+      "Unemployed South African citizen aged 18–34",
+      "Currently not in full-time education or training"
+    ],
+    "documents": [
+      "SA ID number",
+      "Basic CV",
+      "Proof of bank account details (once placed)"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "cipc-registration-guide",
+    "title": "How to Register a Company with CIPC (Pty Ltd)",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://saopportunity.co.za/cipc-guide.html",
+    "summary": "Step-by-step guide to registering a private company (Pty) Ltd through BizPortal/CIPC, reserving a name, and staying compliant.",
+    "eligibility": [
+      "South African citizens or residents aged 18+ starting a business"
+    ],
+    "documents": [
+      "SA ID copies of directors",
+      "Proposed company names",
+      "Physical address"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "no-experience-jobs-guide",
+    "title": "How to Find Jobs Without Experience in SA",
+    "category": "Guide",
+    "province": "National",
+    "deadline": "",
+    "source_url": "https://saopportunity.co.za/no-experience-jobs-guide.html",
+    "summary": "Practical guide for matriculants and graduates on building experience through learnerships, YES programmes, volunteering, and entry-level roles.",
+    "eligibility": [
+      "Matriculants, graduates, and first-time job seekers in South Africa"
+    ],
+    "documents": [
+      "Basic CV",
+      "Certified ID",
+      "Matric certificate or latest transcript"
+    ],
+    "status": "Published"
   }
 ]
