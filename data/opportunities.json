@@ -442,20 +442,21 @@
     "id": "national-treasury-internship-2027",
     "title": "National Treasury 24-Month Graduate Internship Programme 2027",
     "category": "Internship",
-    "province": "Gauteng",
-    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
-    "source_url": "https://www.studentroom.co.za/",
-    "summary": "The National Treasury in Pretoria invites unemployed South African graduates to apply for its structured 24-month graduate internship programme across finance, economics, policy, and corporate support.",
+    "province": "Gauteng and Western Cape",
+    "deadline": "2027-01-15",
+    "source_url": "https://erecruitment.treasury.gov.za/eRecruitment/",
+    "summary": "National Treasury is offering 48 paid graduate internships, 47 in Pretoria and one in Cape Town, from 1 April 2027 to 31 March 2029. The stipend is R140,139 a year.",
     "eligibility": [
-      "Unemployed South African graduate",
-      "Completed relevant undergraduate degree or diploma",
-      "No prior formal internship experience in government"
+      "A diploma or degree that matches the post you choose",
+      "Each post names its own qualification and level, so read the notice first",
+      "Foreign qualifications need a SAQA evaluation"
     ],
     "documents": [
-      "Certified SA ID copy",
-      "Degree/diploma certificate and academic transcript",
-      "Updated CV",
-      "Motivation letter"
+      "ID",
+      "CV",
+      "Copies of all qualifications",
+      "Matric certificate",
+      "Full official academic record"
     ],
     "status": "Published"
   },
