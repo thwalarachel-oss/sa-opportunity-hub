@@ -460,3 +460,8 @@
 .page{max-width:820px}.nav-links a{font-weight:600}
 @media(max-width:1024px){.nav-links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;padding:0;border:0;box-shadow:none}.nav-inner{flex-direction:column}}
 .opp-card a.btn{align-self:flex-start}.panel h2{margin:18px 0 6px;font-size:18px}.panel ul{padding-left:20px}
+
+.article{max-width:820px;margin:28px auto;line-height:1.75}.article h1{line-height:1.25;margin-bottom:10px}.article h2{margin:26px 0 8px;font-size:20px}
+.article p,.article ul,.article ol{margin-bottom:12px}.article ul,.article ol{padding-left:22px}.article a{text-decoration:underline}
+.article .tip{background:var(--slate-bg);border-left:4px solid var(--gold);padding:14px 16px;border-radius:8px;margin:14px 0}
+.article-foot{text-align:center}.article-foot a{margin:0 8px}
