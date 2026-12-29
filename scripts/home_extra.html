@@ -1,0 +1,36 @@
+<div class="container"><div class="section-head"><h2>Application guides</h2></div><ul class="panel"><li><a href="/nsfas-guide.html">How to apply for NSFAS</a></li><li><a href="/bursary-guide.html">Bursary applications</a></li><li><a href="/cv-guide.html">CV writing</a></li><li><a href="/motivation-letter-guide.html">Motivation letters</a></li><li><a href="/no-experience-jobs-guide.html">Jobs with no experience</a></li><li><a href="/scam-guide.html">Spotting scams</a></li><li><a href="/cipc-guide.html">CIPC registration</a></li><li><a href="/tvet-wil-guide.html">TVET in-service training</a></li></ul><!-- Newsletter -->
+      <div class="panel" style="margin-top:36px;">
+        <div class="section-head" style="margin-bottom:12px;">
+          <div>
+            <h2>Never Miss an Opportunity.</h2>
+            <p>Get weekly South African bursaries, jobs, funding alerts and practical guides.</p>
+          </div>
+        </div>
+        <form id="newsletter-form" style="display:grid; gap:10px; max-width:580px;">
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <input class="input" type="email" id="newsletter-email" required placeholder="you@example.co.za" style="flex:1; min-width:220px;" />
+            <button class="btn btn-gold" type="submit">Subscribe</button>
+          </div>
+          <label style="font-size:12.5px; color:var(--muted); display:flex; align-items:flex-start; gap:8px;">
+            <input type="checkbox" id="popia-consent" required style="margin-top:3px;" />
+            <span>I consent to receiving opportunity alerts in line with POPIA and the <a href="/privacy.html" style="text-decoration:underline;color:var(--deep-navy);">Privacy Policy</a>.</span>
+          </label>
+          <div id="newsletter-status" class="status-banner" role="status"></div>
+       </form>
+        <p style="font-size:13px; color:var(--muted); margin-top:12px;">
+          Prefer instant alerts on your phone?
+          <a href="https://chat.whatsapp.com/EyRrHfeuwVqAD7PsLz4yef" target="_blank" rel="noopener noreferrer" style="color:var(--deep-navy); font-weight:700; text-decoration:underline;">Join our SA Opportunity Hub WhatsApp Community &rarr;</a>
+        </p>
+      </div>
+
+      </div>
+<script>
+document.getElementById('newsletter-form').onsubmit = async ev => {
+  ev.preventDefault();
+  const st = document.getElementById('newsletter-status'), email = document.getElementById('newsletter-email').value.trim();
+  try {
+    await fetch('https://script.google.com/macros/s/AKfycbzPjG0ZHwCIbw-NnwzrpPdrRRnT-kOzAuZCodd2CGc2V8VxT8NONXTTcKwC_wVyY9yh/exec', { method: 'POST', mode: 'no-cors', body: JSON.stringify({ type: 'subscriber', email, consent: true }) });
+    st.className = 'status-banner success'; st.textContent = 'Request sent. Thank you.'; ev.target.reset();
+  } catch (_) { st.className = 'status-banner error'; st.textContent = 'Could not send. Please try again.'; }
+};
+</script>
