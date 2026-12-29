@@ -5,7 +5,7 @@ from email.utils import parsedate_to_datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://www.saopportunity.co.za"
-TODAY = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).date()
+TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=2)).date()
 # Listings whose link is a third-party blog stay hidden until you use the official link.
 THIRD_PARTY = ("studentroom.co.za", "graduates24.com", "fundiconnect.co.za", "allbursaries.co.za")
 CATS = {"bursaries": ("Bursaries", ["Bursary"]), "jobs": ("Jobs", ["Job"]),
@@ -80,10 +80,14 @@ if folder.exists():
 for o in ITEMS:
     checked = f'<p><strong>Last checked:</strong> {e(o["checked_on"])}</p>' if o.get("checked_on") else ""
     note = f'<div class="trust-notice">{e(o["note"])}</div>' if o.get("note") else ""
+    how = ""
+    if o.get("how_to_apply"):
+        how = (f'<h2>How to apply</h2>{ul(o["how_to_apply"])}<p class="opp-meta">Based on <a href="{e(o["how_source"])}" rel="noopener" target="_blank">{e(o["how_source_name"])}</a>, '
+               f'read {e(o["how_read"])}. Rules can change.</p>')
     page(f'opportunities/{o["slug"]}.html', o["title"] + " | SA Opportunity Hub", o.get("summary", ""),
          f'<div class="container page"><article class="panel"><h1>{e(o["title"])}</h1><p><strong>{when(o)}</strong> &middot; {e(o.get("province"))}</p>{checked}{note}'
          f'<p>{e(o.get("summary"))}</p><h2>Who can apply</h2>{ul(o.get("eligibility"))}<h2>Documents to prepare</h2>{ul(o.get("documents"))}'
-         f'<h2>Official source</h2><p><a class="btn btn-gold" href="{e(o["source_url"])}" rel="noopener" target="_blank">Visit official website</a></p></article></div>')
+         f'{how}<h2>Official source</h2><p><a class="btn btn-gold" href="{e(o["source_url"])}" rel="noopener" target="_blank">Visit official website</a></p></article></div>')
 
 for k, (name, cats) in CATS.items():
     mine = [o for o in ITEMS if o["category"] in cats]

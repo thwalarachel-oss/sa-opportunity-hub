@@ -1,6 +1,123 @@
 {
-  "nsfas-2027": {"deadline": "2026-10-31", "checked_on": "2026-12-29", "note": "Applications for 2027 closed on 31 October 2026, according to news reports citing NSFAS. Confirm on the NSFAS website."},
-  "sasol-eng-2027": {"deadline": "2026-05-17", "checked_on": "2026-12-29", "note": "Sasol's media release of 2 April 2026 gives 17 May 2026 as the closing date for 2027 study."},
-  "funza-lushaka-2027": {"hold": "Sources disagree on the closing date"},
-  "sef-small-business": {"hold": "sefa is now part of SEDFA; rewrite before publishing"}
+  "nsfas-2027": {
+    "deadline": "2026-10-31",
+    "checked_on": "2026-12-29",
+    "note": "Applications for 2027 closed on 31 October 2026, according to news reports citing NSFAS. Confirm on the NSFAS website."
+  },
+  "sasol-eng-2027": {
+    "deadline": "2026-05-17",
+    "checked_on": "2026-12-29",
+    "note": "Sasol's media release of 2 April 2026 gives 17 May 2026 as the closing date for 2027 study."
+  },
+  "funza-lushaka-2027": {
+    "hold": "Sources disagree on the closing date"
+  },
+  "sef-small-business": {
+    "hold": "sefa is now part of SEDFA; rewrite before publishing"
+  },
+  "nyda-grant-programme": {
+    "how_to_apply": [
+      "Check that you qualify: aged 18 to 35, and apply at least 3 months before turning 35.",
+      "Business annual turnover must be no more than R750,000 (R1,000,000 for cooperatives).",
+      "Register at erp.nyda.gov.za/register, call 0800 58 58 58 or visit an NYDA branch.",
+      "Complete the Business Management Training course and keep your proof.",
+      "Submit the documents NYDA asks for and give a 10-minute business pitch.",
+      "Expect an assessment and a credit check. Branch processing takes up to 30 working days, and payment up to 30 more."
+    ],
+    "how_source": "https://nydawebsite.azurewebsites.net/Products-Services/NYDA-Grant-Programme.html",
+    "how_source_name": "an NYDA web page",
+    "how_read": "29 December 2026"
+  },
+  "sayouth-entry-jobs": {
+    "how_to_apply": [
+      "You need to be 18 to 34, with a South African or refugee ID number.",
+      "Go to sayouth.mobi and register for free. The site is zero-rated on MTN, Vodacom, Cell C, Telkom and Rain.",
+      "Expect a call from 0800 72 72 72 to help update your details.",
+      "For help, call the same toll-free number, Monday to Friday, 9am to 4:30pm."
+    ],
+    "how_source": "https://harambee.co.za/work-seekers/",
+    "how_source_name": "Harambee",
+    "how_read": "29 December 2026"
+  },
+  "essa-labour-database": {
+    "how_to_apply": [
+      "Have your contact details and your physical and postal addresses ready.",
+      "Have your school and tertiary qualifications and your work history ready.",
+      "You will also be asked for employment status, disability status, marital status, criminal record status and equity group.",
+      "Register on the ESSA website, or ask for help at a Labour Centre."
+    ],
+    "how_source": "https://www.gov.za/news/media-statements/labour-improves-reliability-work-seeker-database-01-mar-2019",
+    "how_source_name": "a government statement (2019)",
+    "how_read": "29 December 2026"
+  },
+  "agriseta-agriculture-opportunities": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "bankseta-banking-finance-programmes": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "ewseta-energy-water-skills": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "hwseta-healthcare-social-dev": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "mqa-mining-learnerships-bursaries": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "wrseta-retail-wholesale-learnerships": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  },
+  "merseta-artisan-engineering-apprenticeships": {
+    "how_to_apply": [
+      "Register as a work-seeker at your nearest Labour Centre.",
+      "Contact this SETA and ask which companies are offering learnerships.",
+      "Apply to the company offering the place, and check learnership listings regularly."
+    ],
+    "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
+    "how_source_name": "gov.za",
+    "how_read": "29 December 2026"
+  }
 }
