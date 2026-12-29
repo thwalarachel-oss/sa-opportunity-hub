@@ -59,16 +59,19 @@ def page(path, title, desc, body):
 <header class="site-header"><div class="nav-inner"><a class="brand" href="/"><img class="brand-logo" src="/logo.png" alt="SA Opportunity Hub"></a>
 <nav class="nav-links">{nav}<a class="nav-link" href="/checklists.html">Checklists</a><a class="nav-link" href="/templates.html">Templates</a><a class="nav-link" href="/funding-directory.html">Funding Directory</a></nav></div></header>
 <main>{body}</main>
-<footer><div class="footer-bottom"><span>&copy; {TODAY.year} SA Opportunity Hub</span><span><a href="/about.html">About</a> &middot; <a href="/contact.html">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></span><span>Never pay a fee to apply. Always confirm on the official website.</span></div></footer>
+<footer><div class="footer-bottom"><span>&copy; {TODAY.year} SA Opportunity Hub</span><span><a href="/about.html">About</a> &middot; <a href="/how-we-check.html">How we check</a> &middot; <a href="/contact.html">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></span><span>Never pay a fee to apply. Always confirm on the official website.</span></div></footer>
 </body></html>
 """, encoding="utf-8")
+
+def checked_tag(o):
+    return f'<p class="opp-meta">Checked on {e(o["checked_on"])}</p>' if o.get("checked_on") else ""
 
 def cards(items):
     if not items: return "<p>Nothing here right now.</p>"
     return '<div class="cards-grid">' + "".join(
         f'<article class="opp-card"><span class="opp-meta">{e(o["category"])} &middot; {e(o.get("province"))}</span>'
         f'<h3><a href="/opportunities/{o["slug"]}.html">{e(o["title"])}</a></h3><p class="opp-meta"><strong>{when(o)}</strong></p>'
-        f'<p class="opp-summary">{e(o.get("summary"))}</p><a class="btn btn-navy btn-sm" href="/opportunities/{o["slug"]}.html">View details</a></article>'
+        f'{checked_tag(o)}<p class="opp-summary">{e(o.get("summary"))}</p><a class="btn btn-navy btn-sm" href="/opportunities/{o["slug"]}.html">View details</a></article>'
         for o in items) + "</div>"
 
 def block(title, items):
@@ -81,7 +84,7 @@ folder = ROOT / "opportunities"
 if folder.exists():
     for f in folder.glob("*.html"): f.unlink()
 for o in ITEMS:
-    checked = f'<p><strong>Last checked:</strong> {e(o["checked_on"])}</p>' if o.get("checked_on") else ""
+    checked = f'<p><strong>Checked on:</strong> {e(o["checked_on"])} &middot; <a href="/how-we-check.html">What this means</a></p>' if o.get("checked_on") else ""
     note = f'<div class="trust-notice">{e(o["note"])}</div>' if o.get("note") else ""
     how = ""
     if o.get("how_to_apply"):
@@ -92,11 +95,14 @@ for o in ITEMS:
          f'<p>{e(o.get("summary"))}</p><h2>Who can apply</h2>{ul(o.get("eligibility"))}<h2>Documents to prepare</h2>{ul(o.get("documents"))}'
          f'{how}<h2>Official source</h2><p><a class="btn btn-gold" href="{e(o["source_url"])}" rel="noopener" target="_blank">Visit official website</a></p></article></div>')
 
+READY = ('<div class="container"><div class="panel" style="margin-top:28px"><h2>Check that you are ready before you apply</h2>'
+         '<p>Use our free 10-point check to find missing documents and common mistakes.</p>'
+         '<p style="margin-top:12px"><a class="btn btn-gold" href="/funding-ready-guide.html">Start the free check</a></p></div></div>')
 for k, (name, cats) in CATS.items():
     mine = [o for o in ITEMS if o["category"] in cats]
     if mine:
         page(f"{k}.html", f"{name} in South Africa | SA Opportunity Hub", f"{name} with eligibility, documents and official links.",
-             block(f"{name}: open", [o for o in mine if not o["closed"]]) + (block("Closed", [o for o in mine if o["closed"]]) if any(o["closed"] for o in mine) else ""))
+             (READY if k == "funding" else "") + block(f"{name}: open", [o for o in mine if not o["closed"]]) + (block("Closed", [o for o in mine if o["closed"]]) if any(o["closed"] for o in mine) else ""))
 
 home = (ROOT / "scripts/home_extra.html").read_text()
 page("index.html", "SA Opportunity Hub | South African bursaries, learnerships and jobs",
@@ -104,7 +110,7 @@ page("index.html", "SA Opportunity Hub | South African bursaries, learnerships a
      '<section class="hero"><div class="hero-inner"><h1>Your Next Opportunity Starts Here.</h1><p>South African bursaries, learnerships, jobs and funding, with practical application guides.</p></div></section>'
      + block("Open opportunities", [o for o in ITEMS if not o["closed"]]) + home)
 
-pages = [p for p in ["", "checklists.html", "funding-directory.html", "templates.html", "about.html", "contact.html", "privacy.html", "terms.html"]]
+pages = [p for p in ["", "checklists.html", "funding-directory.html", "templates.html", "how-we-check.html", "about.html", "contact.html", "privacy.html", "terms.html"]]
 pages += sorted(p.name for p in ROOT.glob("*-guide.html")) + [f"{k}.html" for k, _ in NAV] + [f'opportunities/{o["slug"]}.html' for o in ITEMS]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<url><loc>{SITE}/{p}</loc></url>\n" for p in pages) + "</urlset>\n")
