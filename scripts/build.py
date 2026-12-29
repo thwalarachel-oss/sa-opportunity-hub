@@ -57,7 +57,7 @@ def page(path, title, desc, body):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2047215573048164" crossorigin="anonymous"></script>
 </head><body>
 <header class="site-header"><div class="nav-inner"><a class="brand" href="/"><img class="brand-logo" src="/logo.png" alt="SA Opportunity Hub"></a>
-<nav class="nav-links">{nav}<a class="nav-link" href="/checklists.html">Checklists</a><a class="nav-link" href="/templates.html">Templates</a><a class="nav-link" href="/funding-directory.html">Funding Directory</a></nav></div></header>
+<nav class="nav-links">{nav}<a class="nav-link" href="/guides.html">Guides</a><a class="nav-link" href="/checklists.html">Checklists</a><a class="nav-link" href="/templates.html">Templates</a><a class="nav-link" href="/funding-directory.html">Funding Directory</a></nav></div></header>
 <main>{body}</main>
 <footer><div class="footer-bottom"><span>&copy; {TODAY.year} SA Opportunity Hub</span><span><a href="/about.html">About</a> &middot; <a href="/how-we-check.html">How we check</a> &middot; <a href="/contact.html">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></span><span>Never pay a fee to apply. Always confirm on the official website.</span></div></footer>
 </body></html>
@@ -112,7 +112,7 @@ page("index.html", "SA Opportunity Hub | South African bursaries, learnerships a
      '<section class="hero"><div class="hero-inner"><h1>Your Next Opportunity Starts Here.</h1><p>South African bursaries, learnerships, jobs and funding, with practical application guides.</p></div></section>'
      + block("Open opportunities", [o for o in ITEMS if not o["closed"]]) + home)
 
-pages = [p for p in ["", "checklists.html", "funding-directory.html", "templates.html", "how-we-check.html", "about.html", "contact.html", "privacy.html", "terms.html"]]
+pages = [p for p in ["", "guides.html", "checklists.html", "funding-directory.html", "templates.html", "how-we-check.html", "about.html", "contact.html", "privacy.html", "terms.html"]]
 pages += sorted(p.name for p in ROOT.glob("*-guide.html")) + [f"{k}.html" for k, _ in NAV] + [f'opportunities/{o["slug"]}.html' for o in ITEMS]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<url><loc>{SITE}/{p}</loc></url>\n" for p in pages) + "</urlset>\n")
