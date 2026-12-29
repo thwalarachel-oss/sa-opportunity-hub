@@ -22,13 +22,16 @@ def to_date(v):
 
 def load():
     checked = json.loads((ROOT / "data/checked.json").read_text())
-    out = []
+    out, seen = [], set()
     for o in json.loads((ROOT / "data/opportunities.json").read_text()):
         o = {**o, **checked.get(o["id"], {})}
         url = o.get("source_url", "")
         if (o.get("status", "Published") != "Published" or o.get("category") == "Guide" or o.get("hold")
                 or not url.startswith("https://") or any(d in url for d in THIRD_PARTY)):
             continue
+        if o["id"] in seen:  # the sheet can repeat an ID
+            continue
+        seen.add(o["id"])
         o["slug"] = re.sub(r"[^a-z0-9-]", "-", o["id"].lower())
         o["date"] = to_date(o.get("deadline"))
         o["closed"] = bool(o["date"] and o["date"] < TODAY)

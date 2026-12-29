@@ -119,5 +119,53 @@
     "how_source": "https://www.gov.za/faq/government-services/how-do-i-register-learnership-if-unemployed",
     "how_source_name": "gov.za",
     "how_read": "29 December 2026"
+  },
+  "isfap-bursary-2027": {
+    "deadline": "2026-10-31",
+    "checked_on": "2026-12-29",
+    "note": "Applications for 2027 closed on 31 October 2026, according to third-party bursary sites. Confirm with ISFAP."
+  },
+  "transnet-bursary-2027": {
+    "deadline": "",
+    "checked_on": "2026-12-29",
+    "note": "We could not confirm a closing date for this bursary, and other sites disagree. Check with Transnet before applying."
+  },
+  "transnet-learnership-2027": {
+    "deadline": "",
+    "checked_on": "2026-12-29",
+    "note": "We could not confirm a closing date. Transnet advertises learnerships by trade, each with its own requirements and date. Read the current advert."
+  },
+  "yes4youth-programme": {
+    "how_to_apply": [
+      "Go to sayouth.mobi, which is zero-rated, and register or log in.",
+      "Open the opportunities shown for your area and choose Apply now. Some ask you to apply on another site.",
+      "For help, call 0800 72 72 72, Monday to Friday, 9am to 4:30pm.",
+      "Registration is free. Never pay anyone for a placement."
+    ],
+    "how_source": "https://www.yes4youth.co.za/faqs/youth",
+    "how_source_name": "the YES youth FAQ",
+    "how_read": "29 December 2026"
+  },
+  "dpsi-gov-jobs-portal": {
+    "how_to_apply": [
+      "Find the post in the latest Public Service Vacancy Circular and note the closing date and reference number.",
+      "Fill in the latest version of the Z83 form. An old version disqualifies you.",
+      "Attach a detailed CV and the copies the advert asks for. Certified copies are only needed if you are shortlisted.",
+      "Send it the way the advert says, before the closing date."
+    ],
+    "how_source": "https://www.sanews.gov.za/south-africa/job-applicants-no-longer-required-attach-certified-copies",
+    "how_source_name": "SAnews",
+    "how_read": "29 December 2026"
+  },
+  "etenders-sa-portal": {
+    "how_to_apply": [
+      "Register your business on the Central Supplier Database at secure.csd.gov.za. You can do this yourself.",
+      "Follow the step-by-step instructions on the CSD site and submit your details for assessment.",
+      "Search the eTender portal and read the whole bid document, including the closing date and required forms.",
+      "Submit your bid the way the document says, before it closes."
+    ],
+    "how_source": "https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government",
+    "how_source_name": "a government FAQ",
+    "how_read": "29 December 2026"
   }
 }
