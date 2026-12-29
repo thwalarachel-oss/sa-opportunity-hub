@@ -401,19 +401,21 @@
     "title": "Aspen Pharmacare Bursaries 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
-    "source_url": "https://www.graduates24.com/bursaries",
-    "summary": "Aspen Pharmacare is inviting South African students to apply for its 2027 undergraduate bursary programme covering pharmacy, commerce, and related scarce-skills degrees at selected institutions.",
+    "deadline": "",
+    "source_url": "https://www.aspenpharma.com/bursary-applications/",
+    "summary": "Aspen Pharmacare's external bursary for 2027 study in fields such as pharmacy, medicine, engineering, accounting, chemistry, microbiology, computer science and data science. It may cover up to 100% of registration and tuition fees and up to 50% of prescribed books.",
     "eligibility": [
       "South African citizen",
-      "Undergraduate student studying an approved degree at a selected South African institution",
-      "Strong academic performance and financial need"
+      "Accepted at an institution on Aspen's approved list",
+      "Studying a qualification on Aspen's list"
     ],
     "documents": [
       "Certified SA ID copy",
-      "Latest academic record or Matric certificate",
-      "Proof of registration or acceptance",
-      "Proof of household income"
+      "Acceptance letter",
+      "Tuition fee quotation or pro forma invoice",
+      "Quotation for prescribed textbooks, if applicable",
+      "Previous year's final results, if you are already studying",
+      "Proof of household income, or an affidavit or UIF proof if parents are not working"
     ],
     "status": "Published"
   },
@@ -422,19 +424,25 @@
     "title": "Armscor External Bursary Scheme 2027 (Engineering, IT & Science)",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Fri Feb 26 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
-    "source_url": "https://www.studentroom.co.za/",
-    "summary": "Armscor, in partnership with the South African defence industry, offers full external bursaries for 2027 studies in Engineering, Information Technology, and Science fields.",
+    "deadline": "2027-02-26",
+    "source_url": "https://armscor.co.za/wp-content/uploads/2026/12/Armscor-External-Bursary-Application-Form-2027.pdf",
+    "summary": "Armscor bursaries for full-time undergraduate study in 2027. Fields are electronic and electrical engineering, mechanical and mechatronics engineering, computer science, IT, cyber security and AI, and human kinetics and ergonomics.",
     "eligibility": [
-      "South African citizen",
-      "Accepted or enrolled in Engineering, IT, or Science studies at an accredited South African university",
-      "Strong academic record"
+      "South African citizen from a previously disadvantaged background",
+      "In Matric in 2026, or Matric completed",
+      "Level 5, 6 or 7 in Maths, Physical Science and English",
+      "Full-time study at a recognised public institution in 2027",
+      "Household income of R1 million a year or less"
     ],
     "documents": [
-      "Certified SA ID copy",
-      "Matric certificate or latest academic transcript",
-      "Proof of university acceptance/registration",
-      "Updated CV"
+      "Completed Armscor application form",
+      "Certified ID copy",
+      "Certified Matric certificate",
+      "Certified full academic record, if already studying",
+      "University acceptance letter or proof of registration",
+      "Certified IDs of parents or guardians",
+      "Proof of their income",
+      "Death certificate, if applicable"
     ],
     "status": "Published"
   },
@@ -486,19 +494,23 @@
     "title": "DSAC Heritage Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
-    "source_url": "https://fundiconnect.co.za/bursaries-2027",
-    "summary": "Department of Sport, Arts and Culture (DSAC) bursaries for students pursuing heritage-related studies including history, archaeology, archives, library science, and museum studies.",
+    "deadline": "2027-01-31",
+    "source_url": "https://www.dsac.gov.za/sites/default/files/basic%20media/bursHer_advert_2027.pdf",
+    "summary": "Department of Sport, Arts and Culture funding of up to R110,000 per student for heritage-related studies, including history, archaeology, archives, library science and museum studies.",
     "eligibility": [
       "South African citizen aged 40 or younger",
-      "Minimum 65% academic average",
-      "Studying or accepted into an approved heritage-related qualification"
+      "Academic average of at least 65%",
+      "Full-time study in a listed heritage field at an accredited institution",
+      "Household income of R350,000 a year or less",
+      "Not employed full-time"
     ],
     "documents": [
-      "Certified SA ID copy",
-      "Latest academic transcript or Matric results",
-      "Proof of admission/registration",
-      "Motivation letter"
+      "Certified copy of a valid SA ID",
+      "Signed proof of registration or provisional acceptance on a letterhead, not a screenshot",
+      "Certified Matric certificate and latest results",
+      "Certified proof of household income, with a payslip no older than 3 months",
+      "Affidavit confirming that the salary documents are genuine",
+      "Proof of disability, if applicable"
     ],
     "status": "Published"
   },

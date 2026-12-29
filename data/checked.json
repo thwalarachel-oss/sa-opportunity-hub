@@ -422,5 +422,74 @@
     "how_source": "https://www.edupstairs.org/national-treasury-has-48-graduate-internships-for-2027-even-journalism-graduates-can-apply/",
     "how_source_name": "an Edupstairs guide",
     "how_read": "29 December 2026"
+  },
+  "aspen-bursaries-2027": {
+    "checked_on": "2026-12-29",
+    "note": "No official closing date was found. Some sites report 31 January 2027, so apply early. Funding is for one academic year at a time and is not guaranteed. We used published reports for these details, so confirm them on Aspen's bursary page.",
+    "checked_sources": [
+      {
+        "name": "Linkon: Aspen Bursary 2027",
+        "url": "https://www.linkon.co.za/aspen-bursary-2027-a-powerful-opportunity/"
+      },
+      {
+        "name": "StudentRoom",
+        "url": "https://www.studentroom.co.za/aspen-pharmacare-bursaries-2027-up-to-100-tuition-fees/"
+      }
+    ],
+    "how_to_apply": [
+      "Open Aspen's bursary page and check that your institution and qualification are on its lists.",
+      "Prepare every document. Incomplete applications cannot be processed.",
+      "Complete the online application form linked from Aspen's page.",
+      "Save your confirmation. Never pay anyone to apply."
+    ],
+    "how_source": "https://www.linkon.co.za/aspen-bursary-2027-a-powerful-opportunity/",
+    "how_source_name": "a Linkon guide",
+    "how_read": "29 December 2026"
+  },
+  "armscor-external-bursary-2027": {
+    "checked_on": "2026-12-29",
+    "note": "Reported to close on 26 February 2027. There is no online portal: you apply by email or post. We used published reports for these details, so read the official form before you apply.",
+    "checked_sources": [
+      {
+        "name": "EduFunds SA",
+        "url": "https://www.edufunds.co.za/armscor-bursary-south-africa-2027/"
+      },
+      {
+        "name": "StudentRoom",
+        "url": "https://www.studentroom.co.za/armscor-external-bursaries-2027-for-engineering-it-and-science-students/"
+      }
+    ],
+    "how_to_apply": [
+      "Download and complete the 2027 application form using the button below.",
+      "Email it with your documents to bursaries@armscor.co.za. Use the subject line: Armscor Bursary Application - [Your Qualification].",
+      "Or post it to: Senior Manager: Learning & Organisation Development, Armscor LTD, Private Bag X337, Pretoria, 0001.",
+      "Shortlisted candidates are contacted within 2 weeks of the closing date."
+    ],
+    "how_source": "https://www.edufunds.co.za/armscor-bursary-south-africa-2027/",
+    "how_source_name": "an EduFunds SA guide",
+    "how_read": "29 December 2026"
+  },
+  "dsac-heritage-bursary-2027": {
+    "checked_on": "2026-12-29",
+    "note": "Reported to close on 31 January 2027. Certified copies must be no older than 3 months. If you have not heard back by 31 March 2027, treat your application as unsuccessful. We used published reports for these details, so read the official advert before you apply.",
+    "checked_sources": [
+      {
+        "name": "Bursaries South Africa",
+        "url": "https://bursaries-southafrica.co.za/dsac-heritage-related-studies-bursary-2027/"
+      },
+      {
+        "name": "StudentRoom",
+        "url": "https://www.studentroom.co.za/department-of-sport-arts-and-culture-dsac-heritage-bursaries-2027/"
+      }
+    ],
+    "how_to_apply": [
+      "Open the official advert using the button below and check that your field is listed.",
+      "Get your proof of registration or acceptance on a letterhead.",
+      "Prepare all the documents.",
+      "Apply on the department's online platform before 31 January 2027. Never pay anyone to apply."
+    ],
+    "how_source": "https://bursaries-southafrica.co.za/dsac-heritage-related-studies-bursary-2027/",
+    "how_source_name": "a Bursaries South Africa guide",
+    "how_read": "29 December 2026"
   }
 }
