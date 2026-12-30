@@ -6034,5 +6034,174 @@
       "Cover letter"
     ],
     "status": "Published"
+  },
+  {
+    "id": "women-in-it-bursary-2027",
+    "title": "Women in IT (WIIT) Bursary 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-15",
+    "source_url": "https://womeninit.org.za/bursary-programme/",
+    "summary": "For women studying ICT full-time in 2027. Helps with tuition and registration, prescribed books, accredited accommodation and a once-off laptop where needed.",
+    "eligibility": [
+      "Woman who is a South African citizen or permanent resident",
+      "Registered or accepted full-time for an accredited ICT qualification",
+      "Average of at least 65% in your latest academic year",
+      "Can prove financial need",
+      "No other bursary"
+    ],
+    "documents": [
+      "ID or permanent residence permit, certified in the last 3 months",
+      "Proof of enrolment or acceptance for 2027",
+      "Latest academic transcript",
+      "Signed motivation letter of one page or less",
+      "Proof of financial need"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "rosond-bursary-2027",
+    "title": "Rosond Bursary Programme 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-15",
+    "source_url": "https://rosond.com/training/",
+    "summary": "Undergraduate bursary from a drilling company, with mentorship and vacation work. Fields include trades, engineering, mining, geology, IT, data science, finance, supply chain, HR, environmental management and safety.",
+    "eligibility": [
+      "Aged 18 to 30",
+      "Undergraduate student at a South African institution",
+      "Academic average above 60%",
+      "Studying in one of the supported fields"
+    ],
+    "documents": [
+      "SA ID",
+      "Matric certificate",
+      "Latest academic transcript",
+      "Proof of admission or registration",
+      "CV",
+      "Motivation letter",
+      "Proof of residence"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "avemel-empowered-bursary-2027",
+    "title": "Avemel Group EmpowerED Bursary 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-15",
+    "source_url": "https://avemelgroup.com/avemel-group-empowered-bursary-scheme/",
+    "summary": "First-year tuition help for students in supply chain and logistics, finance and administration, or IT. You must be willing to work in Durban after you graduate.",
+    "eligibility": [
+      "Starting first year at a recognised tertiary institution in 2027",
+      "Accepted or provisionally accepted",
+      "Willing to work at Avemel in Durban for a period equal to the funding"
+    ],
+    "documents": [
+      "Certified SA ID copy",
+      "Latest academic results",
+      "Acceptance or provisional acceptance letter",
+      "First-year fee statement, if already enrolled",
+      "CV (optional)"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "bakubung-platinum-bursary-2027",
+    "title": "Bakubung Platinum Mine Bursary 2027 (Ledig and Phatsima)",
+    "category": "Bursary",
+    "province": "North West",
+    "deadline": "2027-01-14",
+    "source_url": "https://wesizwe.co.za/wp-content/uploads/2026/12/BPM-BURSARY.pdf",
+    "summary": "Nine full-study bursaries for residents of Ledig and Phatsima in mining, engineering, rock engineering, human resources, health and safety, supply chain and law. Hand delivery only.",
+    "eligibility": [
+      "South African citizen",
+      "Permanent resident of Ledig or Phatsima",
+      "Accepted or provisionally accepted for full-time undergraduate study at a university or TVET college",
+      "No other full bursary"
+    ],
+    "documents": [
+      "CV",
+      "Motivation letter naming your field",
+      "Certified SA ID",
+      "Grade 11 or Grade 12 results",
+      "Academic transcript, if studying",
+      "Acceptance letter",
+      "Letter of good conduct from your school principal",
+      "Proof of residence"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "dwarsrivier-chrome-bursary-2027",
+    "title": "Dwarsrivier Chrome Mine Bursary 2027",
+    "category": "Bursary",
+    "province": "Limpopo",
+    "deadline": "2027-01-17",
+    "source_url": "https://dwarsriviermine.simplify.hr/Vacancy/201799",
+    "summary": "Degree bursary for geology, rock engineering, metallurgy, and mining, chemical, electrical or electronic engineering. Covers tuition, registration, books, accommodation and meals.",
+    "eligibility": [
+      "South African citizen with Grade 12",
+      "Bachelor's pass, for matriculants",
+      "Accepted for 2027 in one of the seven fields, or already studying one"
+    ],
+    "documents": [
+      "Application form",
+      "SA ID copy",
+      "Grade 12 results",
+      "Tertiary record, if studying",
+      "Acceptance letter",
+      "Certified copy of parent or guardian's ID",
+      "Proof of address",
+      "CV"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "vhembe-mayor-bursary-2027",
+    "title": "Vhembe District Executive Mayor's Bursary 2027",
+    "category": "Bursary",
+    "province": "Limpopo",
+    "deadline": "2027-01-22",
+    "source_url": "https://vhembe.gov.za/general-documents/",
+    "summary": "Tuition and study materials for financially needy students from Musina, Makhado, Thulamela and Collins Chabane who are taking a diploma or bachelor's degree.",
+    "eligibility": [
+      "Lives in Vhembe District",
+      "In financial need, with academic potential",
+      "Current matriculant or tertiary student"
+    ],
+    "documents": [
+      "Completed 2027 bursary form",
+      "Certified Grade 12 June results or academic record",
+      "Certified ID or birth certificates for you and your parents",
+      "Affidavit from unemployed parents, if this applies",
+      "Principal's reference letter, for Grade 12s",
+      "Proof of residence from a headman, civic or SANCO"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "knysna-mayoral-bursary-2027",
+    "title": "Knysna Mayoral Bursary 2027",
+    "category": "Bursary",
+    "province": "Western Cape",
+    "deadline": "2027-01-29",
+    "source_url": "https://www.knysna.gov.za/news/notices/attachment/mayoral-bursary-advert-2027/",
+    "summary": "Help with tuition and books for full-time students who live in the Greater Knysna area. Open to Grade 12s and current students at a university, college or TVET college.",
+    "eligibility": [
+      "South African citizen",
+      "Lives in the Greater Knysna Municipal Area",
+      "Studying full-time in 2027 at a SAQA-accredited institution"
+    ],
+    "documents": [
+      "Completed application form",
+      "CV and cover letter",
+      "Latest Grade 12 or exam results",
+      "2027 acceptance letter",
+      "Institution's banking details on a bank letterhead",
+      "Certified ID copy",
+      "Affidavit of parents' combined income"
+    ],
+    "status": "Published"
   }
 ]
