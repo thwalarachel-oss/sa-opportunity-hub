@@ -10,7 +10,31 @@
     "note": "Sasol's media release of 2 April 2026 gives 17 May 2026 as the closing date for 2027 study."
   },
   "funza-lushaka-2027": {
-    "hold": "Sources disagree on the closing date"
+    "source_url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx",
+    "deadline": "2027-01-31",
+    "summary": "Government bursary for people studying to become teachers. Covers tuition, accommodation or transport, meals, learning materials and teaching practice support.",
+    "eligibility": [
+      "Under 30 years old",
+      "Matric with a bachelor pass, or meets university entry requirements",
+      "First-time applicant (returning students closed on 30 November 2026)"
+    ],
+    "checked_on": "2026-12-30",
+    "note": "31 January 2027 is the closing date for first-time applicants, according to the Department of Basic Education.",
+    "checked_sources": [
+      {
+        "name": "Department of Basic Education",
+        "url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
+      }
+    ],
+    "how_to_apply": [
+      "Apply for a teaching qualification at a public university.",
+      "Apply for the bursary online at https://www.eservices.gov.za.",
+      "Submit by 31 January 2027 and keep your confirmation.",
+      "For help, phone 012 357 3000 or email enquiries.funzalushaka@dbe.gov.za. Never pay anyone to apply."
+    ],
+    "how_source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx",
+    "how_source_name": "the Department of Basic Education's 2027 notice",
+    "how_read": "30 December 2026"
   },
   "sef-small-business": {
     "hold": "sefa is now part of SEDFA; rewrite before publishing"
@@ -491,5 +515,117 @@
     "how_source": "https://bursaries-southafrica.co.za/dsac-heritage-related-studies-bursary-2027/",
     "how_source_name": "a Bursaries South Africa guide",
     "how_read": "29 December 2026"
+  },
+  "cticc-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "The advert does not state a maximum amount, or whether accommodation, meals or transport are covered. We used a published report for these details, so read the official advert before you apply.",
+    "checked_sources": [
+      {
+        "name": "Edupstairs",
+        "url": "https://www.edupstairs.org/cticc-bursary-programme-2027/"
+      },
+      {
+        "name": "ApplyScholars",
+        "url": "https://applyscholars.com/cticc-bursaries-2027/"
+      }
+    ],
+    "how_to_apply": [
+      "Open the official advert using the button below and use its link to the application form.",
+      "Complete the form and attach every document.",
+      "Email it to the address given in the official advert. The address reported is cticcbursary@ttibursaries.co.za, which is not a CTICC address, so check that it matches the advert.",
+      "Send it by 11 January 2027. Never pay anyone to apply."
+    ],
+    "how_source": "https://www.edupstairs.org/cticc-bursary-programme-2027/",
+    "how_source_name": "an Edupstairs guide",
+    "how_read": "30 December 2026"
+  },
+  "master-builders-wc-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "Tuition only. Accommodation, books and transport are not covered. Preference goes to employees of member companies and their families. We used a published report for these details, so confirm them on the official form.",
+    "checked_sources": [
+      {
+        "name": "Edupstairs",
+        "url": "https://www.edupstairs.org/master-builders-bursary-2027-western-cape/"
+      },
+      {
+        "name": "ApplyScholars",
+        "url": "https://applyscholars.com/mbadt-bursary-2027/"
+      }
+    ],
+    "how_to_apply": [
+      "Download the official form using the button below.",
+      "Complete and sign it. If you are under 21, a parent or guardian must sign the affidavit before a Commissioner of Oaths.",
+      "Attach certified copies, not originals.",
+      "Email it to benjamin@mbawc.org.za, or hand it in at the MBAWC office, Belmont Square, Rondebosch. For help, phone 021 685 2625.",
+      "Submit by 15 January 2027. Never pay anyone to apply."
+    ],
+    "how_source": "https://www.edupstairs.org/master-builders-bursary-2027-western-cape/",
+    "how_source_name": "an Edupstairs guide",
+    "how_read": "30 December 2026"
+  },
+  "two-rivers-platinum-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "The mine has not said what the bursary pays. 16 January 2027 is a Saturday, so send your application during the week before. We used published reports for these details, so read the official advert first.",
+    "checked_sources": [
+      {
+        "name": "Nasi",
+        "url": "https://www.nasi-ispani.co.za/two-rivers-platinum-bursary-2027/"
+      },
+      {
+        "name": "Edupstairs",
+        "url": "https://www.edupstairs.org/two-rivers-platinum-bursary-programme-2027/"
+      }
+    ],
+    "how_to_apply": [
+      "Combine your documents into one PDF.",
+      "Email it to talent@trp.co.za with the reference HR/146/26 and your field in the subject line.",
+      "Send it before 16 January 2027. Late applications are not considered.",
+      "Never pay anyone to apply."
+    ],
+    "how_source": "https://www.nasi-ispani.co.za/two-rivers-platinum-bursary-2027/",
+    "how_source_name": "a Nasi guide",
+    "how_read": "30 December 2026"
+  },
+  "ccbsa-study-buddy-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "The application portal's wording is reported to still refer to 2026, so confirm the year and closing date there. If you already have NSFAS or other funding, say so in your application. We used published reports for these details.",
+    "checked_sources": [
+      {
+        "name": "Edupstairs",
+        "url": "https://www.edupstairs.org/coca-cola-ccbsa-bursary-programme-2027/"
+      },
+      {
+        "name": "ApplyScholars",
+        "url": "https://applyscholars.com/ccbsa-study-buddy-fund-bursary-2027/"
+      }
+    ],
+    "how_to_apply": [
+      "Open the official portal using the button below and create a profile.",
+      "Check that your field of study and year are accepted.",
+      "Upload the documents that the portal asks for.",
+      "Submit by 24 January 2027 and keep your confirmation. Never pay anyone to apply."
+    ],
+    "how_source": "https://www.edupstairs.org/coca-cola-ccbsa-bursary-programme-2027/",
+    "how_source_name": "an Edupstairs guide",
+    "how_read": "30 December 2026"
+  },
+  "rebelleion-internship-term1-2027": {
+    "checked_on": "2026-12-30",
+    "note": "This internship is unpaid, so budget for transport and living costs. Applications close at 18:00 on 15 January 2027. The company's poster also lists two Cape Town places, but its careers page describes only Johannesburg, so ask before you apply for Cape Town.",
+    "checked_sources": [
+      {
+        "name": "Rebelleion careers page",
+        "url": "https://rebelleion.co/careers"
+      }
+    ],
+    "how_to_apply": [
+      "Email your CV and cover letter to careers@rebelleion.co with the subject \"2027 Internship, Term 1\".",
+      "If you are selected, you will be emailed the full application form.",
+      "Interviews are planned for 25 to 27 January 2027, with decisions on 28 January.",
+      "Never pay anyone to apply."
+    ],
+    "how_source": "https://rebelleion.co/careers",
+    "how_source_name": "Rebelleion's careers page",
+    "how_read": "30 December 2026"
   }
 }
