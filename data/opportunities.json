@@ -4,7 +4,7 @@
     "title": "Sasol Engineering Bursary",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "Sun May 17 2026 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.sasolbursaries.com/",
     "summary": "Full-time bursary covering tuition, accommodation, and book allowance for South African students pursuing engineering degrees.",
     "eligibility": [
@@ -41,7 +41,7 @@
     "title": "NSFAS Bursary Scheme",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "Sat Oct 31 2026 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.nsfas.org.za/",
     "summary": "Government-funded bursary covering tuition, accommodation, transport, and living allowances for qualifying South African students at public universities and TVET colleges.",
     "eligibility": [
@@ -82,7 +82,7 @@
     "title": "Eskom Artisan & Technical Learnerships",
     "category": "Learnership",
     "province": "National",
-    "deadline": "Sun Feb 28 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "",
     "source_url": "https://www.eskom.co.za/careers/",
     "summary": "Structured technical training combining classroom theory with practical workplace experience in electrical, mechanical, and instrumentation trades.",
     "eligibility": [
@@ -138,7 +138,7 @@
       "6 months bank statements",
       "Certified IDs of directors"
     ],
-    "status": "Published"
+    "status": "Pending Verification"
   },
   {
     "id": "sayouth-entry-jobs",
@@ -323,7 +323,7 @@
   },
   {
     "id": "bankseta-banking-finance-programmes",
-    "title": "BANKSETA Banking, Finance & Insurance Learnerships",
+    "title": "BANKSETA Banking & Finance Learnerships",
     "category": "Learnership",
     "province": "National",
     "deadline": "",
@@ -424,7 +424,7 @@
     "title": "Armscor External Bursary Scheme 2027 (Engineering, IT & Science)",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-02-26",
+    "deadline": "Fri Feb 26 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://armscor.co.za/wp-content/uploads/2026/12/Armscor-External-Bursary-Application-Form-2027.pdf",
     "summary": "Armscor bursaries for full-time undergraduate study in 2027. Fields are electronic and electrical engineering, mechanical and mechatronics engineering, computer science, IT, cyber security and AI, and human kinetics and ergonomics.",
     "eligibility": [
@@ -451,7 +451,7 @@
     "title": "National Treasury 24-Month Graduate Internship Programme 2027",
     "category": "Internship",
     "province": "Gauteng and Western Cape",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://erecruitment.treasury.gov.za/eRecruitment/",
     "summary": "National Treasury is offering 48 paid graduate internships, 47 in Pretoria and one in Cape Town, from 1 April 2027 to 31 March 2029. The stipend is R140,139 a year.",
     "eligibility": [
@@ -487,14 +487,14 @@
       "Updated CV",
       "Proof of residence"
     ],
-    "status": "Published"
+    "status": "Pending Verification"
   },
   {
     "id": "dsac-heritage-bursary-2027",
     "title": "DSAC Heritage Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-31",
+    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.dsac.gov.za/sites/default/files/basic%20media/bursHer_advert_2027.pdf",
     "summary": "Department of Sport, Arts and Culture funding of up to R110,000 per student for heritage-related studies, including history, archaeology, archives, library science and museum studies.",
     "eligibility": [
@@ -533,7 +533,7 @@
       "Proof of university registration or acceptance",
       "Proof of household income"
     ],
-    "status": "Published"
+    "status": "Pending Verification"
   },
   {
     "id": "outsourcing-call-centre-learnership-2027",
@@ -553,7 +553,7 @@
       "Matric certificate",
       "Updated CV"
     ],
-    "status": "Published"
+    "status": "Pending Verification"
   },
   {
     "id": "nsfas-application-checklist-2027",
@@ -1714,7 +1714,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.sars.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/sars-tax-guide.html",
     "summary": "Step-by-step overview of registering on SARS eFiling and obtaining a Tax Compliance Status (TCS) PIN for tenders and funding.",
     "eligibility": [
       "South African taxpayers and registered businesses"
@@ -1723,7 +1723,7 @@
       "SA ID or CIPC registration",
       "Banking details"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "csd-registration-guide",
@@ -1731,7 +1731,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://secure.csd.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/csd-guide.html",
     "summary": "Practical guide to registering your business on CSD to bid for South African government tenders and RFQs.",
     "eligibility": [
       "CIPC-registered companies and sole proprietors"
@@ -1742,7 +1742,7 @@
       "Director IDs",
       "SARS tax number"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "interview-prep-guide",
@@ -1750,7 +1750,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "source_url": "https://www.saopportunity.co.za/interview-guide.html",
     "summary": "Checklist covering common South African interview questions, STAR answers, dress code, and follow-up etiquette.",
     "eligibility": [
       "All job seekers, graduates, and learnership applicants"
@@ -1760,7 +1760,7 @@
       "Copy of job advert",
       "Certified documents if requested"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "exxaro-bursary",
@@ -2281,7 +2281,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.sars.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/sars-tax-guide.html",
     "summary": "Quick guide explaining how South African individuals and new businesses register for an income tax number.",
     "eligibility": [
       "SA citizens, residents, and registered businesses"
@@ -2291,7 +2291,7 @@
       "Proof of address",
       "Banking details"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "z83-form-guide",
@@ -2299,7 +2299,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.dpsa.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/z83-form-guide.html",
     "summary": "Step-by-step instructions to avoid common mistakes on the South African government Z83 job application form.",
     "eligibility": [
       "All applicants applying for South African public service vacancies"
@@ -2309,7 +2309,7 @@
       "Detailed CV",
       "Job circular reference number"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "business-plan-guide-sa",
@@ -2317,7 +2317,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.sefa.org.za/",
+    "source_url": "https://www.saopportunity.co.za/business-plan-guide.html",
     "summary": "Practical outline covering executive summary, market research, and financial projections for NYDA/sefa/IDC funding.",
     "eligibility": [
       "Aspiring and existing South African entrepreneurs"
@@ -2325,7 +2325,7 @@
     "documents": [
       "None required—basic financial numbers and business concept"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "absa-bursary",
@@ -2844,7 +2844,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.thedtic.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/bbbee-affidavit-guide.html",
     "summary": "Guide for Exempted Micro Enterprises (EMEs) with turnover under R10m to complete a free B-BBEE affidavit.",
     "eligibility": [
       "South African EMEs and qualifying small businesses"
@@ -2854,7 +2854,7 @@
       "Annual turnover figure",
       "Commissioner of Oaths stamp"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "sbd-forms-guide",
@@ -2862,7 +2862,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.etenders.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/sbd-forms-guide.html",
     "summary": "Practical walkthrough of SBD 1, SBD 4, and SBD 6.1 forms required for South African government tenders.",
     "eligibility": [
       "CSD-registered suppliers bidding on government tenders"
@@ -2872,7 +2872,7 @@
       "Company details",
       "Director ID numbers"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "cover-letter-sa-guide",
@@ -2880,7 +2880,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.saopportunity.co.za/motivation-letter-guide.html",
+    "source_url": "https://www.saopportunity.co.za/cover-letter-guide.html",
     "summary": "Short structure and email template for introducing your CV to South African hiring managers.",
     "eligibility": [
       "All job seekers, graduates, and learnership applicants"
@@ -2889,7 +2889,7 @@
       "Updated CV",
       "Job advert reference number"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "dpsa-bursary-portal",
@@ -3408,7 +3408,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.labour.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/coida-guide.html",
     "summary": "Step-by-step guide to registering with the Compensation Fund and downloading your Letter of Good Standing.",
     "eligibility": [
       "South African employers bidding on tenders or hiring staff"
@@ -3418,7 +3418,7 @@
       "Director IDs",
       "Payroll estimate"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "municipal-supplier-guide",
@@ -3426,7 +3426,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://secure.csd.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/csd-guide.html",
     "summary": "Checklist explaining how CSD links to municipal supplier databases for local government RFQs.",
     "eligibility": [
       "CIPC-registered companies and sole proprietors"
@@ -3437,7 +3437,7 @@
       "Bank letter",
       "Municipal proof of address"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "graduate-cv-template-guide",
@@ -3453,7 +3453,7 @@
     "documents": [
       "None required—degree/matric subjects and project details"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "gauteng-city-region-bursary",
@@ -3975,7 +3975,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.sars.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/sars-tax-guide.html",
     "summary": "Quick step-by-step guide to verifying your green compliant status on SARS eFiling for tenders and grants.",
     "eligibility": [
       "South African taxpayers and registered businesses"
@@ -3984,7 +3984,7 @@
       "SARS eFiling login",
       "Tax reference number"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "cipc-annual-returns-guide",
@@ -3992,7 +3992,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.cipc.co.za/",
+    "source_url": "https://www.saopportunity.co.za/cipc-annual-returns-guide.html",
     "summary": "Guide explaining CIPC annual return deadlines, turnover declarations, and keeping your (Pty) Ltd active.",
     "eligibility": [
       "All CIPC-registered South African companies and CCs"
@@ -4002,7 +4002,7 @@
       "Annual turnover figure",
       "Beneficial ownership info"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "ats-cv-tips-guide",
@@ -4018,7 +4018,7 @@
     "documents": [
       "Current CV document in Word or PDF format"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "airports-company-sa-bursary",
@@ -4538,7 +4538,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.etenders.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/rfq-pricing-guide.html",
     "summary": "Practical guide explaining cost calculation, delivery, VAT, and margins for SA government RFQs.",
     "eligibility": [
       "CSD-registered SMMEs and sole proprietors"
@@ -4548,7 +4548,7 @@
       "CSD report",
       "Official RFQ specification"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "company-bank-account-guide",
@@ -4556,7 +4556,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.cipc.co.za/",
+    "source_url": "https://www.saopportunity.co.za/business-bank-account-guide.html",
     "summary": "Checklist of documents required to open a (Pty) Ltd business bank account after CIPC registration.",
     "eligibility": [
       "Newly registered South African companies and directors"
@@ -4567,7 +4567,7 @@
       "Proof of address",
       "Tax number"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "matric-rewrite-guide",
@@ -4575,7 +4575,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.education.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/second-chance-matric-guide.html",
     "summary": "How to register for the Department of Basic Education Second Chance Matric rewrite programme.",
     "eligibility": [
       "South African learners wishing to improve Matric results"
@@ -4585,7 +4585,7 @@
       "Previous statement of results",
       "Registration form"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "motsepe-foundation-bursary",
@@ -5108,7 +5108,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.cipc.co.za/",
+    "source_url": "https://www.saopportunity.co.za/cipc-annual-returns-guide.html",
     "summary": "How to submit beneficial ownership declarations on CIPC to keep your company compliant.",
     "eligibility": [
       "All CIPC-registered South African companies and CCs"
@@ -5118,7 +5118,7 @@
       "Director/owner IDs",
       "Shareholding percentages"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "popia-compliance-guide",
@@ -5126,7 +5126,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://inforegulator.org.za/",
+    "source_url": "https://www.saopportunity.co.za/popia-guide.html",
     "summary": "Plain-language guide on customer consent, privacy notices, and protecting personal information.",
     "eligibility": [
       "South African SMMEs, websites, and nonprofits"
@@ -5134,7 +5134,7 @@
     "documents": [
       "None required—basic list of customer data you collect"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "linkedin-sa-jobseekers-guide",
@@ -5142,7 +5142,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.saopportunity.co.za/cv-guide.html",
+    "source_url": "https://www.saopportunity.co.za/linkedin-guide.html",
     "summary": "Quick tips to align your headline, skills, and experience with South African recruiters on LinkedIn.",
     "eligibility": [
       "All South African students, graduates, and professionals"
@@ -5152,7 +5152,7 @@
       "Clear headshot",
       "Current job/study dates"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "mandela-rhodes-scholarship",
@@ -5690,7 +5690,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.cipc.co.za/",
+    "source_url": "https://www.saopportunity.co.za/cipc-guide.html",
     "summary": "Step-by-step guide to checking name availability and reserving a (Pty) Ltd name on CIPC BizPortal.",
     "eligibility": [
       "Aspiring South African business owners"
@@ -5700,7 +5700,7 @@
       "4 proposed company names",
       "CIPC fee payment"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "tvet-college-application-guide",
@@ -5708,7 +5708,7 @@
     "category": "Guide",
     "province": "National",
     "deadline": "",
-    "source_url": "https://www.dhet.gov.za/",
+    "source_url": "https://www.saopportunity.co.za/tvet-college-guide.html",
     "summary": "Overview of NCV and Report 191 programmes, entry requirements, and NSFAS funding at public TVET colleges.",
     "eligibility": [
       "South African learners with Grade 9–12 depending on course"
@@ -5718,14 +5718,14 @@
       "Latest school report",
       "Proof of residence"
     ],
-    "status": "Pending Verification"
+    "status": "Published"
   },
   {
     "id": "transnet-bursary-2027",
     "title": "Transnet Full-Time Bursary Programme",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Feb 28 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "",
     "source_url": "https://www.transnet.net/Career/Bursaries/",
     "summary": "Full-time bursary covering tuition, accommodation, and book allowances for South African students studying engineering, IT, and logistics.",
     "eligibility": [
@@ -5745,7 +5745,7 @@
     "title": "ISFAP Missing Middle Student Funding",
     "category": "Bursary",
     "province": "National",
-    "deadline": "Sun Jan 31 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "Sat Oct 31 2026 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.isfap.org.za/",
     "summary": "Financial aid supporting missing-middle South African students studying critical-skills degrees in fields such as health, engineering, and accounting.",
     "eligibility": [
@@ -5850,7 +5850,7 @@
     "title": "Transnet Artisan & Technical Learnerships",
     "category": "Learnership",
     "province": "National",
-    "deadline": "Mon Mar 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
+    "deadline": "",
     "source_url": "https://www.transnet.net/Career/",
     "summary": "Structured workplace training and trade-test preparation in rail, electrical, mechanical, and diesel fitter trades across South Africa.",
     "eligibility": [
@@ -5926,7 +5926,7 @@
     "title": "CTICC Bursary Programme 2027",
     "category": "Bursary",
     "province": "Western Cape",
-    "deadline": "2027-01-11",
+    "deadline": "Mon Jan 11 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.cticc.co.za/wp-content/uploads/2026/12/external-bursary-application.pdf",
     "summary": "Bursary for Western Cape students in hospitality management, professional cookery, patisserie, conference and events management, or food and beverage management. Covers tuition, registration, textbooks and exam fees.",
     "eligibility": [
@@ -5949,7 +5949,7 @@
     "title": "Master Builders Western Cape (MBADT) Bursary 2027",
     "category": "Bursary",
     "province": "Western Cape",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://admin.mbawc.org.za/images/uploads/courses/pdfs/bursary-applications-2027-54300.pdf",
     "summary": "Tuition funding for full-time construction, civil engineering, quantity surveying and other built environment studies, aimed at students whose household income is too high for NSFAS. No age limit.",
     "eligibility": [
@@ -5974,7 +5974,7 @@
     "title": "Two Rivers Platinum Mine Bursary 2027",
     "category": "Bursary",
     "province": "Limpopo",
-    "deadline": "2027-01-16",
+    "deadline": "Sat Jan 16 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.trp.co.za/career/Advert%20Bursary%20Program.pdf",
     "summary": "Nine bursaries from a platinum mine near Burgersfort: mining engineering (3), metallurgical engineering (2), finance (2), mine survey (1) and information technology (1).",
     "eligibility": [
@@ -5996,7 +5996,7 @@
     "title": "Coca-Cola Beverages SA Study Buddy Fund Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-24",
+    "deadline": "Sun Jan 24 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://studybuddyfund.bridgeapp.co.za/",
     "summary": "Bursary for current university students moving into second or third year. Covers tuition, accommodation, meals and textbooks, with preference for engineering, science and safety management.",
     "eligibility": [
@@ -6020,7 +6020,7 @@
     "title": "Rebelleion Internship 2027, Term 1 (Unpaid)",
     "category": "Internship",
     "province": "Gauteng",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://rebelleion.co/careers",
     "summary": "Unpaid 13-week internship from 1 February to 30 April 2027 in brand strategy, social media, partnerships and new business. Hybrid, with at least 3 days a week in Rosebank, Johannesburg.",
     "eligibility": [
@@ -6040,7 +6040,7 @@
     "title": "Women in IT (WIIT) Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://womeninit.org.za/bursary-programme/",
     "summary": "For women studying ICT full-time in 2027. Helps with tuition and registration, prescribed books, accredited accommodation and a once-off laptop where needed.",
     "eligibility": [
@@ -6064,7 +6064,7 @@
     "title": "Rosond Bursary Programme 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://rosond.com/training/",
     "summary": "Undergraduate bursary from a drilling company, with mentorship and vacation work. Fields include trades, engineering, mining, geology, IT, data science, finance, supply chain, HR, environmental management and safety.",
     "eligibility": [
@@ -6089,7 +6089,7 @@
     "title": "Avemel Group EmpowerED Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-15",
+    "deadline": "Fri Jan 15 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://avemelgroup.com/avemel-group-empowered-bursary-scheme/",
     "summary": "First-year tuition help for students in supply chain and logistics, finance and administration, or IT. You must be willing to work in Durban after you graduate.",
     "eligibility": [
@@ -6111,7 +6111,7 @@
     "title": "Bakubung Platinum Mine Bursary 2027 (Ledig and Phatsima)",
     "category": "Bursary",
     "province": "North West",
-    "deadline": "2027-01-14",
+    "deadline": "Thu Jan 14 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://wesizwe.co.za/wp-content/uploads/2026/12/BPM-BURSARY.pdf",
     "summary": "Nine full-study bursaries for residents of Ledig and Phatsima in mining, engineering, rock engineering, human resources, health and safety, supply chain and law. Hand delivery only.",
     "eligibility": [
@@ -6137,7 +6137,7 @@
     "title": "Dwarsrivier Chrome Mine Bursary 2027",
     "category": "Bursary",
     "province": "Limpopo",
-    "deadline": "2027-01-17",
+    "deadline": "Sun Jan 17 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://dwarsriviermine.simplify.hr/Vacancy/201799",
     "summary": "Degree bursary for geology, rock engineering, metallurgy, and mining, chemical, electrical or electronic engineering. Covers tuition, registration, books, accommodation and meals.",
     "eligibility": [
@@ -6162,7 +6162,7 @@
     "title": "Vhembe District Executive Mayor's Bursary 2027",
     "category": "Bursary",
     "province": "Limpopo",
-    "deadline": "2027-01-22",
+    "deadline": "Fri Jan 22 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://vhembe.gov.za/general-documents/",
     "summary": "Tuition and study materials for financially needy students from Musina, Makhado, Thulamela and Collins Chabane who are taking a diploma or bachelor's degree.",
     "eligibility": [
@@ -6185,7 +6185,7 @@
     "title": "Knysna Mayoral Bursary 2027",
     "category": "Bursary",
     "province": "Western Cape",
-    "deadline": "2027-01-29",
+    "deadline": "Fri Jan 29 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.knysna.gov.za/news/notices/attachment/mayoral-bursary-advert-2027/",
     "summary": "Help with tuition and books for full-time students who live in the Greater Knysna area. Open to Grade 12s and current students at a university, college or TVET college.",
     "eligibility": [
@@ -6209,7 +6209,7 @@
     "title": "NFVF International Film and TV Bursary 2027",
     "category": "Bursary",
     "province": "National",
-    "deadline": "2027-01-06",
+    "deadline": "Wed Jan 06 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://www.nfvf.co.za/international-bursary-applications-for-film-tv-postgraduate-studies-january-2027-intake-one-bursary-available/",
     "summary": "One bursary of up to R320,000 for full-time postgraduate film or television study overseas, starting in January 2027. Covers tuition, accommodation, textbooks, meals and study resources.",
     "eligibility": [
@@ -6237,7 +6237,7 @@
     "title": "John Taolo Gaetsewe Developmental Trust Bursary 2027",
     "category": "Bursary",
     "province": "Northern Cape",
-    "deadline": "2027-01-29",
+    "deadline": "Fri Jan 29 2027 00:00:00 GMT+0200 (South Africa Standard Time)",
     "source_url": "https://jtgaspire.co.za/",
     "summary": "For students in financial need who live in the John Taolo Gaetsewe District and are studying, or plan to study, at a public university. Reported to be open to any field of study.",
     "eligibility": [
