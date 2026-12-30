@@ -5920,5 +5920,119 @@
       "Matric certificate or latest transcript"
     ],
     "status": "Published"
+  },
+  {
+    "id": "cticc-bursary-2027",
+    "title": "CTICC Bursary Programme 2027",
+    "category": "Bursary",
+    "province": "Western Cape",
+    "deadline": "2027-01-11",
+    "source_url": "https://www.cticc.co.za/wp-content/uploads/2026/12/external-bursary-application.pdf",
+    "summary": "Bursary for Western Cape students in hospitality management, professional cookery, patisserie, conference and events management, or food and beverage management. Covers tuition, registration, textbooks and exam fees.",
+    "eligibility": [
+      "South African citizen",
+      "Lives in the Western Cape",
+      "Registered or accepted for an NQF-aligned qualification in one of the five fields",
+      "Average of 65% or more in latest results"
+    ],
+    "documents": [
+      "Completed application form",
+      "Proof of registration or acceptance",
+      "Previous academic results",
+      "Copy of SA ID",
+      "Proof of address"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "master-builders-wc-bursary-2027",
+    "title": "Master Builders Western Cape (MBADT) Bursary 2027",
+    "category": "Bursary",
+    "province": "Western Cape",
+    "deadline": "2027-01-15",
+    "source_url": "https://admin.mbawc.org.za/images/uploads/courses/pdfs/bursary-applications-2027-54300.pdf",
+    "summary": "Tuition funding for full-time construction, civil engineering, quantity surveying and other built environment studies, aimed at students whose household income is too high for NSFAS. No age limit.",
+    "eligibility": [
+      "South African citizen who completed school in the Western Cape",
+      "Accepted for full-time study in 2027 at a Western Cape institution",
+      "Combined household income of R350 000 to R600 000 a year",
+      "Not funded by NSFAS, a SETA or another bursary"
+    ],
+    "documents": [
+      "Completed application form",
+      "Certified copy of SA ID",
+      "Latest results",
+      "Proof of acceptance or registration",
+      "Signed affidavit",
+      "Motivation letter",
+      "Proof of household income"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "two-rivers-platinum-bursary-2027",
+    "title": "Two Rivers Platinum Mine Bursary 2027",
+    "category": "Bursary",
+    "province": "Limpopo",
+    "deadline": "2027-01-16",
+    "source_url": "https://www.trp.co.za/career/Advert%20Bursary%20Program.pdf",
+    "summary": "Nine bursaries from a platinum mine near Burgersfort: mining engineering (3), metallurgical engineering (2), finance (2), mine survey (1) and information technology (1).",
+    "eligibility": [
+      "South African citizen",
+      "Registered or accepted for an NQF level 7 qualification, such as a degree, in one of the listed fields"
+    ],
+    "documents": [
+      "CV",
+      "Certified ID copy",
+      "Proof of residence",
+      "Grade 12 results or academic record",
+      "University acceptance letter",
+      "Affidavit stating that you are unemployed"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "ccbsa-study-buddy-bursary-2027",
+    "title": "Coca-Cola Beverages SA Study Buddy Fund Bursary 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-24",
+    "source_url": "https://studybuddyfund.bridgeapp.co.za/",
+    "summary": "Bursary for current university students moving into second or third year. Covers tuition, accommodation, meals and textbooks, with preference for engineering, science and safety management.",
+    "eligibility": [
+      "South African citizen",
+      "Undergraduate at a South African university, moving into second or third year",
+      "Strong academic record"
+    ],
+    "documents": [
+      "SA ID",
+      "Proof of university registration",
+      "Academic transcript",
+      "Matric results",
+      "Proof of household income",
+      "Proof of residence",
+      "CV"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "rebelleion-internship-term1-2027",
+    "title": "Rebelleion Internship 2027, Term 1 (Unpaid)",
+    "category": "Internship",
+    "province": "Gauteng",
+    "deadline": "2027-01-15",
+    "source_url": "https://rebelleion.co/careers",
+    "summary": "Unpaid 13-week internship from 1 February to 30 April 2027 in brand strategy, social media, partnerships and new business. Hybrid, with at least 3 days a week in Rosebank, Johannesburg.",
+    "eligibility": [
+      "Available for the full 13 weeks",
+      "Able to attend Johannesburg events, including some evenings and weekends",
+      "Good communication skills and comfortable with Google Workspace",
+      "Interested in talent management, brand strategy, social media or entertainment"
+    ],
+    "documents": [
+      "CV",
+      "Cover letter"
+    ],
+    "status": "Published"
   }
 ]
