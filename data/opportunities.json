@@ -6203,5 +6203,58 @@
       "Affidavit of parents' combined income"
     ],
     "status": "Published"
+  },
+  {
+    "id": "nfvf-international-bursary-2027",
+    "title": "NFVF International Film and TV Bursary 2027",
+    "category": "Bursary",
+    "province": "National",
+    "deadline": "2027-01-06",
+    "source_url": "https://www.nfvf.co.za/international-bursary-applications-for-film-tv-postgraduate-studies-january-2027-intake-one-bursary-available/",
+    "summary": "One bursary of up to R320,000 for full-time postgraduate film or television study overseas, starting in January 2027. Covers tuition, accommodation, textbooks, meals and study resources.",
+    "eligibility": [
+      "South African citizen or permanent resident",
+      "Accepted or enrolled at an accredited overseas institution, starting in January 2027",
+      "Programme is not offered at any South African institution",
+      "Excellent academic record",
+      "Can prove financial need"
+    ],
+    "documents": [
+      "Covering letter with a detailed motivation",
+      "Acceptance letter or proof of enrolment",
+      "Programme outline",
+      "Certified ID or proof of permanent residence",
+      "Certified undergraduate transcripts and qualifications",
+      "Recommendation from a senior industry professional",
+      "2027 tuition breakdown and living-cost estimate",
+      "Proof of financial need",
+      "Proof of any other funding, if this applies"
+    ],
+    "status": "Published"
+  },
+  {
+    "id": "jtg-developmental-trust-bursary-2027",
+    "title": "John Taolo Gaetsewe Developmental Trust Bursary 2027",
+    "category": "Bursary",
+    "province": "Northern Cape",
+    "deadline": "2027-01-29",
+    "source_url": "https://jtgaspire.co.za/",
+    "summary": "For students in financial need who live in the John Taolo Gaetsewe District and are studying, or plan to study, at a public university. Reported to be open to any field of study.",
+    "eligibility": [
+      "South African citizen living in the John Taolo Gaetsewe District",
+      "In matric or has completed matric",
+      "Studying or accepted at an accredited South African public university",
+      "Strong academic record and financial need"
+    ],
+    "documents": [
+      "Certified ID copy",
+      "Certified matric certificate or latest results",
+      "Academic transcript, if studying",
+      "Admission letter",
+      "Parents' or guardians' IDs",
+      "Proof of income, or an affidavit if unemployed",
+      "Proof of residence from the municipality"
+    ],
+    "status": "Published"
   }
 ]

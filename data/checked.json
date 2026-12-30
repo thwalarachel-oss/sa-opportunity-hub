@@ -785,5 +785,50 @@
     "how_source": "https://www.nasi.co.za/knysna-mayoral-bursary-2027/",
     "how_source_name": "a Nasi guide",
     "how_read": "30 December 2026"
+  },
+  "nfvf-international-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "Closes at 17:00. Only one bursary is available. Travel costs, acting and live performance programmes are not covered.",
+    "checked_sources": [
+      {
+        "name": "NFVF",
+        "url": "https://www.nfvf.co.za/international-bursary-applications-for-film-tv-postgraduate-studies-january-2027-intake-one-bursary-available/"
+      }
+    ],
+    "how_to_apply": [
+      "Read the official call using the button below.",
+      "Register and apply online at https://nfvf.praxisgms.co.za.",
+      "Use certified copies dated within the last six months.",
+      "Submit before 17:00 on 6 January 2027. Emailed, late or incomplete applications are not considered.",
+      "For help, phone 011 483 0880 or email training@nfvf.co.za.",
+      "Never pay anyone to apply."
+    ],
+    "how_source": "https://www.nfvf.co.za/international-bursary-applications-for-film-tv-postgraduate-studies-january-2027-intake-one-bursary-available/",
+    "how_source_name": "the NFVF's official call",
+    "how_read": "30 December 2026"
+  },
+  "jtg-developmental-trust-bursary-2027": {
+    "checked_on": "2026-12-30",
+    "note": "The Trust's portal confirms the closing date. It also lists an ICT bursary with extra rules: household income below R350 000 a year and an average of at least 65%. Check which one you are applying for.",
+    "checked_sources": [
+      {
+        "name": "JTG Developmental Trust",
+        "url": "https://jtgaspire.co.za/"
+      },
+      {
+        "name": "ZA Bursaries",
+        "url": "https://www.zabursaries.co.za/general-bursaries-south-africa/john-taolo-gaetsewe-developmental-trust-bursary/"
+      }
+    ],
+    "how_to_apply": [
+      "Open the Trust's portal using the button below and register an account.",
+      "Choose the bursary that fits you, complete the form and upload your documents.",
+      "Submit by 29 January 2027.",
+      "For help, phone 053 712 0861, WhatsApp 073 089 4325 or email bursaries@jtgd-trust.co.za.",
+      "Never pay anyone to apply."
+    ],
+    "how_source": "https://jtgaspire.co.za/",
+    "how_source_name": "the Trust's portal",
+    "how_read": "30 December 2026"
   }
 }
