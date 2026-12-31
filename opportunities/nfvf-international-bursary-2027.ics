@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SA Opportunity Hub//EN
+BEGIN:VEVENT
+UID:nfvf-international-bursary-2027@saopportunity.co.za
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes today: NFVF International Film and TV Bursary 2027
+DESCRIPTION:Check the closing time on the official website. https://www.s
+ aopportunity.co.za/opportunities/nfvf-international-bursary-2027.html
+URL:https://www.saopportunity.co.za/opportunities/nfvf-international-burs
+ ary-2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: NFVF International Film and TV Bursary 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

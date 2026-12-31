@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SA Opportunity Hub//EN
+BEGIN:VEVENT
+UID:armscor-external-bursary-2027@saopportunity.co.za
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Closes today: Armscor External Bursary Scheme 2027 (Engineering\,
+  IT & Science)
+DESCRIPTION:Check the closing time on the official website. https://www.s
+ aopportunity.co.za/opportunities/armscor-external-bursary-2027.html
+URL:https://www.saopportunity.co.za/opportunities/armscor-external-bursar
+ y-2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Armscor External Bursary Scheme 2027 (Engin
+ eering\, IT & Science)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

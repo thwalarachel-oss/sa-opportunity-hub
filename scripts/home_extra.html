@@ -1,36 +1,3 @@
-<div class="container"><div class="section-head"><h2>Application guides</h2></div><ul class="panel"><li><a href="/z83-form-guide.html">Fill in the Z83 form</a></li><li><a href="/second-chance-matric-guide.html">Rewrite matric in 2027</a></li><li><a href="/nsfas-guide.html">Apply for NSFAS</a></li><li><a href="/cv-guide.html">Write a CV</a></li><li><a href="/interview-guide.html">Prepare for an interview</a></li><li><a href="/no-experience-jobs-guide.html">Find a job with no experience</a></li><li><a href="/scam-guide.html">Spot scams</a></li><li><a href="/cipc-guide.html">Register a company</a></li><li><a href="/funding-ready-guide.html">Check if you are ready for funding</a></li><li><a href="/csd-guide.html">Register on the CSD</a></li><li><a href="/guides.html"><strong>See all free guides</strong></a></li></ul><!-- Newsletter -->
-      <div class="panel" style="margin-top:36px;">
-        <div class="section-head" style="margin-bottom:12px;">
-          <div>
-            <h2>Never Miss an Opportunity.</h2>
-            <p>Get weekly South African bursaries, jobs, funding alerts and practical guides.</p>
-          </div>
-        </div>
-        <form id="newsletter-form" style="display:grid; gap:10px; max-width:580px;">
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <input class="input" type="email" id="newsletter-email" required placeholder="you@example.co.za" style="flex:1; min-width:220px;" />
-            <button class="btn btn-gold" type="submit">Subscribe</button>
-          </div>
-          <label style="font-size:12.5px; color:var(--muted); display:flex; align-items:flex-start; gap:8px;">
-            <input type="checkbox" id="popia-consent" required style="margin-top:3px;" />
-            <span>I consent to receiving opportunity alerts in line with POPIA and the <a href="/privacy.html" style="text-decoration:underline;color:var(--deep-navy);">Privacy Policy</a>.</span>
-          </label>
-          <div id="newsletter-status" class="status-banner" role="status"></div>
-       </form>
-        <p style="font-size:13px; color:var(--muted); margin-top:12px;">
-          Prefer instant alerts on your phone?
-          <a href="https://chat.whatsapp.com/EyRrHfeuwVqAD7PsLz4yef" target="_blank" rel="noopener noreferrer" style="color:var(--deep-navy); font-weight:700; text-decoration:underline;">Join our SA Opportunity Hub WhatsApp Community &rarr;</a>
-        </p>
-      </div>
-
-      </div>
-<script>
-document.getElementById('newsletter-form').onsubmit = async ev => {
-  ev.preventDefault();
-  const st = document.getElementById('newsletter-status'), email = document.getElementById('newsletter-email').value.trim();
-  try {
-    await fetch('https://script.google.com/macros/s/AKfycbzPjG0ZHwCIbw-NnwzrpPdrRRnT-kOzAuZCodd2CGc2V8VxT8NONXTTcKwC_wVyY9yh/exec', { method: 'POST', mode: 'no-cors', body: JSON.stringify({ type: 'subscriber', email, consent: true }) });
-    st.className = 'status-banner success'; st.textContent = 'Request sent. Thank you.'; ev.target.reset();
-  } catch (_) { st.className = 'status-banner error'; st.textContent = 'Could not send. Please try again.'; }
-};
-</script>
+<section class="container"><h2>Prepare before you apply</h2><ul class="panel linklist"><li><a href="/learnership-guide.html">Apply for a learnership</a></li><li><a href="/z83-form-guide.html">Fill in the Z83 form</a></li><li><a href="/second-chance-matric-guide.html">Rewrite matric in 2027</a></li><li><a href="/nsfas-guide.html">Apply for NSFAS</a></li><li><a href="/cv-guide.html">Write a CV</a></li><li><a href="/interview-guide.html">Prepare for an interview</a></li><li><a href="/no-experience-jobs-guide.html">Find a job with no experience</a></li><li><a href="/scam-guide.html">Spot scams</a></li><li><a href="/cipc-guide.html">Register a company</a></li><li><a href="/funding-ready-guide.html">Check if you are ready for funding</a></li><li><a href="/tender-guide.html">Find and answer a tender</a></li><li><a href="/csd-guide.html">Register on the CSD</a></li><li><a href="/guides.html"><strong>See all free guides</strong></a></li></ul></section>
+<section class="container slim"><div class="panel stay"><div><h2>Hear about new listings</h2><p>Join our WhatsApp community for updates on your phone.</p><p class="share-row"><a class="btn btn-navy" href="https://chat.whatsapp.com/EyRrHfeuwVqAD7PsLz4yef" target="_blank" rel="noopener">Join on WhatsApp</a></p><p class="opp-meta">You can also follow our <a href="/feed.xml">news feed</a>.</p></div>
+<div><!--signup--><h2>Join the email list</h2><p>Leave your address and we will write to you when email alerts start.</p><form data-send="subscriber" data-thanks="Thank you. You are on the list."><label>Email address<input class="input" type="email" name="email" autocomplete="email" required></label><label class="tick"><input type="checkbox" name="consent" required> <span>You may email me about South African opportunities. I can ask you to remove me at any time. <a href="/privacy.html">Privacy policy</a></span></label><input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn btn-gold" type="submit">Join the list</button><div class="status-banner" role="status"></div></form><!--/signup--></div></div></section>
