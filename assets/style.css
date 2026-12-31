@@ -465,3 +465,19 @@
 .article p,.article ul,.article ol{margin-bottom:12px}.article ul,.article ol{padding-left:22px}.article a{text-decoration:underline}
 .article .tip{background:var(--slate-bg);border-left:4px solid var(--gold);padding:14px 16px;border-radius:8px;margin:14px 0}
 .article-foot{text-align:center}.article-foot a{margin:0 8px}
+
+    /* Listing search, days-left tag and sharing */
+    [hidden] { display: none !important; }
+    .finder { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 12px; }
+    .finder label { font-size: 13px; font-weight: 700; color: var(--deep-navy); display: grid; gap: 4px; min-width: 0; }
+    .finder .input, .finder select { font-size: 16px; min-height: 44px; }
+    .finder-foot { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); }
+    .finder-foot button { background: none; border: 0; color: var(--deep-navy); font-weight: 700; text-decoration: underline; min-height: 44px; cursor: pointer; font-size: 14px; }
+    .days-left { align-self: flex-start; background: var(--amber-bg); color: var(--amber-text); font-size: 12.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+    .finder-wrap { padding-bottom: 0; }
+    .share-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    @media (max-width: 760px) {
+      .finder { grid-template-columns: 1fr 1fr; }
+      .finder label:first-child { grid-column: 1 / -1; }
+      .nav-links { flex-wrap: nowrap !important; overflow-x: auto; max-width: 100%; }
+    }
