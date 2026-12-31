@@ -1,0 +1,8 @@
+scripts
+.github
+README.md
+data/opportunities.json
+data/checked.json
+data/details.json
+data/first_seen.json
+data/site.json

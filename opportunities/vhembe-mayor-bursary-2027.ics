@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SA Opportunity Hub//EN
+BEGIN:VEVENT
+UID:vhembe-mayor-bursary-2027@saopportunity.co.za
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Closes today: Vhembe District Executive Mayor's Bursary 2027
+DESCRIPTION:Check the closing time on the official website. https://www.s
+ aopportunity.co.za/opportunities/vhembe-mayor-bursary-2027.html
+URL:https://www.saopportunity.co.za/opportunities/vhembe-mayor-bursary-20
+ 27.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Vhembe District Executive Mayor's Bursary 2
+ 027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

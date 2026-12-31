@@ -1,0 +1,317 @@
+{
+ "sasol-eng-2027": {
+  "org": "Sasol",
+  "check": "official",
+  "levels": [
+   "matric"
+  ]
+ },
+ "nsfas-2027": {
+  "org": "NSFAS",
+  "check": "official",
+  "levels": [
+   "matric",
+   "tvet",
+   "student"
+  ]
+ },
+ "funza-lushaka-2027": {
+  "org": "Department of Basic Education",
+  "check": "official",
+  "levels": [
+   "matric"
+  ],
+  "age": [
+   null,
+   29
+  ]
+ },
+ "eskom-learnerships-2027": {
+  "org": "Eskom",
+  "check": "general",
+  "levels": [
+   "matric",
+   "tvet"
+  ]
+ },
+ "nyda-grant-programme": {
+  "org": "National Youth Development Agency",
+  "check": "official",
+  "levels": [
+   "any"
+  ],
+  "age": [
+   18,
+   35
+  ]
+ },
+ "sayouth-entry-jobs": {
+  "org": "SA Youth",
+  "check": "official",
+  "levels": [
+   "any"
+  ],
+  "age": [
+   18,
+   34
+  ]
+ },
+ "essa-labour-database": {
+  "org": "Department of Employment and Labour",
+  "check": "official",
+  "levels": [
+   "any"
+  ]
+ },
+ "mqa-mining-learnerships-bursaries": {
+  "org": "Mining Qualifications Authority",
+  "check": "general",
+  "levels": [
+   "matric",
+   "tvet",
+   "graduate"
+  ]
+ },
+ "merseta-artisan-engineering-apprenticeships": {
+  "org": "merSETA",
+  "check": "general",
+  "levels": [
+   "matric",
+   "tvet"
+  ]
+ },
+ "ewseta-energy-water-skills": {
+  "org": "EWSETA",
+  "check": "general",
+  "levels": [
+   "any"
+  ]
+ },
+ "bankseta-banking-finance-programmes": {
+  "org": "BANKSETA",
+  "check": "general",
+  "levels": [
+   "matric",
+   "graduate"
+  ]
+ },
+ "agriseta-agriculture-opportunities": {
+  "org": "AgriSETA",
+  "check": "general",
+  "levels": [
+   "any",
+   "graduate"
+  ]
+ },
+ "hwseta-healthcare-social-dev": {
+  "org": "HWSETA",
+  "check": "general",
+  "levels": [
+   "matric"
+  ]
+ },
+ "wrseta-retail-wholesale-learnerships": {
+  "org": "W&RSETA",
+  "check": "general",
+  "levels": [
+   "matric"
+  ]
+ },
+ "aspen-bursaries-2027": {
+  "org": "Aspen Pharmacare",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "armscor-external-bursary-2027": {
+  "org": "Armscor",
+  "check": "reports",
+  "levels": [
+   "matric"
+  ]
+ },
+ "national-treasury-internship-2027": {
+  "org": "National Treasury",
+  "check": "reports",
+  "levels": [
+   "graduate"
+  ]
+ },
+ "dsac-heritage-bursary-2027": {
+  "org": "Department of Sport, Arts and Culture",
+  "check": "reports",
+  "levels": [
+   "student"
+  ],
+  "age": [
+   null,
+   40
+  ]
+ },
+ "transnet-bursary-2027": {
+  "org": "Transnet",
+  "check": "general",
+  "levels": [
+   "matric",
+   "student"
+  ]
+ },
+ "isfap-bursary-2027": {
+  "org": "ISFAP",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "dpsi-gov-jobs-portal": {
+  "org": "Department of Public Service and Administration",
+  "check": "official",
+  "levels": [
+   "any"
+  ]
+ },
+ "etenders-sa-portal": {
+  "org": "National Treasury",
+  "check": "official",
+  "levels": []
+ },
+ "sedfa-business-support": {
+  "org": "SEDFA",
+  "check": "reports",
+  "levels": []
+ },
+ "dtic-incentives-grant": {
+  "org": "Department of Trade, Industry and Competition",
+  "check": "reports",
+  "levels": []
+ },
+ "transnet-learnership-2027": {
+  "org": "Transnet",
+  "check": "general",
+  "levels": [
+   "matric",
+   "tvet"
+  ]
+ },
+ "yes4youth-programme": {
+  "org": "Youth Employment Service",
+  "check": "official",
+  "levels": [
+   "any"
+  ],
+  "age": [
+   18,
+   34
+  ]
+ },
+ "cticc-bursary-2027": {
+  "org": "Cape Town International Convention Centre",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "master-builders-wc-bursary-2027": {
+  "org": "Master Builders Association Western Cape",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "two-rivers-platinum-bursary-2027": {
+  "org": "Two Rivers Platinum Mine",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "ccbsa-study-buddy-bursary-2027": {
+  "org": "Coca-Cola Beverages South Africa",
+  "check": "reports",
+  "levels": [
+   "student"
+  ]
+ },
+ "rebelleion-internship-term1-2027": {
+  "org": "Rebelleion",
+  "check": "official",
+  "levels": [
+   "any"
+  ]
+ },
+ "women-in-it-bursary-2027": {
+  "org": "Women in IT",
+  "check": "official",
+  "levels": [
+   "student"
+  ]
+ },
+ "rosond-bursary-2027": {
+  "org": "Rosond",
+  "check": "reports",
+  "levels": [
+   "student"
+  ],
+  "age": [
+   18,
+   30
+  ]
+ },
+ "avemel-empowered-bursary-2027": {
+  "org": "Avemel Group",
+  "check": "reports",
+  "levels": [
+   "matric",
+   "student"
+  ]
+ },
+ "bakubung-platinum-bursary-2027": {
+  "org": "Bakubung Platinum Mine",
+  "check": "reports",
+  "levels": [
+   "tvet",
+   "student"
+  ]
+ },
+ "dwarsrivier-chrome-bursary-2027": {
+  "org": "Dwarsrivier Chrome Mine",
+  "check": "reports",
+  "levels": [
+   "matric",
+   "student"
+  ]
+ },
+ "vhembe-mayor-bursary-2027": {
+  "org": "Vhembe District Municipality",
+  "check": "reports",
+  "levels": [
+   "matric",
+   "student"
+  ]
+ },
+ "knysna-mayoral-bursary-2027": {
+  "org": "Knysna Municipality",
+  "check": "reports",
+  "levels": [
+   "matric",
+   "tvet",
+   "student"
+  ]
+ },
+ "nfvf-international-bursary-2027": {
+  "org": "National Film and Video Foundation",
+  "check": "official",
+  "levels": [
+   "graduate"
+  ]
+ },
+ "jtg-developmental-trust-bursary-2027": {
+  "org": "John Taolo Gaetsewe Developmental Trust",
+  "check": "official",
+  "levels": [
+   "matric",
+   "student"
+  ]
+ }
+}

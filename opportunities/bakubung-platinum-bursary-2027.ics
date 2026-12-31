@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SA Opportunity Hub//EN
+BEGIN:VEVENT
+UID:bakubung-platinum-bursary-2027@saopportunity.co.za
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Closes today: Bakubung Platinum Mine Bursary 2027 (Ledig and Phat
+ sima)
+DESCRIPTION:Check the closing time on the official website. https://www.s
+ aopportunity.co.za/opportunities/bakubung-platinum-bursary-2027.html
+URL:https://www.saopportunity.co.za/opportunities/bakubung-platinum-bursa
+ ry-2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Bakubung Platinum Mine Bursary 2027 (Ledig 
+ and Phatsima)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
