@@ -27,7 +27,7 @@ def load():
     for o in json.loads((ROOT / "data/opportunities.json").read_text()):
         o = {**o, **checked.get(o["id"], {})}
         url = o.get("source_url", "")
-        if (o.get("status", "Published") != "Published" or o.get("category") == "Guide" or o.get("hold")
+        if (o.get("status", "Published") not in ("Published", "Closed") or o.get("category") == "Guide" or o.get("hold")
                 or not url.startswith("https://") or any(d in url for d in THIRD_PARTY)):
             continue
         if o["id"] in seen:  # the sheet can repeat an ID
@@ -35,11 +35,12 @@ def load():
         seen.add(o["id"])
         o["slug"] = re.sub(r"[^a-z0-9-]", "-", o["id"].lower())
         o["date"] = to_date(o.get("deadline"))
-        o["closed"] = bool(o["date"] and o["date"] < TODAY)
+        o["closed"] = o.get("status") == "Closed" or bool(o["date"] and o["date"] < TODAY)
         out.append(o)
     return sorted(out, key=lambda o: (o["closed"], o["date"] or datetime.date.max, o["title"]))
 
 def when(o):
+    if not o["date"] and o["closed"]: return "Closed"
     if not o["date"]: return "No closing date listed. Confirm on the official site."
     return ("Closed " if o["closed"] else "Closes ") + f'{o["date"].day} {o["date"]:%B %Y}'
 
